@@ -203,3 +203,28 @@ describe('sitemap() — 22 November 2026 competitor corrections', () => {
     }
   });
 });
+
+describe('sitemap() — video tutorials', () => {
+  const { videoTutorials } = jest.requireActual(
+    '@/lib/constants/videoTutorials',
+  ) as typeof import('@/lib/constants/videoTutorials');
+
+  it('lists the hub and every video page, in English only', async () => {
+    const entries = await sitemap();
+    const pages = entries.filter((e) => e.url.includes('/resources/video-tutorials'));
+    expect(pages).toHaveLength(videoTutorials.length + 1);
+    for (const page of pages) {
+      expect(page.url.startsWith('https://www.jointhedaisy.com/en/')).toBe(true);
+      expect(Object.keys(page.alternates?.languages ?? {})).toEqual(['en']);
+    }
+  });
+
+  it("dates each video page to its video's latest upload", async () => {
+    const entries = await sitemap();
+    for (const v of videoTutorials) {
+      const entry = entries.find((e) => e.url === `https://www.jointhedaisy.com/en/resources/video-tutorials/${v.slug}`);
+      const expected = [v.phone.publishedAt, v.tablet?.publishedAt].filter(Boolean).sort().pop();
+      expect({ slug: v.slug, lastModified: entry?.lastModified }).toEqual({ slug: v.slug, lastModified: expected });
+    }
+  });
+});

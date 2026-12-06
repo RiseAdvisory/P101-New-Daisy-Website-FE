@@ -158,6 +158,7 @@
 ### Resources
 - [Blog](https://www.jointhedaisy.com/en/resources/blog-post): 118 articles across salon management, marketing, payments, staffing, retention, analytics, and more
 - [Tutorials](https://www.jointhedaisy.com/en/resources/tutorials): How-to guides for using Daisy
+- [Video Tutorials](https://www.jointhedaisy.com/en/resources/video-tutorials): Short how-to videos of The Daisy app for business, one task each, with the steps and a full transcript
 - [Testimonials](https://www.jointhedaisy.com/en/resources/testimonials): Customer success stories
 
 ## Frequently Asked Questions

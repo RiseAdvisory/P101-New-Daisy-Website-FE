@@ -319,6 +319,154 @@ URL: https://www.jointhedaisy.com/en/compare/daisy-vs-phorest
 Acuity Scheduling, owned by Squarespace, is a general-purpose scheduler used across many industries, beauty among them. Plans start at $20/mo ($16/mo billed annually), Premium includes an AI Booking Assistant chat bot, and its POS covers card readers and Tap to Pay. Daisy is built for beauty businesses in the GCC, in Arabic and English.
 URL: https://www.jointhedaisy.com/en/compare/daisy-vs-acuity-scheduling
 
+## Video Tutorials (The Daisy app for business)
+
+Short videos that each show one task in The Daisy app for business, filmed in the app itself. Each page has the video, the steps written out and the full transcript. Index: https://www.jointhedaisy.com/en/resources/video-tutorials
+
+<!-- video-tutorials:start (written by scripts/sync-video-tutorials.mjs) -->
+
+### Appointments and calendar
+- [How to create an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/create-an-appointment): In The Daisy app, you can book an appointment for a client in a few taps.
+- [How to finish a draft appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/finish-a-draft-appointment): In The Daisy app, you can keep an unfinished appointment as a draft and confirm it later.
+- [How to update an appointment's status](https://www.jointhedaisy.com/en/resources/video-tutorials/update-an-appointments-status): In The Daisy app, you can update an appointment's status as your client arrives and the service starts.
+- [How to add another service to an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/add-another-service-to-an-appointment): In The Daisy app, you can add another service to an appointment that's already booked.
+- [How to remove a service from an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-a-service-from-an-appointment): In The Daisy app, you can remove one service from an appointment that has several, and keep the rest booked.
+- [How to book the same service for a client's plus one](https://www.jointhedaisy.com/en/resources/video-tutorials/book-the-same-service-for-a-clients-plus-one): In The Daisy app, you can use Add For Plus One to book the same service at the same time for someone your client brings.
+- [How to change an appointment's date and time](https://www.jointhedaisy.com/en/resources/video-tutorials/change-an-appointments-date-and-time): In The Daisy app, you can move an appointment to another date and time from its cart.
+- [How to change the staff member for an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/change-the-staff-member-for-an-appointment): In The Daisy app, you can change which staff member does an appointment's service from the cart.
+- [How to change a home service appointment's address](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-home-service-appointments-address): In The Daisy app, you can change the address of a home service appointment, so you visit your client somewhere new.
+- [How to add a note to an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-note-to-an-appointment): In The Daisy app, you can add a note to an appointment, and it shows on the appointment's details.
+- [How to block time on your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/block-time-on-your-calendar): In The Daisy app, you can block time on your calendar to mark yourself or your staff as unavailable.
+- [How to go to another day on your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/go-to-another-day-on-your-calendar): In The Daisy app, you can see another day's appointments by tapping its date, or jump your calendar to any date and back to Today.
+- [How to switch between list and calendar view](https://www.jointhedaisy.com/en/resources/video-tutorials/switch-between-list-and-calendar-view): In The Daisy app, you can see your schedule as a list or as a calendar, and switch between them with one tap.
+- [How to see what needs your attention now](https://www.jointhedaisy.com/en/resources/video-tutorials/see-what-needs-your-attention-now): In The Daisy app, you can open Actions to see the appointments that need you now, and the ones coming up.
+- [How to see an appointment's details](https://www.jointhedaisy.com/en/resources/video-tutorials/see-an-appointments-details): In The Daisy app, you can tap an appointment on your calendar to open its Appointment details.
+- [How to copy a home-service client's address](https://www.jointhedaisy.com/en/resources/video-tutorials/copy-a-home-service-clients-address): In The Daisy app, you can copy the address of a client who booked a home service, straight from their appointment.
+- [How to expand an appointment's details](https://www.jointhedaisy.com/en/resources/video-tutorials/expand-an-appointments-details): In The Daisy app, you can tap Details on an appointment's card to see what your client booked, who's serving them, and when.
+- [How to confirm a new booking](https://www.jointhedaisy.com/en/resources/video-tutorials/confirm-a-new-booking): In The Daisy app, you can confirm, or accept, a new booking a client made with you.
+- [How to book an appointment from an empty slot](https://www.jointhedaisy.com/en/resources/video-tutorials/book-an-appointment-from-an-empty-slot): In The Daisy app, you can tap an empty slot on your calendar and choose New Appointment to book it.
+- [How to edit a draft appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/edit-a-draft-appointment): In The Daisy app, you can edit a draft appointment to change its details before you confirm it.
+- [How to delete a draft appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-draft-appointment): In The Daisy app, you can delete a draft appointment you no longer need.
+- [How to clear all your drafts](https://www.jointhedaisy.com/en/resources/video-tutorials/clear-all-your-drafts): In The Daisy app, you can delete all your draft appointments at once with Clear All.
+- [How to mark a client as a no-show](https://www.jointhedaisy.com/en/resources/video-tutorials/mark-a-client-as-a-no-show): In The Daisy app, you can mark a client as a No Show when they miss their appointment.
+- [How to check in a client after a no-show](https://www.jointhedaisy.com/en/resources/video-tutorials/check-in-a-client-after-a-no-show): In The Daisy app, you can still check in a late client with Arrived, even after you marked them as a No Show.
+- [How to cancel an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/cancel-an-appointment): In The Daisy app, you can cancel a client's appointment before it has started.
+- [How to close out appointments that are still open](https://www.jointhedaisy.com/en/resources/video-tutorials/close-out-appointments-that-are-still-open): In The Daisy app, you can close out appointments that are still open, so every past appointment has its final status.
+- [How to download an appointment's invoice](https://www.jointhedaisy.com/en/resources/video-tutorials/download-an-appointments-invoice): In The Daisy app, you can open a completed appointment's invoice with View Invoice and download it as a PDF.
+- [How to remove blocked time from your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-blocked-time-from-your-calendar): In The Daisy app, you can tap Blocked Time on your calendar and delete it when you no longer need it.
+- [How to change every date of a repeating blocked time](https://www.jointhedaisy.com/en/resources/video-tutorials/change-every-date-of-a-repeating-blocked-time): In The Daisy app, you can use Edit Entire Series to change the time of a repeating blocked time on every date at once.
+- [How to remove every date of a repeating blocked time](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-every-date-of-a-repeating-blocked-time): In The Daisy app, you can use Delete Entire Series to remove a repeating blocked time from every date at once.
+- [How to see one staff member's week](https://www.jointhedaisy.com/en/resources/video-tutorials/see-one-staff-members-week): In The Daisy app, you can filter your calendar by staff to see one person's week at a glance.
+- [How to choose which staff show on your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/choose-which-staff-show-on-your-calendar): In The Daisy app, you can use Filter by staff to choose which staff columns show on your calendar.
+- [How to show a staff group on your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/show-a-staff-group-on-your-calendar): In The Daisy app, you can pick one of your staff Groups to see just that team's columns on your calendar.
+- [How to schedule Flash Cashback from an empty slot](https://www.jointhedaisy.com/en/resources/video-tutorials/schedule-flash-cashback-from-an-empty-slot): In The Daisy app, you can tap an empty slot on your calendar and choose Flash Cashback to schedule a promotion there.
+- [How to change a Flash Cashback promotion's start time](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-flash-cashback-promotions-start-time): In The Daisy app, you can use Modify Promo on your calendar to move a Flash Cashback promotion to a new start time.
+- [How to remove a Flash Cashback promotion](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-a-flash-cashback-promotion): In The Daisy app, you can use Delete Promo on your calendar to remove a scheduled Flash Cashback promotion.
+- [How to schedule a weekly Flash Cashback promotion](https://www.jointhedaisy.com/en/resources/video-tutorials/schedule-a-weekly-flash-cashback-promotion): In The Daisy app, you can use Flash Cashback with a Weekly frequency to run the same cashback promotion every week.
+- [How to remove one date from a weekly Flash Cashback promotion](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-one-date-from-a-weekly-flash-cashback-promotion): In The Daisy app, you can use Delete This Only to remove one date of a weekly Flash Cashback promotion and keep the rest.
+- [How to remove every date of a weekly Flash Cashback promotion](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-every-date-of-a-weekly-flash-cashback-promotion): In The Daisy app, you can use Delete Entire Series to remove a weekly Flash Cashback promotion from every week at once.
+- [How to book a package session with another service](https://www.jointhedaisy.com/en/resources/video-tutorials/book-a-package-session-with-another-service): In The Daisy app, you can book a session from a client's package and add another service to the same appointment.
+- [How to book an appointment with any available specialist](https://www.jointhedaisy.com/en/resources/video-tutorials/book-an-appointment-with-any-available-specialist): In The Daisy app, you can book with Any available specialist when your client doesn't mind who does the service.
+- [How to sell a package to a client](https://www.jointhedaisy.com/en/resources/video-tutorials/sell-a-package-to-a-client): In The Daisy app, you can sell a package to a client: a bundle of prepaid visits for a service.
+- [How to sell a package while booking an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/sell-a-package-while-booking-an-appointment): In The Daisy app, you can sell a package and book an appointment for your client in the same order.
+
+### Checkout and payments
+- [How to check out and complete an appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/check-out-and-complete-an-appointment): In The Daisy app, you can check out a client and complete their appointment when the service is done.
+- [How to take a partial payment](https://www.jointhedaisy.com/en/resources/video-tutorials/take-a-partial-payment): In The Daisy app, you can take a partial payment at checkout and collect the rest of the amount later.
+- [How to split a payment between cash and card](https://www.jointhedaisy.com/en/resources/video-tutorials/split-a-payment-between-cash-and-card): In The Daisy app, you can split a payment at checkout, taking part in cash and the rest by card.
+- [How to send a payment link](https://www.jointhedaisy.com/en/resources/video-tutorials/send-a-payment-link): In The Daisy app, you can send a client a payment link, so they pay online from their own phone.
+- [How to give a discount at checkout](https://www.jointhedaisy.com/en/resources/video-tutorials/give-a-discount-at-checkout): In The Daisy app, you can give a client a discount at checkout, and the amount they owe drops at once.
+- [How to remove a discount at checkout](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-a-discount-at-checkout): In The Daisy app, you can remove a discount you added at checkout, and the amount due goes back up at once.
+- [How to add an add-on to a service](https://www.jointhedaisy.com/en/resources/video-tutorials/add-an-add-on-to-a-service): In The Daisy app, you can add an add-on, an extra, to a service in an appointment that's already booked.
+- [How to remove an add-on from a service](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-an-add-on-from-a-service): In The Daisy app, you can remove an add-on, an extra, from a service in an appointment that's already booked.
+- [How to enter a payment amount at checkout](https://www.jointhedaisy.com/en/resources/video-tutorials/enter-a-payment-amount-at-checkout): In The Daisy app, you can enter any payment amount up to the total the client still has to pay.
+- [How to check the checkout summary](https://www.jointhedaisy.com/en/resources/video-tutorials/check-the-checkout-summary): In The Daisy app, you can see what a client has paid and still owes in the Checkout Summary.
+- [How to add a client note at checkout](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-client-note-at-checkout): In The Daisy app, you can add a note about your client while you check them out.
+- [How to complete an appointment that's already paid](https://www.jointhedaisy.com/en/resources/video-tutorials/complete-an-appointment-thats-already-paid): In The Daisy app, you can complete an appointment the client has already paid for, without going through checkout.
+- [How to complete a sale after the appointment starts](https://www.jointhedaisy.com/en/resources/video-tutorials/complete-a-sale-after-the-appointment-starts): In The Daisy app, you can complete a sale only once the appointment's start time has passed.
+- [How to complete a sale with a balance still owed](https://www.jointhedaisy.com/en/resources/video-tutorials/complete-a-sale-with-a-balance-still-owed): In The Daisy app, you can use Complete and Close to complete a sale while the client still owes part of the bill.
+- [How to cancel and refund a paid appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/cancel-and-refund-a-paid-appointment): In The Daisy app, you can use Cancel and Refund to cancel a paid appointment and give the client their money back.
+- [How to refund a completed appointment](https://www.jointhedaisy.com/en/resources/video-tutorials/refund-a-completed-appointment): In The Daisy app, you can refund a completed appointment, in full or in part, from its invoice.
+- [How to refund a package sale](https://www.jointhedaisy.com/en/resources/video-tutorials/refund-a-package-sale): In The Daisy app, you can refund a package sale from its invoice and give your client their money back.
+
+### Clients
+- [How to find a client](https://www.jointhedaisy.com/en/resources/video-tutorials/find-a-client): In The Daisy app, you can find any client by searching for their name or mobile number.
+- [How to add a new client](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-new-client): In The Daisy app, you can add a new client from the Clients page in a few taps.
+- [How to edit a client's name](https://www.jointhedaisy.com/en/resources/video-tutorials/edit-a-clients-name): In The Daisy app, you can edit a client's name from their Client Details.
+- [How to add an address for a client](https://www.jointhedaisy.com/en/resources/video-tutorials/add-an-address-for-a-client): In The Daisy app, you can add a client's address to their Client Details.
+- [How to change a client's address](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-clients-address): In The Daisy app, you can change an address your business saved for a client.
+- [How to remove a client's address](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-a-clients-address): In The Daisy app, you can remove an address your business saved for a client.
+- [How to change a client's package](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-clients-package): In The Daisy app, you can change a client's package: its expiry date and each service's number of sessions.
+- [How to see a client's appointments](https://www.jointhedaisy.com/en/resources/video-tutorials/see-a-clients-appointments): In The Daisy app, you can see a client's upcoming and past appointments on their Client Details.
+- [How to see a client's booking activity](https://www.jointhedaisy.com/en/resources/video-tutorials/see-a-clients-booking-activity): In The Daisy app, you can see a client's booking activity: how often they book, complete, cancel or don't show.
+- [How to book an appointment from a client's details](https://www.jointhedaisy.com/en/resources/video-tutorials/book-an-appointment-from-a-clients-details): In The Daisy app, you can book an appointment for a client straight from their Client Details.
+- [How to add a note about a client](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-note-about-a-client): In The Daisy app, you can save a note about a client in the Notes tab of their Client Details.
+- [How to pin a client note](https://www.jointhedaisy.com/en/resources/video-tutorials/pin-a-client-note): In The Daisy app, you can pin a client note to keep it at the top of their Notes.
+- [How to edit a client note](https://www.jointhedaisy.com/en/resources/video-tutorials/edit-a-client-note): In The Daisy app, you can edit a client note, changing its title, text or tags.
+- [How to delete a client note](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-client-note): In The Daisy app, you can delete a note you no longer need from your client's Notes.
+- [How to delete a client](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-client): In The Daisy app, you can delete a client's profile from their Client Details.
+
+### Bookings and orders
+- [How to find a booking](https://www.jointhedaisy.com/en/resources/video-tutorials/find-a-booking): In The Daisy app, you can find any booking in Bookings and Orders by searching for the client's name, mobile number or order number.
+- [How to filter your bookings by date and status](https://www.jointhedaisy.com/en/resources/video-tutorials/filter-your-bookings-by-date-and-status): In The Daisy app, you can filter Bookings and Orders to show only the bookings from certain dates or with a certain status.
+- [How to find an order](https://www.jointhedaisy.com/en/resources/video-tutorials/find-an-order): In The Daisy app, you can find an order in Bookings and Orders by client name, mobile number, order number or invoice number.
+- [How to filter your orders by date and payment status](https://www.jointhedaisy.com/en/resources/video-tutorials/filter-your-orders-by-date-and-payment-status): In The Daisy app, you can filter the Orders tab in Bookings and Orders by date range and payment status.
+
+### Your business webpage
+- [How to publish your business webpage](https://www.jointhedaisy.com/en/resources/video-tutorials/publish-your-business-webpage): In The Daisy app, you can build and publish your business webpage with the Webpage Builder.
+- [How to copy your webpage link](https://www.jointhedaisy.com/en/resources/video-tutorials/copy-your-webpage-link): In The Daisy app, you can copy your webpage link from the Webpage Builder and share it with clients.
+- [How to change your business name on your webpage](https://www.jointhedaisy.com/en/resources/video-tutorials/change-your-business-name-on-your-webpage): In The Daisy app, you can change your business name on your webpage, on the Webpage Builder's Tell Us More.
+- [How to add social links to your webpage](https://www.jointhedaisy.com/en/resources/video-tutorials/add-social-links-to-your-webpage): In The Daisy app, you can add social links, like your website and Instagram, to your business webpage.
+- [How to change your webpage's colors](https://www.jointhedaisy.com/en/resources/video-tutorials/change-your-webpages-colors): In The Daisy app, you can change your webpage's colors in the Webpage Builder, on Customize Appearance.
+- [How to show your services in compact view on your webpage](https://www.jointhedaisy.com/en/resources/video-tutorials/show-your-services-in-compact-view-on-your-webpage): In The Daisy app, you can switch your webpage's service booking menu to Compact View.
+- [How to remove the Daisy watermark from your webpage](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-the-daisy-watermark-from-your-webpage): In The Daisy app, you can remove the Daisy watermark from your business webpage in the Webpage Builder.
+- [How to show your work on your Premium webpage](https://www.jointhedaisy.com/en/resources/video-tutorials/show-your-work-on-your-premium-webpage): In The Daisy app, you can show photos of your work on your Premium webpage with Explore Experiences.
+
+### Your gallery
+- [How to watch a video in your gallery with sound](https://www.jointhedaisy.com/en/resources/video-tutorials/watch-a-video-in-your-gallery-with-sound): In The Daisy app, you can preview a video in your Gallery and turn its sound on or off.
+- [How to delete a photo from your gallery](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-photo-from-your-gallery): In The Daisy app, you can delete a photo from your Gallery for good.
+- [How to delete several photos from your gallery at once](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-several-photos-from-your-gallery-at-once): In The Daisy app, you can select several photos in your Gallery and delete them together.
+
+### Your team
+- [How to find a team member](https://www.jointhedaisy.com/en/resources/video-tutorials/find-a-team-member): In The Daisy app, you can search the Team list to find a team member by name.
+- [How to add a staff member to your team](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-staff-member-to-your-team): In The Daisy app, you can add a staff member to your team from Team and Workspaces.
+- [How to change a team member's name](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-team-members-name): In The Daisy app, you can change a team member's name from the Info tab of their Team Member Details.
+- [How to choose the services a staff member provides](https://www.jointhedaisy.com/en/resources/video-tutorials/choose-the-services-a-staff-member-provides): In The Daisy app, you can choose which services a staff member provides from their Services tab.
+- [How to change a staff member's working hours](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-staff-members-working-hours): In The Daisy app, you can change a staff member's working hours from their Availability tab.
+- [How to add a second shift to a staff member's day](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-second-shift-to-a-staff-members-day): In The Daisy app, you can add a second shift to a staff member's day, for a split shift.
+- [How to set custom booking times for a staff member](https://www.jointhedaisy.com/en/resources/video-tutorials/set-custom-booking-times-for-a-staff-member): In The Daisy app, you can use Add Custom Booking Slots to choose the exact times clients can book a staff member.
+- [How to add time off for a staff member](https://www.jointhedaisy.com/en/resources/video-tutorials/add-time-off-for-a-staff-member): In The Daisy app, you can add time off for a staff member from their Time Off tab.
+- [How to change a staff member's time off](https://www.jointhedaisy.com/en/resources/video-tutorials/change-a-staff-members-time-off): In The Daisy app, you can change a staff member's time off from their Time Off tab.
+- [How to delete a staff member's time off](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-staff-members-time-off): In The Daisy app, you can delete a staff member's time off from their Time Off tab.
+- [How to hide a staff member from online booking](https://www.jointhedaisy.com/en/resources/video-tutorials/hide-a-staff-member-from-online-booking): In The Daisy app, you can turn off Show in Online Booking to hide a staff member from online booking.
+- [How to deactivate a team member](https://www.jointhedaisy.com/en/resources/video-tutorials/deactivate-a-team-member): In The Daisy app, you can deactivate a team member from the More menu of their Team Member Details.
+- [How to reactivate a team member](https://www.jointhedaisy.com/en/resources/video-tutorials/reactivate-a-team-member): In The Daisy app, you can reactivate a deactivated team member from the More menu of their Team Member Details.
+- [How to delete a team member](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-team-member): In The Daisy app, you can delete a team member from the More menu of their Team Member Details.
+
+### Settings and preferences
+- [How to turn on your cancellation policy](https://www.jointhedaisy.com/en/resources/video-tutorials/turn-on-your-cancellation-policy): In The Daisy app, you can turn on your Cancellation Policy to charge clients a fee when they cancel late.
+- [How to set your late cancellation charge and cushion time](https://www.jointhedaisy.com/en/resources/video-tutorials/set-your-late-cancellation-charge-and-cushion-time): In The Daisy app, you can set your late cancellation fee and how early clients must cancel, on the Policies screen.
+- [How to turn off your cancellation policy](https://www.jointhedaisy.com/en/resources/video-tutorials/turn-off-your-cancellation-policy): In The Daisy app, you can turn off your Cancellation Policy to stop charging late cancellation fees.
+- [How to add a custom policy](https://www.jointhedaisy.com/en/resources/video-tutorials/add-a-custom-policy): In The Daisy app, you can add a New Custom Policy, such as your house rules, for clients to read.
+- [How to turn off a custom policy](https://www.jointhedaisy.com/en/resources/video-tutorials/turn-off-a-custom-policy): In The Daisy app, you can turn off a custom policy to hide it from clients without deleting it.
+- [How to change your personal preferences](https://www.jointhedaisy.com/en/resources/video-tutorials/change-your-personal-preferences): In The Daisy app, you can change your Personal preferences: the country, language and gender the app uses for you.
+- [How to choose the tabs in your footer](https://www.jointhedaisy.com/en/resources/video-tutorials/choose-the-tabs-in-your-footer): In The Daisy app, you can use Customize Footer to choose which tabs your footer shows and in what order.
+- [How to reset your footer to its default tabs](https://www.jointhedaisy.com/en/resources/video-tutorials/reset-your-footer-to-its-default-tabs): In The Daisy app, you can use Reset on Customize Footer to put your footer back to its default tabs.
+- [How to change how many staff columns your calendar shows](https://www.jointhedaisy.com/en/resources/video-tutorials/change-how-many-staff-columns-your-calendar-shows): In The Daisy app, you can use Mobile View in Calendar Settings to choose how many staff columns your calendar shows at once.
+- [How to color your calendar by service](https://www.jointhedaisy.com/en/resources/video-tutorials/color-your-calendar-by-service): In The Daisy app, you can use Service Colors to give each service its own color on your calendar.
+- [How to color your calendar by appointment status](https://www.jointhedaisy.com/en/resources/video-tutorials/color-your-calendar-by-appointment-status): In The Daisy app, you can turn on By Status in Service Colors to color your calendar's appointments by their status.
+- [How to remove a service's color](https://www.jointhedaisy.com/en/resources/video-tutorials/remove-a-services-color): In The Daisy app, you can remove a service's color in Service Colors, so its appointments go back to status colors.
+- [How to create a staff group](https://www.jointhedaisy.com/en/resources/video-tutorials/create-a-staff-group): In The Daisy app, you can use Staff Grouping to put the staff you manage together in a group.
+- [How to edit a staff group](https://www.jointhedaisy.com/en/resources/video-tutorials/edit-a-staff-group): In The Daisy app, you can edit a staff group to rename it or change who is in it.
+- [How to reorder the staff in a group](https://www.jointhedaisy.com/en/resources/video-tutorials/reorder-the-staff-in-a-group): In The Daisy app, you can reorder the staff in a group by dragging them in the group's details.
+- [How to reorder your staff groups](https://www.jointhedaisy.com/en/resources/video-tutorials/reorder-your-staff-groups): In The Daisy app, you can reorder your staff groups by dragging them in Staff Grouping.
+- [How to delete a staff group](https://www.jointhedaisy.com/en/resources/video-tutorials/delete-a-staff-group): In The Daisy app, you can delete a staff group you no longer need from Staff Grouping.
+- [How to change the order of staff on your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/change-the-order-of-staff-on-your-calendar): In The Daisy app, you can use Staff Sorting to choose the order your staff appear in on your calendar.
+- [How to reset your staff order to the default](https://www.jointhedaisy.com/en/resources/video-tutorials/reset-your-staff-order-to-the-default): In The Daisy app, you can use Reset in Staff sorting to put your calendar's staff back in their default order.
+- [How to give several services the same color at once](https://www.jointhedaisy.com/en/resources/video-tutorials/give-several-services-the-same-color-at-once): In The Daisy app, you can use Service Colors to give several services the same calendar color in one go.
+
+<!-- video-tutorials:end -->
+
 ## All Page URLs
 
 ### Core Pages
@@ -371,6 +519,7 @@ URL: https://www.jointhedaisy.com/en/compare/daisy-vs-acuity-scheduling
 ### Resource Pages
 - https://www.jointhedaisy.com/en/resources/blog-post
 - https://www.jointhedaisy.com/en/resources/tutorials
+- https://www.jointhedaisy.com/en/resources/video-tutorials
 - https://www.jointhedaisy.com/en/resources/testimonials
 - https://www.jointhedaisy.com/en/resources/updates
 
