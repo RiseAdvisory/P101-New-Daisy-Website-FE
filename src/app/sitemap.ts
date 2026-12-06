@@ -9,6 +9,7 @@ import { getPillarSitemapData } from '@/lib/constants/pillars';
 import { getAllAngleParams } from '@/lib/constants/solutions/angles';
 import { comparisonLastUpdated } from '@/lib/constants/competitors/comparisonLastUpdated';
 import { RELEASE_NOTES } from '@/lib/constants/updates/releaseNotes';
+import { videoTutorials, videoTutorialPath, VIDEO_TUTORIALS_PATH } from '@/lib/constants/videoTutorials';
 
 const BASE_URL = 'https://www.jointhedaisy.com';
 const LOCALES = ['en', 'ar'];
@@ -91,6 +92,8 @@ const ROUTE_LAST_UPDATED: Record<string, string> = {
   '/insights': '2026-10-19T00:00:00.000Z',
   // Crawlers are no longer sent on to the Play Store (see src/lib/utils/crawler.ts)
   '/get-the-app': '2026-10-08T00:00:00.000Z',
+  // The English tutorials hub now links to the app's video tutorials (6 December 2026)
+  '/resources/tutorials': '2026-12-06T00:00:00.000Z',
   // Hub pages repeat competitor summaries corrected on 22 November 2026
   '/compare': '2026-11-22T00:00:00.000Z',
   '/alternative': '2026-11-22T00:00:00.000Z',
@@ -179,6 +182,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...localizedEntries('/resources/tutorials/professional', { lastModified: lastModFor('/resources/tutorials/professional', STATIC_CONTENT_DATE), changeFrequency: 'weekly', priority: 0.6 }),
     ...localizedEntries('/resources/testimonials', { lastModified: lastModFor('/resources/testimonials', STATIC_CONTENT_DATE), changeFrequency: 'weekly', priority: 0.5 }),
     ...localizedEntries('/resources/updates', { lastModified: lastModFor('/resources/updates', newestReleaseNote), changeFrequency: 'weekly', priority: 0.6 }),
+  ];
+
+  // Video tutorials: English only until Arabic versions of the videos exist,
+  // so each entry lists English alone. A page's date is its video's latest upload.
+  const videoDate = (v: (typeof videoTutorials)[number]) =>
+    latest(v.phone.publishedAt, v.tablet?.publishedAt) ?? STATIC_CONTENT_DATE;
+  const englishOnly = (path: string, lastModified: string, priority: number): MetadataRoute.Sitemap[number] => ({
+    url: `${BASE_URL}/en${path}`,
+    lastModified,
+    changeFrequency: 'weekly',
+    priority,
+    alternates: { languages: { en: `${BASE_URL}/en${path}` } },
+  });
+  const videoTutorialPages: MetadataRoute.Sitemap = [
+    englishOnly(VIDEO_TUTORIALS_PATH, latest(...videoTutorials.map(videoDate)) ?? STATIC_CONTENT_DATE, 0.6),
+    ...videoTutorials.map((v) => englishOnly(videoTutorialPath(v.slug), videoDate(v), 0.6)),
   ];
 
   // Legal pages
@@ -272,6 +291,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...featurePages,
     ...infoPages,
     ...resourcePages,
+    ...videoTutorialPages,
     ...legalPages,
     ...blogPages,
     ...compareIndexPages,

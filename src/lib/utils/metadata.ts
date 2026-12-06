@@ -30,3 +30,19 @@ export function localeAlternates(
     },
   };
 }
+
+/**
+ * Alternates for a page that exists in English only (no Arabic version yet):
+ * a canonical and hreflang for English and x-default, and no Arabic links.
+ *
+ * @param path - The page path without locale prefix
+ */
+export function englishOnlyAlternates(path: string): Metadata['alternates'] {
+  return {
+    canonical: `${BASE_URL}/en${path}`,
+    languages: {
+      en: `${BASE_URL}/en${path}`,
+      'x-default': `${BASE_URL}/en${path}`,
+    },
+  };
+}
