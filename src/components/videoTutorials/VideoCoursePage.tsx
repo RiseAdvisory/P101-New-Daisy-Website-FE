@@ -93,117 +93,118 @@ export async function VideoCoursePage({ course, start }: VideoCoursePageProps) {
         clips={clips}
       />
 
-      {/* Title, question and answer, then the video beside its chapters */}
-      <section className="bg-[#F8F5F3] px-4 py-12 md:py-16">
-        <div className="mx-auto max-w-5xl">
-          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[#586968]">
-            <Link
-              href={`/${locale}${VIDEO_TUTORIALS_PATH}`}
-              className="hover:text-primary"
+      {/* The video comes first, so a phone opens on it. On a wider screen it stays on the
+          left, beside the title and the chapters (CSS only, so the server sends one page for all). */}
+      <section className="bg-[#F8F5F3] px-4 pb-12 pt-6 md:py-16">
+        <div className="mx-auto grid max-w-5xl items-start gap-x-10 gap-y-8 md:grid-cols-[340px_1fr] md:grid-rows-[auto_1fr]">
+          {/* Stays in view while the chapter list scrolls, below the fixed header */}
+          <div className="md:sticky md:top-32 md:row-span-2">
+            <VideoEmbed
+              id={PLAYER_ID}
+              videoId={videoId}
+              title={course.title}
+              orientation="portrait"
+              start={start}
+            />
+          </div>
+          <div>
+            <nav
+              aria-label="Breadcrumb"
+              className="mb-4 text-sm text-[#586968]"
             >
-              Video tutorials
-            </Link>
-            <span className="mx-2">/</span>
-            <Link
-              href={`/${locale}${VIDEO_TUTORIALS_PATH}#${courseTopic.slug}`}
-              className="hover:text-primary"
-            >
-              {courseTopic.label}
-            </Link>
-          </nav>
-          <h1 className="mb-4 text-3xl font-bold text-[#172524] md:text-5xl">
-            {course.title}
-          </h1>
-          <p className="mb-3 max-w-3xl text-xl font-semibold text-[#172524]">
-            {course.question}
-          </p>
-          {course.answer && (
-            <p
-              className="max-w-3xl text-lg leading-relaxed text-[#455150]"
-              data-geo-answer="true"
-            >
-              {course.answer}
+              <Link
+                href={`/${locale}${VIDEO_TUTORIALS_PATH}`}
+                className="hover:text-primary"
+              >
+                Video tutorials
+              </Link>
+              <span className="mx-2">/</span>
+              <Link
+                href={`/${locale}${VIDEO_TUTORIALS_PATH}#${courseTopic.slug}`}
+                className="hover:text-primary"
+              >
+                {courseTopic.label}
+              </Link>
+            </nav>
+            <h1 className="mb-4 text-3xl font-bold text-[#172524] lg:text-4xl">
+              {course.title}
+            </h1>
+            <p className="mb-3 text-xl font-semibold text-[#172524]">
+              {course.question}
             </p>
-          )}
-          <p className="mt-4 text-sm font-medium text-[#586968]">
-            {length && (
-              <>
-                Length {length}
-                <span className="mx-2" aria-hidden="true">
-                  ·
-                </span>
-              </>
-            )}
-            {chapterCount} chapters
-          </p>
-
-          <div className="mt-10 grid items-start gap-10 md:grid-cols-[340px_1fr]">
-            {/* Stays in view while the chapter list scrolls, below the fixed header */}
-            <div className="md:sticky md:top-32">
-              <VideoEmbed
-                id={PLAYER_ID}
-                videoId={videoId}
-                title={course.title}
-                orientation="portrait"
-                start={start}
-              />
-            </div>
-            <div>
-              <h2 className="mb-2 text-2xl font-bold text-[#172524]">
-                Chapters
-              </h2>
-              <p className="mb-6 text-[#455150]">
-                Tap a chapter to play the video from that point.
+            {course.answer && (
+              <p
+                className="text-lg leading-relaxed text-[#455150]"
+                data-geo-answer="true"
+              >
+                {course.answer}
               </p>
-              <ol className="divide-y divide-[#E8E9E9] rounded-2xl border border-[#E8E9E9] bg-white shadow-sm">
-                {course.chapters.map((chapter) => {
-                  const second = chapterSecond(chapter.start);
-                  const captions = chapterCaptions(chapter);
-                  const shortVideo = chapter.reuses
-                    ? getVideoTutorial(chapter.reuses)
-                    : undefined;
-                  return (
-                    <li key={chapter.slug} className="p-5">
-                      <h3 className="text-lg font-bold text-[#172524]">
-                        <ChapterLink
-                          playerId={PLAYER_ID}
-                          embedUrl={youtubeEmbedUrl(videoId, {
-                            start: second,
-                            autoplay: true,
-                          })}
-                          second={second}
-                          className="group flex items-baseline gap-3 hover:text-primary"
-                        >
-                          <span className="w-14 shrink-0 rounded-full bg-[#2e4342]/10 py-0.5 text-center text-sm font-semibold tabular-nums text-[#2e4342] transition-colors group-hover:bg-[#2e4342] group-hover:text-white">
-                            <span className="sr-only">Play from </span>
-                            {chapterTime(chapter.start)}
-                          </span>
-                          <span>{chapter.title}</span>
-                        </ChapterLink>
-                      </h3>
-                      {captions.length > 0 && (
-                        <ul className="mt-2 list-disc space-y-1 pl-[5.25rem] text-[#455150] marker:text-[#B5BCBB]">
-                          {captions.map((caption, index) => (
-                            <li key={index}>{caption}</li>
-                          ))}
-                        </ul>
-                      )}
-                      {shortVideo && (
-                        <Link
-                          href={`/${locale}${videoTutorialPath(shortVideo.slug)}`}
-                          className="ml-[4.25rem] mt-3 inline-block text-sm font-medium text-primary underline"
-                        >
-                          Watch this step on its own
-                          <span className="sr-only">
-                            : {howToTitle(shortVideo.title)}
-                          </span>
-                        </Link>
-                      )}
-                    </li>
-                  );
-                })}
-              </ol>
-            </div>
+            )}
+            <p className="mt-4 text-sm font-medium text-[#586968]">
+              {length && (
+                <>
+                  Length {length}
+                  <span className="mx-2" aria-hidden="true">
+                    ·
+                  </span>
+                </>
+              )}
+              {chapterCount} chapters
+            </p>
+          </div>
+          <div>
+            <h2 className="mb-2 text-2xl font-bold text-[#172524]">Chapters</h2>
+            <p className="mb-6 text-[#455150]">
+              Tap a chapter to play the video from that point.
+            </p>
+            <ol className="divide-y divide-[#E8E9E9] rounded-2xl border border-[#E8E9E9] bg-white shadow-sm">
+              {course.chapters.map((chapter) => {
+                const second = chapterSecond(chapter.start);
+                const captions = chapterCaptions(chapter);
+                const shortVideo = chapter.reuses
+                  ? getVideoTutorial(chapter.reuses)
+                  : undefined;
+                return (
+                  <li key={chapter.slug} className="p-5">
+                    <h3 className="text-lg font-bold text-[#172524]">
+                      <ChapterLink
+                        playerId={PLAYER_ID}
+                        embedUrl={youtubeEmbedUrl(videoId, {
+                          start: second,
+                          autoplay: true,
+                        })}
+                        second={second}
+                        className="group flex items-baseline gap-3 hover:text-primary"
+                      >
+                        <span className="w-14 shrink-0 rounded-full bg-[#2e4342]/10 py-0.5 text-center text-sm font-semibold tabular-nums text-[#2e4342] transition-colors group-hover:bg-[#2e4342] group-hover:text-white">
+                          <span className="sr-only">Play from </span>
+                          {chapterTime(chapter.start)}
+                        </span>
+                        <span>{chapter.title}</span>
+                      </ChapterLink>
+                    </h3>
+                    {captions.length > 0 && (
+                      <ul className="mt-2 list-disc space-y-1 pl-[5.25rem] text-[#455150] marker:text-[#B5BCBB]">
+                        {captions.map((caption, index) => (
+                          <li key={index}>{caption}</li>
+                        ))}
+                      </ul>
+                    )}
+                    {shortVideo && (
+                      <Link
+                        href={`/${locale}${videoTutorialPath(shortVideo.slug)}`}
+                        className="ml-[4.25rem] mt-3 inline-block text-sm font-medium text-primary underline"
+                      >
+                        Watch this step on its own
+                        <span className="sr-only">
+                          : {howToTitle(shortVideo.title)}
+                        </span>
+                      </Link>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
           </div>
         </div>
       </section>
