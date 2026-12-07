@@ -1,0 +1,23 @@
+chapter: { en: 'Mark a no-show' }
+reuses: mark-a-client-as-a-no-show@f81363459bb4
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Mark a no-show' }
+    say: { en: 'Mark a client as a No Show when they miss their appointment.' }
+  - kind: how
+    caption: { en: 'Open the appointment' }
+    say:
+      {
+        en: "Open the late client's appointment. It shows how many minutes late they are.",
+      }
+  - kind: how
+    caption: { en: 'Tap No Show' }
+    say: { en: "If your client still hasn't come, tap No Show." }
+  - kind: proof
+    caption: { en: 'Marked No Show' }
+    say:
+      {
+        en: 'The appointment now shows No Show, and your schedule keeps it with that status.',
+      }

@@ -1,0 +1,23 @@
+chapter: { en: Get around the app }
+steps:
+  - kind: opener
+    caption: { en: Get around the app }
+    say:
+      {
+        en: 'Two places take you to everything your role can open: the footer at the bottom of the screen, and More.',
+      }
+  - kind: how
+    caption: { en: Your footer }
+    say: { en: 'Your footer holds your tabs. The app opens on the first one.' }
+  - kind: how
+    caption: { en: Tap More }
+    say:
+      {
+        en: 'Tap More, always the last tab, to see everything else your role can open.',
+      }
+  - kind: how
+    caption: { en: Your own settings }
+    say:
+      {
+        en: 'More groups it into sections. Under System and Support, Preferences and Account hold your own settings.',
+      }

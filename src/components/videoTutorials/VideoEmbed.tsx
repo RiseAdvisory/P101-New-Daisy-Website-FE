@@ -7,6 +7,10 @@ interface VideoEmbedProps {
   orientation: 'portrait' | 'landscape';
   /** Load the player only when it scrolls near the screen. Leave off for the page's main video. */
   lazy?: boolean;
+  /** The player's id, so chapter links can play it from a chapter (see ChapterLink). */
+  id?: string;
+  /** Where to start, in seconds. */
+  start?: number;
 }
 
 /**
@@ -19,6 +23,8 @@ export function VideoEmbed({
   title,
   orientation,
   lazy = false,
+  id,
+  start,
 }: VideoEmbedProps) {
   const frame =
     orientation === 'portrait'
@@ -29,9 +35,10 @@ export function VideoEmbed({
       className={`${frame} overflow-hidden rounded-2xl bg-[#172524] shadow-sm`}
     >
       <iframe
-        src={youtubeEmbedUrl(videoId)}
+        id={id}
+        src={youtubeEmbedUrl(videoId, { start })}
         title={title}
-        className="h-full w-full"
+        className="h-full w-full scroll-mt-32"
         loading={lazy ? 'lazy' : undefined}
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerPolicy="strict-origin-when-cross-origin"

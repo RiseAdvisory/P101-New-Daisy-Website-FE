@@ -2,12 +2,17 @@ import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 import { ResourceListingHero } from '@/components/resources/ResourceListingHero';
 import { PageBreadcrumbSchema } from '@/components/seo/PageBreadcrumbSchema';
-import { VideoTutorialCard } from '@/components/videoTutorials/VideoTutorialCard';
+import {
+  VideoCourseCard,
+  VideoTutorialCard,
+} from '@/components/videoTutorials/VideoTutorialCard';
 import { englishOnlyAlternates } from '@/lib/utils/metadata';
 import { currentUploads } from '@/lib/videoTutorials/currentUploads';
 import {
+  courseTopic,
   getVideosByTopic,
   howToTitle,
+  videoCourses,
   videoTutorialPath,
   videoTutorials,
   VIDEO_TUTORIALS_LOCALE,
@@ -60,24 +65,48 @@ export default async function VideoTutorialsPage({
 
   const ids = await currentUploads(
     Object.fromEntries(
-      videoTutorials.map((v) => [v.phone.link, v.phone.videoId]),
+      [...videoCourses, ...videoTutorials].map((v) => [
+        v.phone.link,
+        v.phone.videoId,
+      ]),
     ),
   );
   const groups = getVideosByTopic().filter((g) => g.videos.length > 0);
+  // The onboarding courses (one video per role) come first, under "Getting started".
+  const chips = [
+    ...(videoCourses.length
+      ? [
+          {
+            slug: courseTopic.slug,
+            label: courseTopic.label,
+            count: videoCourses.length,
+          },
+        ]
+      : []),
+    ...groups.map(({ topic, videos }) => ({
+      slug: topic.slug,
+      label: topic.label,
+      count: videos.length,
+    })),
+  ];
+  const listed = [
+    ...videoCourses.map((c) => ({ name: c.title, slug: c.slug })),
+    ...groups
+      .flatMap((g) => g.videos)
+      .map((v) => ({ name: howToTitle(v.title), slug: v.slug })),
+  ];
 
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'Video tutorials for The Daisy app',
-    numberOfItems: videoTutorials.length,
-    itemListElement: groups
-      .flatMap((g) => g.videos)
-      .map((video, index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        name: howToTitle(video.title),
-        url: `${BASE_URL}/${locale}${videoTutorialPath(video.slug)}`,
-      })),
+    numberOfItems: listed.length,
+    itemListElement: listed.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      url: `${BASE_URL}/${locale}${videoTutorialPath(item.slug)}`,
+    })),
   };
 
   return (
@@ -99,7 +128,7 @@ export default async function VideoTutorialsPage({
         eyebrow="Resources / Video tutorials"
         title="Video tutorials for The Daisy app"
         description="Short videos of The Daisy app for business, one task each, like booking an appointment or checking out a client. Every video has its steps written out and a full transcript."
-        secondaryDescription={`${videoTutorials.length} videos, recorded in the app itself and re-recorded when the app changes.`}
+        secondaryDescription={`${listed.length} videos, recorded in the app itself and re-recorded when the app changes.`}
       />
 
       <div className="bg-[#F8F5F3] px-4 pb-20 md:px-16">
@@ -107,16 +136,46 @@ export default async function VideoTutorialsPage({
           aria-label="Video topics"
           className="mx-auto flex max-w-6xl flex-wrap justify-center gap-3 pb-6"
         >
-          {groups.map(({ topic, videos }) => (
+          {chips.map((chip) => (
             <a
-              key={topic.slug}
-              href={`#${topic.slug}`}
+              key={chip.slug}
+              href={`#${chip.slug}`}
               className="rounded-full border border-[#E8E9E9] bg-white px-4 py-2 text-sm font-medium text-[#455150] transition-colors hover:border-primary/20 hover:bg-primary/5 hover:text-primary"
             >
-              {topic.label} ({videos.length})
+              {chip.label} ({chip.count})
             </a>
           ))}
         </nav>
+
+        {videoCourses.length > 0 && (
+          <section
+            id={courseTopic.slug}
+            className="mx-auto mb-16 max-w-6xl scroll-mt-28"
+          >
+            <h2 className="pb-3 pt-8 text-center text-3xl font-bold text-[#172524] md:text-4xl">
+              {courseTopic.label}
+            </h2>
+            {courseTopic.description && (
+              <p className="mx-auto mb-10 max-w-3xl text-center text-[#455150]">
+                {courseTopic.description}
+              </p>
+            )}
+            <div className="flex flex-wrap justify-center gap-6">
+              {videoCourses.map((course) => (
+                <div
+                  key={course.slug}
+                  className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)]"
+                >
+                  <VideoCourseCard
+                    video={course}
+                    videoId={ids[course.phone.link]}
+                    locale={locale}
+                  />
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {groups.map(({ topic, videos }) => (
           <section

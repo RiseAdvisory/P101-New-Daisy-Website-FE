@@ -1,0 +1,59 @@
+title: { en: Go to another day on your calendar }
+question: { en: 'How do I go to another day on my calendar in The Daisy app?' }
+testrail:
+  section: 'Vendor App › Schedule Managment › Mobile Calendar'
+  section_id: 249
+  cases:
+    [C2713, C7314, C6022, C6031] # C2713 is the Schedule section's (231): no Mobile Calendar case taps the row
+    # of dates (founder, 2026-10-16: "See another day's appointments" merged in)
+sources:
+  spec: 'https://app.notion.com/p/Mobile-Calendar-282948013270802aa20aed6b80d67130@2026-10-11T02:53:00.000Z'
+  kb: 'https://app.notion.com/p/Schedule-Calendar-Views-and-Staff-Filters-35194801327081628054f02421813cbd@2026-10-09T18:36:00.000Z'
+audience: vendor staff who use the Schedule's calendar view
+setup:
+  client: Client Name
+  service: Haircut
+  specialist: Staff Name
+  day: next day without active bookings # the later day tapped in the row of dates: its booking shows there
+  move_day: next day without active bookings # a date after it, the one the month picker jumps to
+  booking: { status: confirmed }
+  schedule_view: calendar
+length_note: null
+steps:
+  - kind: answer
+    caption: { en: Go to another day }
+    say:
+      {
+        en: "In The Daisy app, you can see another day's appointments by tapping its date, or jump your calendar to any date and back to Today.",
+      }
+  - kind: how
+    caption: { en: Tap a day }
+    say:
+      {
+        en: "Tap a later day in the row of dates at the top of your calendar to see that day's appointments.",
+      }
+    shows: [C2713]
+  - kind: how
+    caption: { en: Tap the month and year }
+    say:
+      {
+        en: 'To pick any date, tap the month and year at the top of your calendar.',
+      }
+    shows: [C7314]
+  - kind: how
+    caption: { en: 'Pick a date, tap Submit' }
+    say:
+      {
+        en: 'Pick the date you want, then tap Submit to jump straight to that day.',
+      }
+    shows: [C6022]
+  - kind: how
+    caption: { en: Tap Today }
+    say: { en: 'Tap Today to jump back to the current date.' }
+    shows: [C6031]
+  - kind: done
+    caption: { en: 'Done! Any day, one tap away' }
+    say:
+      {
+        en: "That's how you go to another day on your calendar in The Daisy app.",
+      }

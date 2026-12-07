@@ -2,14 +2,20 @@ import { readFileSync } from 'fs';
 import { join } from 'path';
 import {
   answerSummary,
+  chapterCaptions,
+  chapterTime,
   clockDuration,
+  courseSummary,
+  courseTopic,
   getRelatedVideos,
   getVideoTutorial,
   getVideosByTopic,
   howToTitle,
   isoDuration,
+  videoCourses,
   videoTopics,
   videoTutorials,
+  youtubeEmbedUrl,
 } from '..';
 
 const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
@@ -111,7 +117,106 @@ describe('video tutorial data (generated from the Explainers repo)', () => {
   });
 });
 
+describe('onboarding course data (generated from the Explainers repo)', () => {
+  // Empty until the first course is published; these rules then hold for every course.
+  it("gives each course its own page slug, never a short video's", () => {
+    const shortSlugs = new Set(videoTutorials.map((v) => v.slug));
+    for (const c of videoCourses) {
+      expect(c.slug).toMatch(/^[a-z0-9-]{1,120}$/);
+      expect(shortSlugs.has(c.slug)).toBe(false);
+      expect(c.phone.link).toBe(c.slug);
+      expect(c.phone.videoId).toMatch(YOUTUBE_ID);
+      expect(c.phone.seconds).toBeGreaterThan(0);
+    }
+  });
+
+  it('has chapters in playing order, inside the video, and a transcript of all their lines', () => {
+    for (const c of videoCourses) {
+      const starts = c.chapters.map((ch) => ch.start);
+      expect(starts[0]).toBe(0);
+      expect([...starts].sort((a, b) => a - b)).toEqual(starts);
+      expect(Math.max(...starts)).toBeLessThan(c.phone.seconds!);
+      expect(c.transcript).toEqual(
+        c.chapters.flatMap((ch) => ch.steps.map((s) => s.say)),
+      );
+      for (const ch of c.chapters)
+        if (ch.reuses) expect(getVideoTutorial(ch.reuses)).toBeDefined();
+    }
+  });
+
+  it('has no em dashes in anything shown on the page', () => {
+    for (const c of videoCourses) {
+      const shown = [
+        c.title,
+        c.question,
+        ...c.transcript,
+        ...c.chapters.flatMap((ch) => [ch.title, ...chapterCaptions(ch)]),
+      ];
+      expect({
+        slug: c.slug,
+        emDash: shown.some((s) => EM_DASH.test(s)),
+      }).toEqual({ slug: c.slug, emDash: false });
+    }
+  });
+
+  it('keeps "Getting started" for the courses, out of the short video topics', () => {
+    expect(courseTopic.label).toBe('Getting started');
+    expect(videoTopics.map((t) => t.slug)).not.toContain(courseTopic.slug);
+  });
+});
+
 describe('video tutorial helpers', () => {
+  it('shows chapter times as m:ss, rounding down to the whole second as YouTube does', () => {
+    expect(chapterTime(0)).toBe('0:00');
+    expect(chapterTime(15.53)).toBe('0:15');
+    expect(chapterTime(59.99)).toBe('0:59');
+    expect(chapterTime(60)).toBe('1:00');
+    expect(chapterTime(109.02)).toBe('1:49');
+    expect(chapterTime(504.8)).toBe('8:24');
+    expect(chapterTime(3725)).toBe('1:02:05');
+  });
+
+  it('starts the player at a whole second, and plays it when asked', () => {
+    expect(youtubeEmbedUrl('abcdefghijk')).toBe(
+      'https://www.youtube-nocookie.com/embed/abcdefghijk?rel=0',
+    );
+    expect(
+      youtubeEmbedUrl('abcdefghijk', { start: 64.94, autoplay: true }),
+    ).toBe(
+      'https://www.youtube-nocookie.com/embed/abcdefghijk?rel=0&start=64&autoplay=1',
+    );
+  });
+
+  it("lists a chapter's captions without the opening line that repeats its title", () => {
+    expect(
+      chapterCaptions({
+        slug: 'x',
+        title: 'Book an appointment',
+        start: 0,
+        reuses: null,
+        steps: [
+          { kind: 'opener', caption: 'Book an appointment', say: 'a' },
+          { kind: 'how', caption: 'Tap + then New Appointment', say: 'b' },
+          { kind: 'proof', caption: 'It is booked', say: 'c' },
+        ],
+      }),
+    ).toEqual(['Tap + then New Appointment', 'It is booked']);
+  });
+
+  it('drops "In The Daisy app," from a course\'s answer line for its card', () => {
+    const course = {
+      answer:
+        'In The Daisy app, as a receptionist you run the front desk: you book appointments.',
+      question: 'How do I get started?',
+    } as Parameters<typeof courseSummary>[0];
+    expect(courseSummary(course)).toBe(
+      'As a receptionist you run the front desk: you book appointments.',
+    );
+    expect(courseSummary({ ...course, answer: '' })).toBe(
+      'How do I get started?',
+    );
+  });
+
   it('turns a title into a how-to heading', () => {
     expect(howToTitle('Filter your bookings by date and status')).toBe(
       'How to filter your bookings by date and status',
@@ -159,6 +264,14 @@ describe('llms-full.txt video tutorial list', () => {
   const start = text.indexOf('<!-- video-tutorials:start');
   const end = text.indexOf('<!-- video-tutorials:end -->');
   const block = text.slice(start, end);
+
+  it('lists every course once, under Getting started, with its answer line', () => {
+    for (const c of videoCourses) {
+      const line = `- [${c.title}](https://www.jointhedaisy.com/en/resources/video-tutorials/${c.slug}): ${c.answer || c.question}`;
+      expect(block.split('\n').filter((l) => l === line)).toHaveLength(1);
+    }
+    expect(block.includes('### Getting started')).toBe(videoCourses.length > 0);
+  });
 
   it('lists every video once, with the heading the page uses and its answer line', () => {
     expect(start).toBeGreaterThan(-1);

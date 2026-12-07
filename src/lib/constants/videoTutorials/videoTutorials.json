@@ -1,8 +1,14 @@
 {
   "source": {
     "repo": "RiseAdvisory/Daisy-System-Explainers",
-    "commit": "ff33f1449de8518d1c90e342f45b1521b055cf9f"
+    "commit": "08f83c8007227a679cfc3721d00da88fec04e314"
   },
+  "courseTopic": {
+    "slug": "getting-started",
+    "label": "Getting started",
+    "description": "One crash course for each role in a business that uses The Daisy app: staff, receptionist, manager and owner. Each one shows how to get around the app, then the features that role uses."
+  },
+  "courses": [],
   "topics": [
     {
       "slug": "appointments-and-calendar",
@@ -6212,6 +6218,53 @@
           "That's how you give several services the same color in The Daisy app."
         ]
       }
+    },
+    {
+      "slug": "see-what-each-role-can-do",
+      "title": "See what each role can do",
+      "question": "How do I check what my managers, receptionists and staff can do in The Daisy app?",
+      "topic": "settings-and-preferences",
+      "phone": {
+        "videoId": "oouOHR19PsU",
+        "link": "see-what-each-role-can-do",
+        "publishedAt": "2026-12-06T12:48:00.000Z",
+        "seconds": 49
+      },
+      "answer": "In The Daisy app, you can open Roles and Permissions to see what your managers, receptionists and staff can do.",
+      "why": [
+        "Each team member sees only the screens, features and actions turned on for their role."
+      ],
+      "steps": [
+        {
+          "caption": "Open Roles & Permissions",
+          "say": "Tap More, then Business Settings, then Roles and Permissions."
+        },
+        {
+          "caption": "Manager opens first",
+          "say": "The Manager tab opens first, with its permissions grouped by category, such as Team and Client."
+        },
+        {
+          "caption": "On or Off",
+          "say": "Each permission shows On when the role has it, and Off when it doesn't."
+        },
+        {
+          "caption": "Tap Receptionist, then Staff",
+          "say": "Tap the Receptionist tab, then the Staff tab, to see each role's permissions."
+        }
+      ],
+      "proof": "On the Staff tab, every permission under Team shows a blocked icon: Staff can never have them.",
+      "done": "That's how you see what each role can do in The Daisy app.",
+      "transcript": [
+        "In The Daisy app, you can open Roles and Permissions to see what your managers, receptionists and staff can do.",
+        "Each team member sees only the screens, features and actions turned on for their role.",
+        "Tap More, then Business Settings, then Roles and Permissions.",
+        "The Manager tab opens first, with its permissions grouped by category, such as Team and Client.",
+        "Each permission shows On when the role has it, and Off when it doesn't.",
+        "Tap the Receptionist tab, then the Staff tab, to see each role's permissions.",
+        "On the Staff tab, every permission under Team shows a blocked icon: Staff can never have them.",
+        "That's how you see what each role can do in The Daisy app."
+      ],
+      "tablet": null
     }
   ]
 }

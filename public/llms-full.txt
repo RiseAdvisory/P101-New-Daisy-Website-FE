@@ -464,6 +464,7 @@ Short videos that each show one task in The Daisy app for business, filmed in th
 - [How to change the order of staff on your calendar](https://www.jointhedaisy.com/en/resources/video-tutorials/change-the-order-of-staff-on-your-calendar): In The Daisy app, you can use Staff Sorting to choose the order your staff appear in on your calendar.
 - [How to reset your staff order to the default](https://www.jointhedaisy.com/en/resources/video-tutorials/reset-your-staff-order-to-the-default): In The Daisy app, you can use Reset in Staff sorting to put your calendar's staff back in their default order.
 - [How to give several services the same color at once](https://www.jointhedaisy.com/en/resources/video-tutorials/give-several-services-the-same-color-at-once): In The Daisy app, you can use Service Colors to give several services the same calendar color in one go.
+- [How to see what each role can do](https://www.jointhedaisy.com/en/resources/video-tutorials/see-what-each-role-can-do): In The Daisy app, you can open Roles and Permissions to see what your managers, receptionists and staff can do.
 
 <!-- video-tutorials:end -->
 

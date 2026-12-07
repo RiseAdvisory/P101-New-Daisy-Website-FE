@@ -1,0 +1,21 @@
+chapter: { en: 'Cancel an appointment' }
+reuses: cancel-an-appointment@ab2e48f39589
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+  schedule_view: 'list' # the X button is on list cards only
+steps:
+  - kind: opener
+    caption: { en: 'Cancel an appointment' }
+    say: { en: 'Cancel an appointment before it has started.' }
+  - kind: how
+    caption: { en: 'Tap the X button' }
+    say: { en: 'On your schedule, tap the X button on the appointment.' }
+  - kind: how
+    caption: { en: 'Tap Yes' }
+    say: { en: "When the app asks if you're sure you want to cancel, tap Yes." }
+  - kind: proof
+    caption: { en: 'Cancelled' }
+    say:
+      {
+        en: "Your schedule's list now shows it as Cancelled, and the calendar view no longer shows it.",
+      }

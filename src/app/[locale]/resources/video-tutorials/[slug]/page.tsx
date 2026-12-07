@@ -4,16 +4,22 @@ import { notFound, redirect } from 'next/navigation';
 import { HowToSchema } from '@/components/seo/HowToSchema';
 import { PageBreadcrumbSchema } from '@/components/seo/PageBreadcrumbSchema';
 import { VideoObjectSchema } from '@/components/seo/VideoObjectSchema';
+import {
+  startFromQuery,
+  VideoCoursePage,
+} from '@/components/videoTutorials/VideoCoursePage';
 import { VideoEmbed } from '@/components/videoTutorials/VideoEmbed';
 import { VideoTutorialCard } from '@/components/videoTutorials/VideoTutorialCard';
 import { englishOnlyAlternates } from '@/lib/utils/metadata';
 import { currentUploads } from '@/lib/videoTutorials/currentUploads';
 import {
   getRelatedVideos,
+  getVideoCourse,
   getVideoTopic,
   getVideoTutorial,
   howToTitle,
   isoDuration,
+  videoCourses,
   videoTutorialPath,
   videoTutorials,
   watchLink,
@@ -21,14 +27,16 @@ import {
   youtubeThumbnail,
   VIDEO_TUTORIALS_LOCALE,
   VIDEO_TUTORIALS_PATH,
+  type VideoCourse,
   type VideoTutorial,
 } from '@/lib/constants/videoTutorials';
 
 const BASE_URL = 'https://www.jointhedaisy.com';
 const DESCRIPTION_LIMIT = 160;
 
+/** The short videos, and the onboarding courses (one video per role, in chapters). */
 export function generateStaticParams() {
-  return videoTutorials.map((v) => ({ slug: v.slug }));
+  return [...videoCourses, ...videoTutorials].map((v) => ({ slug: v.slug }));
 }
 
 function pageTitle(video: VideoTutorial): string {
@@ -40,20 +48,23 @@ function pageDescription(video: VideoTutorial): string {
   return withVideo.length <= DESCRIPTION_LIMIT ? withVideo : video.answer;
 }
 
-export async function generateMetadata({
-  params,
-}: {
-  params: { slug: string };
-}): Promise<Metadata> {
-  const video = getVideoTutorial(params.slug);
-  if (!video) return { title: 'Not Found' };
-  const title = pageTitle(video);
-  const description = pageDescription(video);
-  const url = `${BASE_URL}/en${videoTutorialPath(video.slug)}`;
+function courseDescription(course: VideoCourse): string {
+  const minutes = Math.max(1, Math.round((course.phone.seconds ?? 0) / 60));
+  const withVideo = `${course.question} A ${minutes}-minute video in ${course.chapters.length} chapters, with the steps and a full transcript.`;
+  return withVideo.length <= DESCRIPTION_LIMIT ? withVideo : course.question;
+}
+
+/** Shared by short videos and courses: the page's title, description and video thumbnail. */
+async function videoMetadata(
+  slug: string,
+  title: string,
+  description: string,
+  upload: { link: string; videoId: string },
+  alt: string,
+): Promise<Metadata> {
+  const url = `${BASE_URL}/en${videoTutorialPath(slug)}`;
   const thumbnail = youtubeThumbnail(
-    (await currentUploads({ [video.phone.link]: video.phone.videoId }))[
-      video.phone.link
-    ],
+    (await currentUploads({ [upload.link]: upload.videoId }))[upload.link],
   );
   return {
     title,
@@ -64,14 +75,7 @@ export async function generateMetadata({
       url,
       type: 'video.other',
       locale: 'en_US',
-      images: [
-        {
-          url: thumbnail,
-          width: 480,
-          height: 360,
-          alt: howToTitle(video.title),
-        },
-      ],
+      images: [{ url: thumbnail, width: 480, height: 360, alt }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -79,11 +83,58 @@ export async function generateMetadata({
       description,
       images: [thumbnail],
     },
-    alternates: englishOnlyAlternates(videoTutorialPath(video.slug)),
+    alternates: englishOnlyAlternates(videoTutorialPath(slug)),
   };
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: { slug: string };
+}): Promise<Metadata> {
+  const course = getVideoCourse(params.slug);
+  if (course) {
+    return videoMetadata(
+      course.slug,
+      `${course.title} | The Daisy app video`,
+      courseDescription(course),
+      course.phone,
+      course.title,
+    );
+  }
+  const video = getVideoTutorial(params.slug);
+  if (!video) return { title: 'Not Found' };
+  return videoMetadata(
+    video.slug,
+    pageTitle(video),
+    pageDescription(video),
+    video.phone,
+    howToTitle(video.title),
+  );
+}
+
 export default async function VideoTutorialPage({
+  params,
+  searchParams = {},
+}: {
+  params: { locale: string; slug: string };
+  searchParams?: { t?: string | string[] };
+}) {
+  const course = getVideoCourse(params.slug);
+  if (course) {
+    // The videos are in English only, so the Arabic address opens the English page.
+    if (params.locale !== VIDEO_TUTORIALS_LOCALE) {
+      redirect(`/${VIDEO_TUTORIALS_LOCALE}${videoTutorialPath(course.slug)}`);
+    }
+    return VideoCoursePage({
+      course,
+      start: startFromQuery(searchParams.t, course.phone.seconds),
+    });
+  }
+  return ShortVideoPage({ params });
+}
+
+async function ShortVideoPage({
   params,
 }: {
   params: { locale: string; slug: string };

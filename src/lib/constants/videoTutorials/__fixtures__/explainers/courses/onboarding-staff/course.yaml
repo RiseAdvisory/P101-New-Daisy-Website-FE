@@ -1,0 +1,13 @@
+role: staff
+title: { en: Get started as a staff member }
+question: { en: 'How do I get started as a staff member in The Daisy app?' }
+chapters:
+  - staff-welcome
+  - staff-get-around
+  - staff-move-between-days-and-views
+  - staff-set-your-preferences
+  - staff-choose-your-footer-tabs # last of the basics: it adds Clients, which the staff chapters then tap
+  - staff-your-schedule
+  - staff-find-a-client
+  - staff-add-a-note
+  - staff-whats-next

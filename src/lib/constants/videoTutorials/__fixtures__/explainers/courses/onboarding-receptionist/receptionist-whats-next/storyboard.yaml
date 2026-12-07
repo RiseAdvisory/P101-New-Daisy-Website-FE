@@ -1,0 +1,8 @@
+chapter: { en: "What's next" }
+steps:
+  - kind: done
+    caption: { en: "You're all set" }
+    say:
+      {
+        en: 'You can now run the front desk in The Daisy app, from booking to payment. A short video covers each task.',
+      }

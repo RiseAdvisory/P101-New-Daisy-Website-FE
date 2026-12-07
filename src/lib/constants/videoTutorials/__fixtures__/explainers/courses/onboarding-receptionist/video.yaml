@@ -1,0 +1,50 @@
+# Cut from the Explainers repo for the website tests: the joined take, its length and chapter starts.
+# The published block is MADE UP: no course was published when this fixture was made (2026-12-07).
+versions:
+  - take: join-20261206-195210
+    joined_at: 2026-12-06T16:55:37+00:00
+    seconds: 517.236
+    chapters:
+      - chapter: receptionist-welcome
+        start: 0
+      - chapter: receptionist-get-around
+        start: 15.53
+      - chapter: receptionist-move-between-days-and-views
+        start: 42.17
+      - chapter: receptionist-set-your-preferences
+        start: 64.94
+      - chapter: receptionist-choose-your-footer-tabs
+        start: 109.02
+      - chapter: receptionist-see-what-needs-you-now
+        start: 146.93
+      - chapter: receptionist-confirm-a-new-booking
+        start: 171.79
+      - chapter: receptionist-answer-your-clients-messages
+        start: 191.2
+      - chapter: receptionist-book-an-appointment
+        start: 234.7
+      - chapter: receptionist-add-a-new-client
+        start: 261.46
+      - chapter: receptionist-move-an-appointment
+        start: 287.21
+      - chapter: receptionist-cancel-an-appointment
+        start: 314.51
+      - chapter: receptionist-check-a-client-in
+        start: 334.3
+      - chapter: receptionist-check-out
+        start: 355.45
+      - chapter: receptionist-send-a-payment-link
+        start: 377.09
+      - chapter: receptionist-mark-a-no-show
+        start: 416.29
+      - chapter: receptionist-find-a-booking-or-an-order
+        start: 436.4
+      - chapter: receptionist-block-a-staff-members-time
+        start: 479.12
+      - chapter: receptionist-whats-next
+        start: 504.8
+published:
+  take: join-20261206-195210
+  video_id: FixtureRcp1
+  link: https://jointhedaisy.com/watch/onboarding-receptionist
+  published_at: 2026-12-08T10:00:00+03:00

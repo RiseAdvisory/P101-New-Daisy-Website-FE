@@ -1,0 +1,23 @@
+chapter: { en: 'Confirm a new booking' }
+reuses: confirm-a-new-booking@f805733f5e8b
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Confirm a new booking' }
+    say:
+      {
+        en: 'Accept a new booking that a client made with your business online.',
+      }
+  - kind: how
+    caption: { en: 'Open the booking' }
+    say: { en: 'Open the new booking from your schedule. It shows Confirming.' }
+  - kind: how
+    caption: { en: 'Tap Confirm' }
+    say: { en: 'Tap Confirm to accept the booking.' }
+  - kind: proof
+    caption: { en: 'Confirmed, next step ready' }
+    say:
+      {
+        en: 'The booking now shows Confirmed, with a button for its next step, such as Arrived.',
+      }

@@ -1,0 +1,29 @@
+# Walked 2026-12-05 on the receptionist phone, to checkout (nothing added or completed): the fill seeds Started
+# appointments with CHECKOUT; checkout lists Payment Link, Cash, KNET and Card machine, then Total Collected,
+# Remaining Amount Due and Complete Sale.
+chapter: { en: 'Check out and take payment' }
+reuses: check-out-and-complete-an-appointment@d1612df22490
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Check out and take payment' }
+    say:
+      {
+        en: 'When the service is done, take payment and complete the appointment.',
+      }
+  - kind: how
+    caption: { en: 'Tap Checkout' }
+    say: { en: 'On the started appointment, tap Checkout.' }
+  - kind: how
+    caption: { en: 'Add a Cash payment' }
+    say: { en: 'Choose Cash and add the payment for the amount due.' }
+  - kind: how
+    caption: { en: 'Tap Complete Sale' }
+    say: { en: 'When nothing is left to pay, tap Complete Sale.' }
+  - kind: proof
+    caption: { en: 'Completed and paid' }
+    say:
+      {
+        en: 'The appointment is now Completed, and its invoice shows it as paid.',
+      }

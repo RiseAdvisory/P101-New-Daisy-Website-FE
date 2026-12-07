@@ -1,0 +1,29 @@
+chapter: { en: 'Move an appointment' }
+reuses: change-an-appointments-date-and-time@4b62b0320895
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Move an appointment' }
+    say:
+      {
+        en: 'Move an appointment to another date and time when your client asks.',
+      }
+  - kind: how
+    caption: { en: 'Edit, then Change' }
+    say:
+      {
+        en: 'Open the appointment, tap the edit button, then tap Change beside the date.',
+      }
+  - kind: how
+    caption: { en: 'New date and time, Update' }
+    say: { en: 'Pick the new date, scroll to a later time, then tap Update.' }
+  - kind: how
+    caption: { en: 'Tap Close' }
+    say: { en: 'Check the new date and time in the cart, then tap Close.' }
+  - kind: proof
+    caption: { en: 'Moved' }
+    say:
+      {
+        en: "Your schedule now shows the appointment on its new date and time, and it's still Confirmed.",
+      }

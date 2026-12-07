@@ -1,0 +1,36 @@
+chapter: { en: Choose your footer tabs }
+reuses: choose-the-tabs-in-your-footer@8681764f4dde
+steps:
+  - kind: opener
+    caption: { en: Choose your footer tabs }
+    say:
+      {
+        en: 'Put the areas you use most in your footer, so you reach them in one tap.',
+      }
+  - kind: how
+    caption: { en: More > Preferences }
+    say: { en: 'Tap More, then Preferences.' }
+  - kind: how
+    caption: { en: Tap Customize footer }
+    say: { en: 'Under Footer Settings, tap Customize Footer.' }
+  - kind: how
+    caption: { en: Your current tabs }
+    say:
+      {
+        en: 'Your tabs are listed in order: Schedule is Tab 1, and More is fixed as the last tab.',
+      }
+  - kind: how
+    caption: { en: Tap + to add a tab }
+    say:
+      {
+        en: 'Under Available Tabs, tap the plus button beside each tab you want. Each one joins your tabs in order.',
+      }
+  - kind: how
+    caption: { en: Tap Save Changes }
+    say: { en: 'Tap Save Changes. The app takes you back to Preferences.' }
+  - kind: proof
+    caption: { en: Your new footer }
+    say:
+      {
+        en: 'Go back to your schedule. Your footer now shows the tabs you added, followed by More.',
+      }
