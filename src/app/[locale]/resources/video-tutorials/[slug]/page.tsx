@@ -126,6 +126,8 @@ export default async function VideoTutorialPage({
     if (params.locale !== VIDEO_TUTORIALS_LOCALE) {
       redirect(`/${VIDEO_TUTORIALS_LOCALE}${videoTutorialPath(course.slug)}`);
     }
+    // Called, not rendered as <VideoCoursePage />: both are async server components, and
+    // returning the result keeps the page testable outside Next (as ShortVideoPage below).
     return VideoCoursePage({
       course,
       start: startFromQuery(searchParams.t, course.phone.seconds),
