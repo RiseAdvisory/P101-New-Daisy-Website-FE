@@ -1,0 +1,14 @@
+chapter: { en: 'Welcome' }
+steps:
+  - kind: answer
+    caption: { en: 'Get started as a receptionist' }
+    say:
+      {
+        en: 'In The Daisy app, as a receptionist you run the front desk: you book appointments, check clients in and take payment.',
+      }
+  - kind: note
+    caption: { en: 'Your owner decides' }
+    say:
+      {
+        en: 'Your business owner can change what your role can do, so your app may show a little more or less.',
+      }

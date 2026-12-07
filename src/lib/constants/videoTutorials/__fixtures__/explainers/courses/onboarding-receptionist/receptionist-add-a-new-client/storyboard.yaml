@@ -1,0 +1,27 @@
+chapter: { en: 'Add a new client' }
+reuses: add-a-new-client@553a0b97d6af
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Add a new client' }
+    say:
+      { en: 'Add a client who is new to your business, so you can book them.' }
+  - kind: how
+    caption: { en: 'Search their number' }
+    say: { en: "Tap Clients, then search for your new client's mobile number." }
+  - kind: how
+    caption: { en: 'Create New Client' }
+    say:
+      {
+        en: 'When no client matches, Create New Client opens with the number already filled in.',
+      }
+  - kind: how
+    caption: { en: 'Name, then Save' }
+    say: { en: 'Enter their full name, check the country code, then tap Save.' }
+  - kind: proof
+    caption: { en: 'Client created' }
+    say:
+      {
+        en: 'The Daisy app confirms the new client and opens their Client Details.',
+      }

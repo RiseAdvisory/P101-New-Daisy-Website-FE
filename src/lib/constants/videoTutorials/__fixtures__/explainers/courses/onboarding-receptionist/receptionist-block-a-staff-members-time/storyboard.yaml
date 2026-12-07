@@ -1,0 +1,24 @@
+chapter: { en: "Block a staff member's time" }
+reuses: block-time-on-your-calendar@979355354747
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: "Block a staff member's time" }
+    say:
+      {
+        en: "Block time on a staff member's calendar when they are not available, so clients can't book it.",
+      }
+  - kind: how
+    caption: { en: 'Tap + then Block Time' }
+    say: { en: 'Tap the plus button, then Block Time.' }
+  - kind: how
+    caption: { en: 'Choose staff and date' }
+    say: { en: 'Choose the staff member, then the date.' }
+  - kind: how
+    caption: { en: 'Set the time' }
+    say: { en: 'Open Time Slot, set the start and end time, then tap Okay.' }
+  - kind: how
+    caption: { en: 'Tap Block' }
+    say:
+      { en: 'Tap Block to save it. Your calendar now shows the blocked time.' }

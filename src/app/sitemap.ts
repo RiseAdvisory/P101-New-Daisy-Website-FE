@@ -9,7 +9,7 @@ import { getPillarSitemapData } from '@/lib/constants/pillars';
 import { getAllAngleParams } from '@/lib/constants/solutions/angles';
 import { comparisonLastUpdated } from '@/lib/constants/competitors/comparisonLastUpdated';
 import { RELEASE_NOTES } from '@/lib/constants/updates/releaseNotes';
-import { videoTutorials, videoTutorialPath, VIDEO_TUTORIALS_PATH } from '@/lib/constants/videoTutorials';
+import { videoCourses, videoTutorials, videoTutorialPath, VIDEO_TUTORIALS_PATH } from '@/lib/constants/videoTutorials';
 
 const BASE_URL = 'https://www.jointhedaisy.com';
 const LOCALES = ['en', 'ar'];
@@ -195,8 +195,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority,
     alternates: { languages: { en: `${BASE_URL}/en${path}` } },
   });
+  // The onboarding courses (one video per role, in chapters) have pages beside the short videos.
+  const courseDates = videoCourses.map((c) => c.phone.publishedAt);
   const videoTutorialPages: MetadataRoute.Sitemap = [
-    englishOnly(VIDEO_TUTORIALS_PATH, latest(...videoTutorials.map(videoDate)) ?? STATIC_CONTENT_DATE, 0.6),
+    englishOnly(VIDEO_TUTORIALS_PATH, latest(...courseDates, ...videoTutorials.map(videoDate)) ?? STATIC_CONTENT_DATE, 0.6),
+    ...videoCourses.map((c) => englishOnly(videoTutorialPath(c.slug), c.phone.publishedAt, 0.6)),
     ...videoTutorials.map((v) => englishOnly(videoTutorialPath(v.slug), videoDate(v), 0.6)),
   ];
 

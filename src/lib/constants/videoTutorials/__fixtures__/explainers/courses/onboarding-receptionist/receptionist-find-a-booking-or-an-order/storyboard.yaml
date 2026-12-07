@@ -1,0 +1,41 @@
+chapter: { en: 'Find a booking or an order' }
+reuses: find-a-booking@f9154e448d9b # its last two lines are from find-an-order
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Find a booking or an order' }
+    say:
+      {
+        en: "Find any booking or order by the client's name, mobile number or order number.",
+      }
+  - kind: how
+    caption: { en: 'Tap More then Bookings & Orders' }
+    say:
+      {
+        en: 'Tap More, then Bookings and Orders under Daily Operations. The Bookings tab opens first.',
+      }
+  - kind: how
+    caption: { en: 'Search by order number' }
+    say: { en: "Tap the search bar and type the booking's order number." }
+  - kind: how
+    caption: { en: 'Tap the booking' }
+    say: { en: 'Tap the booking card to open it.' }
+  - kind: how
+    caption: { en: 'Appointment details' }
+    say:
+      {
+        en: 'Appointment details opens with the staff, client, service, notes, start and end time, and payment status.',
+      }
+  - kind: how
+    caption: { en: 'Orders, then View order' }
+    say:
+      {
+        en: 'For an order, go back, tap the Orders tab, search the same way, then tap View Order.',
+      }
+  - kind: proof
+    caption: { en: 'Order Details' }
+    say:
+      {
+        en: 'Order Details shows the service, staff and time, then the payments, total and balance due.',
+      }

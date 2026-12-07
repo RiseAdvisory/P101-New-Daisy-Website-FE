@@ -1,0 +1,29 @@
+chapter: { en: 'See what needs you now' }
+reuses: see-what-needs-your-attention-now@b3be341a0521
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'See what needs you now' }
+    say:
+      {
+        en: 'Actions lists the appointments that need you now, and the ones coming up later.',
+      }
+  - kind: how
+    caption: { en: 'Tap Actions' }
+    say: { en: 'Tap Actions at the bottom of the screen.' }
+  - kind: how
+    caption: { en: 'Quick Actions' }
+    say:
+      {
+        en: 'Under Quick Actions, find the appointments starting within the hour, each with its next step.',
+      }
+  - kind: how
+    caption: { en: 'Upcoming' }
+    say: { en: 'Scroll to Upcoming for your confirmed appointments later on.' }
+  - kind: proof
+    caption: { en: 'Listed once' }
+    say:
+      {
+        en: 'Each appointment is listed once, under Quick Actions or under Upcoming.',
+      }

@@ -1,0 +1,43 @@
+chapter: { en: Set your preferences }
+reuses: change-your-personal-preferences@30a6f3a89a18
+setup:
+  start_gender: Men # as the short video: saved before the take with a country other than Kuwait; restored after it
+  country: Kuwait
+  gender: Women
+steps:
+  - kind: opener
+    caption: { en: Set your preferences }
+    say: { en: 'Choose the country, language and gender the app uses for you.' }
+  - kind: how
+    caption: { en: More > Preferences }
+    say: { en: 'Tap More, then Preferences. The Workspace tab opens first.' }
+  - kind: how
+    caption: { en: Tap Personal }
+    say:
+      {
+        en: 'Tap the Personal tab to see Select Country, Select Language and Select Gender.',
+      }
+  - kind: how
+    caption: { en: Search and pick your country }
+    say:
+      {
+        en: 'Tap Select Country, type Kuwait in the search box, then tap Kuwait.',
+      }
+  - kind: how
+    caption: { en: Choose your language }
+    say: { en: 'Under Select Language, keep English, or choose Arabic.' }
+  - kind: how
+    caption: { en: Choose your gender }
+    say: { en: 'Under Select Gender, choose Women.' }
+  - kind: how
+    caption: { en: Tap Apply Changes }
+    say:
+      {
+        en: 'Tap Apply Changes. The app saves your preferences and takes you back to More.',
+      }
+  - kind: proof
+    caption: { en: Your choices are saved }
+    say:
+      {
+        en: 'Open Preferences and the Personal tab again, and Kuwait and Women are still selected.',
+      }

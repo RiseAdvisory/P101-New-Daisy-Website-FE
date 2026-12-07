@@ -1,0 +1,23 @@
+role: receptionist
+title: { en: Get started as a receptionist }
+question: { en: 'How do I get started as a receptionist in The Daisy app?' }
+chapters:
+  - receptionist-welcome
+  - receptionist-get-around
+  - receptionist-move-between-days-and-views
+  - receptionist-set-your-preferences
+  - receptionist-choose-your-footer-tabs
+  - receptionist-see-what-needs-you-now
+  - receptionist-confirm-a-new-booking
+  - receptionist-answer-your-clients-messages
+  - receptionist-book-an-appointment
+  - receptionist-add-a-new-client
+  - receptionist-move-an-appointment
+  - receptionist-cancel-an-appointment
+  - receptionist-check-a-client-in
+  - receptionist-check-out
+  - receptionist-send-a-payment-link
+  - receptionist-mark-a-no-show
+  - receptionist-find-a-booking-or-an-order
+  - receptionist-block-a-staff-members-time
+  - receptionist-whats-next

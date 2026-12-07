@@ -1,0 +1,24 @@
+# Cut from the Explainers repo for the website tests.
+topics:
+  - title: 'The Daisy app for business: Appointments and calendar'
+    description: Short videos showing how to book, change and keep track of
+      appointments, and block time on your calendar, in The Daisy app for
+      business.
+    sections:
+      - vendor-app/schedule-managment
+      - vendor-app/flows/create--edit-appointment
+      - vendor-app/flows/block-calendar-slots
+      - vendor-app/flows/promotion-scheduling---flash
+    videos:
+      - create-an-appointment
+      - go-to-another-day-on-your-calendar
+  - title: 'The Daisy app for business: Getting started'
+    description:
+      'One crash course for each role in a business that uses The Daisy
+      app: staff, receptionist, manager and owner. Each one shows how to get
+      around the app, then the features that role uses.'
+    videos:
+      - onboarding-staff
+      - onboarding-receptionist
+      - onboarding-manager
+      - onboarding-owner

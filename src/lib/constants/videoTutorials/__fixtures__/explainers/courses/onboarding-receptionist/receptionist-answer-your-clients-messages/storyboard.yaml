@@ -1,0 +1,52 @@
+# PD-7862 is on staging (release d165f8338, 2026-12-05). Walked 2026-12-06 08:00 Kuwait on a demo session: the
+# Start seeded the 4 samples (3 open, 1 resolved, one in Arabic) on Kuwait City's WhatsApp, clients on 000 numbers,
+# and nothing else; one demo-message "in" call put the nails sample on top with 1 new, live. Resolve is on the
+# status button (Change Status sheet: Resolve, Close, Assign To AI, then Okay); the top-right button is More options
+# (Archive, Mute, Delete). Typing and sending is allowed in the sample conversations only (founder, 2026-11-29).
+# Never choose "Assign To AI" (it spends the demo's AI credits); never open a conversation that is not a sample.
+chapter: { en: "Answer your clients' messages" }
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: "Answer your clients' messages" }
+    say:
+      {
+        en: 'Read the messages your clients send your business, and answer them from the app.',
+      }
+  - kind: how
+    caption: { en: 'More > Communication' }
+    say: { en: 'Tap More, then Communication, then Conversations.' }
+  - kind: how
+    caption: { en: 'All Conversations' }
+    say:
+      {
+        en: "All Conversations lists your clients' chats, with the newest message first.",
+      }
+  - kind: how
+    caption: { en: 'A new message' }
+    # live: POST /api/v1/vendors/messaging/conversations/{id}/demo-message {"direction": "in", "text": "Yes please,
+    # 4 pm is perfect."} into the open sample about moving a nails appointment, sent while this line plays; as the
+    # receptionist's own login from inside the app (walked 2026-12-06: 201, on top with 1 new within 4 s)
+    say:
+      {
+        en: 'When a client writes, their chat moves to the top and shows how many messages are new.',
+      }
+  - kind: how
+    caption: { en: 'Tap the chat' }
+    say: { en: 'Tap the chat to read the whole conversation.' }
+  - kind: how
+    caption: { en: 'Type and send' }
+    # typed in the sample only ("Done! See you tomorrow at 4 pm."); a text reply is saved as sent, never delivered
+    say:
+      { en: 'Type your answer in the Message box, then tap the send button.' }
+  - kind: how
+    caption: { en: 'Change Status > Resolve' }
+    say:
+      {
+        en: 'When nothing more is needed, tap the status button at the top of the chat, choose Resolve, then tap Okay.',
+      }
+  - kind: proof
+    caption: { en: 'Under Resolved' }
+    say:
+      { en: 'Go back and tap Resolved. The chat is now listed under Resolved.' }

@@ -1,0 +1,54 @@
+title: { en: Create an appointment }
+question:
+  { en: 'How do I create an appointment for a client in The Daisy app?' }
+testrail:
+  section: 'Vendor App › Flows › Create & Edit Appointment'
+  section_id: 256
+  cases: [C3139, C3141, C3145, C3188, C3146, C3147]
+sources: {}
+audience: vendor staff with the 'order' permission
+setup:
+  client: Client Name
+  service: Haircut
+  specialist: Staff Name
+  day: next empty day
+length_note: null
+steps:
+  - kind: answer
+    caption: { en: Create an appointment }
+    say:
+      {
+        en: 'In The Daisy app, you can book an appointment for a client in a few taps.',
+      }
+  - kind: how
+    caption: { en: Tap + then New Appointment }
+    say: { en: 'Tap the plus button, then New Appointment.' }
+    shows: [C3139]
+  - kind: how
+    caption: { en: Select your client }
+    say:
+      {
+        en: 'Search for your client by name or phone number, then select them.',
+      }
+    shows: [C3139]
+  - kind: how
+    caption: { en: Choose the service }
+    say: { en: Choose the service. }
+    shows: [C3141]
+  - kind: how
+    caption: { en: 'Specialist, date & time' }
+    say:
+      {
+        en: 'Pick a specialist and a date, scroll to the time you want, then tap Add at that time.',
+      }
+    shows: [C3145, C3188]
+  - kind: how
+    caption: { en: 'Tap Confirm & Close' }
+    say: { en: Check the details and tap Confirm and Close. }
+    shows: [C3146, C3147]
+  - kind: done
+    caption: { en: "Done! It's in your Schedule" }
+    say:
+      {
+        en: "That's how you create an appointment in The Daisy app: it's in your schedule, in both the list and the calendar view.",
+      }

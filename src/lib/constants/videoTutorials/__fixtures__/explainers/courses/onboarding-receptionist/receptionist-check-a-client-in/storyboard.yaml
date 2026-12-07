@@ -1,0 +1,23 @@
+chapter: { en: 'Check a client in' }
+reuses: update-an-appointments-status@2fdd4d0ee648
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Check a client in' }
+    say:
+      {
+        en: "Keep each appointment's status up to date as your client arrives and the service starts.",
+      }
+  - kind: how
+    caption: { en: 'Tap Arrived' }
+    say: { en: 'When your client arrives, tap Arrived on their appointment.' }
+  - kind: how
+    caption: { en: 'Tap Started' }
+    say: { en: 'When the service begins, tap Started.' }
+  - kind: proof
+    caption: { en: 'Next up: Checkout' }
+    say:
+      {
+        en: 'The appointment now shows Started, and only the next step, Checkout, is offered.',
+      }

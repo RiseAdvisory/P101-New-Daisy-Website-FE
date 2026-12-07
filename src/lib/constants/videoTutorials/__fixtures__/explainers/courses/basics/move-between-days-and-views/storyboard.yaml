@@ -1,0 +1,26 @@
+chapter: { en: Move between days and views }
+reuses: go-to-another-day-on-your-calendar@681eb3dc8ab0
+setup:
+  schedule_view: list # the chapter starts in the list view and ends back in it
+steps:
+  - kind: opener
+    caption: { en: Move between days and views }
+    say:
+      {
+        en: 'Your schedule shows one day at a time, as a list or as a calendar.',
+      }
+  - kind: how
+    caption: { en: Tap the calendar icon }
+    say: { en: 'Tap the calendar icon at the top of your schedule.' } # from switch-between-list-and-calendar-view
+  - kind: how
+    caption: { en: Tap a day }
+    say:
+      {
+        en: "Tap a later day in the row of dates at the top of your calendar to see that day's appointments.",
+      }
+  - kind: how
+    caption: { en: Tap Today }
+    say: { en: 'Tap Today to jump back to the current date.' }
+  - kind: how
+    caption: { en: Tap the list icon }
+    say: { en: 'Tap the list icon to go back to the list view.' } # from switch-between-list-and-calendar-view

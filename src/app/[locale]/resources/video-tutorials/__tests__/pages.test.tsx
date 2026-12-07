@@ -6,7 +6,11 @@ import VideoTutorialPage, {
   generateMetadata,
   generateStaticParams,
 } from '../[slug]/page';
-import { videoTutorials, howToTitle } from '@/lib/constants/videoTutorials';
+import {
+  videoCourses,
+  videoTutorials,
+  howToTitle,
+} from '@/lib/constants/videoTutorials';
 
 jest.mock('@vercel/global-config', () => ({ getAll: jest.fn() }));
 jest.mock('next/navigation', () => ({
@@ -34,8 +38,10 @@ describe('/resources/video-tutorials/[slug]', () => {
     mockGetAll.mockResolvedValue({});
   });
 
-  it('has a page for every video', () => {
-    expect(generateStaticParams()).toHaveLength(videoTutorials.length);
+  it('has a page for every video and every onboarding course', () => {
+    expect(generateStaticParams()).toHaveLength(
+      videoTutorials.length + videoCourses.length,
+    );
   });
 
   it('shows the question as a how-to heading, the answer, the steps and the full transcript', async () => {
@@ -179,7 +185,9 @@ describe('/resources/video-tutorials', () => {
       ).not.toBeNull();
     }
     const list = jsonLd(container).find((s) => s['@type'] === 'ItemList')!;
-    expect(list.numberOfItems).toBe(videoTutorials.length);
+    expect(list.numberOfItems).toBe(
+      videoTutorials.length + videoCourses.length,
+    );
   });
 
   it('sends the Arabic address to the English page', async () => {

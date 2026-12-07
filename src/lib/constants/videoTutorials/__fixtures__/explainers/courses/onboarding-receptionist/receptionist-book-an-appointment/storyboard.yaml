@@ -1,0 +1,29 @@
+chapter: { en: 'Book an appointment' }
+reuses: create-an-appointment@89bd8d074c56
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Book an appointment' }
+    say: { en: 'Book an appointment for a client who calls or walks in.' }
+  - kind: how
+    caption: { en: 'Tap + then New Appointment' }
+    say: { en: 'Tap the plus button, then New Appointment.' }
+  - kind: how
+    caption: { en: 'Select your client' }
+    say:
+      {
+        en: 'Search for your client by name or phone number, then select them.',
+      }
+  - kind: how
+    caption: { en: 'Choose the service' }
+    say: { en: 'Choose the service.' }
+  - kind: how
+    caption: { en: 'Specialist, date & time' }
+    say:
+      {
+        en: 'Pick a specialist and a date, scroll to the time you want, then tap Add at that time.',
+      }
+  - kind: how
+    caption: { en: 'Tap Confirm & Close' }
+    say: { en: 'Check the details and tap Confirm and Close.' }

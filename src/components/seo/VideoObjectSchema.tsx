@@ -11,6 +11,16 @@ interface VideoObjectSchemaProps {
   /** The narration, word for word. */
   transcript?: string;
   inLanguage?: string;
+  /**
+   * The video's chapters, as Clips: search engines can show them as key moments. Each url must
+   * open the page with the video starting at the clip (the course pages read ?t=<seconds>).
+   */
+  clips?: {
+    name: string;
+    startOffset: number;
+    endOffset: number;
+    url: string;
+  }[];
 }
 
 /**
@@ -27,6 +37,7 @@ export function VideoObjectSchema({
   duration,
   transcript,
   inLanguage = 'en',
+  clips,
 }: VideoObjectSchemaProps) {
   const schema = {
     '@context': 'https://schema.org',
@@ -40,6 +51,9 @@ export function VideoObjectSchema({
     url,
     inLanguage,
     ...(transcript ? { transcript } : {}),
+    ...(clips?.length
+      ? { hasPart: clips.map((clip) => ({ '@type': 'Clip', ...clip })) }
+      : {}),
     publisher: {
       '@type': 'Organization',
       name: 'The Daisy',

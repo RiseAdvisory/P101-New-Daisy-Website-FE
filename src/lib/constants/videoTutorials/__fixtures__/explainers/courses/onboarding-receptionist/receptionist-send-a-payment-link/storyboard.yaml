@@ -1,0 +1,35 @@
+# Walked 2026-12-05 on the receptionist phone, to the Payment Link sheet (no link generated): its Amount field is
+# empty and its button reads the amount still due ("61 KD LINK"); an empty amount takes the amount due.
+chapter: { en: 'Send a payment link' }
+reuses: send-a-payment-link@3a41a731ae04
+setup:
+  footer: 'Schedule, Actions, Clients' # as the footer chapter left it
+steps:
+  - kind: opener
+    caption: { en: 'Send a payment link' }
+    say:
+      {
+        en: 'Or send your client a payment link, so they pay online from their own phone.',
+      }
+  - kind: how
+    caption: { en: 'Tap Payment Link' }
+    say:
+      { en: 'Tap Payment Link; its button already shows the amount still due.' }
+  - kind: how
+    caption: { en: 'Generate and share' }
+    say:
+      {
+        en: 'Tap the amount button to generate the link, then copy it or share it with your client.',
+      }
+  - kind: how
+    caption: { en: "On your client's phone" }
+    say:
+      {
+        en: 'Your client opens the link on their phone and pays by card on the payment page.',
+      }
+  - kind: proof
+    caption: { en: 'Payment collected' }
+    say:
+      {
+        en: 'Back in checkout, the link shows Successful, Total Collected includes the payment, and the appointment shows Paid.',
+      }
