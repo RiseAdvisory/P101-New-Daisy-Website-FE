@@ -86,6 +86,19 @@ describe('/resources/video-tutorials/[slug]', () => {
     ]);
   });
 
+  it('puts the video before the title in the HTML, so a phone opens on it', async () => {
+    const { container } = render(
+      await VideoTutorialPage({
+        params: { locale: 'en', slug: phoneOnly.slug },
+      }),
+    );
+    const player = container.querySelector('iframe')!;
+    const title = screen.getByRole('heading', { level: 1 });
+    expect(
+      title.compareDocumentPosition(player) & Node.DOCUMENT_POSITION_PRECEDING,
+    ).toBeTruthy();
+  });
+
   it('marks the page up as a video, a how-to and a breadcrumb, with the transcript in the video data', async () => {
     const { container } = render(
       await VideoTutorialPage({

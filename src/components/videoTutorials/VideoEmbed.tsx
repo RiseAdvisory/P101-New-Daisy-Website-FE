@@ -26,9 +26,12 @@ export function VideoEmbed({
   id,
   start,
 }: VideoEmbedProps) {
+  // An upright player is never taller than the screen below the fixed header (9rem leaves
+  // room for it), so the whole video and its controls show, on a phone and when it is pinned
+  // beside a long list on a short laptop screen. Browsers without svh use the 340px width.
   const frame =
     orientation === 'portrait'
-      ? 'mx-auto aspect-[9/16] w-full max-w-[340px]'
+      ? 'mx-auto aspect-[9/16] w-full max-w-[340px] supports-[height:100svh]:max-w-[min(340px,calc((100svh_-_9rem)*9/16))]'
       : 'aspect-video w-full';
   return (
     <div

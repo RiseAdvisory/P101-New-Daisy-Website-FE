@@ -201,75 +201,80 @@ async function ShortVideoPage({
         steps={video.steps.map((s) => ({ name: s.caption, text: s.say }))}
       />
 
-      {/* Question, answer, then the video beside its steps */}
-      <section className="bg-[#F8F5F3] px-4 py-12 md:py-16">
-        <div className="mx-auto max-w-5xl">
-          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[#586968]">
-            <Link
-              href={`/${locale}${VIDEO_TUTORIALS_PATH}`}
-              className="hover:text-primary"
-            >
-              Video tutorials
-            </Link>
-            {topic && (
-              <>
-                <span className="mx-2">/</span>
-                <Link
-                  href={`/${locale}${VIDEO_TUTORIALS_PATH}#${topic.slug}`}
-                  className="hover:text-primary"
-                >
-                  {topic.label}
-                </Link>
-              </>
-            )}
-          </nav>
-          <h1 className="mb-4 text-3xl font-bold text-[#172524] md:text-5xl">
-            {heading}
-          </h1>
-          <p
-            className="max-w-3xl text-lg leading-relaxed text-[#455150]"
-            data-geo-answer="true"
-          >
-            {intro}
-          </p>
-
-          <div className="mt-10 grid items-start gap-10 md:grid-cols-[340px_1fr]">
+      {/* The video comes first, so a phone opens on it. On a wider screen it stays on the
+          left, beside the title and the steps (CSS only, so the server sends one page for all). */}
+      <section className="bg-[#F8F5F3] px-4 pb-12 pt-6 md:py-16">
+        <div className="mx-auto grid max-w-5xl items-start gap-x-10 gap-y-8 md:grid-cols-[340px_1fr] md:grid-rows-[auto_1fr]">
+          <div className="md:sticky md:top-32 md:row-span-2">
             <VideoEmbed
               videoId={phoneId}
               title={heading}
               orientation="portrait"
             />
-            <div>
-              <h2 className="mb-6 text-2xl font-bold text-[#172524]">Steps</h2>
-              <ol className="space-y-4">
-                {video.steps.map((step, index) => (
-                  <li
-                    key={index}
-                    className="rounded-2xl border border-[#E8E9E9] bg-white p-5 shadow-sm"
+          </div>
+          <div>
+            <nav
+              aria-label="Breadcrumb"
+              className="mb-4 text-sm text-[#586968]"
+            >
+              <Link
+                href={`/${locale}${VIDEO_TUTORIALS_PATH}`}
+                className="hover:text-primary"
+              >
+                Video tutorials
+              </Link>
+              {topic && (
+                <>
+                  <span className="mx-2">/</span>
+                  <Link
+                    href={`/${locale}${VIDEO_TUTORIALS_PATH}#${topic.slug}`}
+                    className="hover:text-primary"
                   >
-                    <div className="flex items-start gap-4">
-                      <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
-                        {index + 1}
-                      </span>
-                      <div>
-                        <h3 className="text-lg font-bold text-[#172524]">
-                          {step.caption}
-                        </h3>
-                        <p className="mt-1 text-[#455150]">{step.say}</p>
-                      </div>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-              {video.proof && (
-                <div className="mt-6 rounded-2xl border border-primaryBtn/30 bg-primary/5 p-5">
-                  <h3 className="mb-1 text-lg font-bold text-[#172524]">
-                    How you know it worked
-                  </h3>
-                  <p className="text-[#455150]">{video.proof}</p>
-                </div>
+                    {topic.label}
+                  </Link>
+                </>
               )}
-            </div>
+            </nav>
+            <h1 className="mb-4 text-3xl font-bold text-[#172524] lg:text-4xl">
+              {heading}
+            </h1>
+            <p
+              className="text-lg leading-relaxed text-[#455150]"
+              data-geo-answer="true"
+            >
+              {intro}
+            </p>
+          </div>
+          <div>
+            <h2 className="mb-6 text-2xl font-bold text-[#172524]">Steps</h2>
+            <ol className="space-y-4">
+              {video.steps.map((step, index) => (
+                <li
+                  key={index}
+                  className="rounded-2xl border border-[#E8E9E9] bg-white p-5 shadow-sm"
+                >
+                  <div className="flex items-start gap-4">
+                    <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 className="text-lg font-bold text-[#172524]">
+                        {step.caption}
+                      </h3>
+                      <p className="mt-1 text-[#455150]">{step.say}</p>
+                    </div>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            {video.proof && (
+              <div className="mt-6 rounded-2xl border border-primaryBtn/30 bg-primary/5 p-5">
+                <h3 className="mb-1 text-lg font-bold text-[#172524]">
+                  How you know it worked
+                </h3>
+                <p className="text-[#455150]">{video.proof}</p>
+              </div>
+            )}
           </div>
         </div>
       </section>
