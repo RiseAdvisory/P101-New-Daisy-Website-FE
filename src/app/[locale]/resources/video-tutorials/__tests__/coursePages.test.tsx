@@ -82,6 +82,15 @@ describe('/resources/video-tutorials/onboarding-<role>', () => {
     expect(screen.getByText(/Length 8:37/)).toHaveTextContent('19 chapters');
   });
 
+  it('puts the video before the title in the HTML, so a phone opens on it', async () => {
+    const { container } = await renderCourse();
+    const player = container.querySelector('iframe')!;
+    const title = screen.getByRole('heading', { level: 1 });
+    expect(
+      title.compareDocumentPosition(player) & Node.DOCUMENT_POSITION_PRECEDING,
+    ).toBeTruthy();
+  });
+
   it('lists every chapter with its start as m:ss, in order', async () => {
     await renderCourse();
     const titles = chapterList()
