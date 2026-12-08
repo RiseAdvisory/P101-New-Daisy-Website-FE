@@ -5,7 +5,10 @@ interface VideoEmbedProps {
   title: string;
   /** Phone videos are filmed upright (9:16); iPad and desktop videos are wide (16:9). */
   orientation: 'portrait' | 'landscape';
-  /** Load the player only when it scrolls near the screen. Leave off for the page's main video. */
+  /**
+   * Load the player only when it scrolls near the screen. Leave off for the page's main video,
+   * unless which video comes first depends on the screen size.
+   */
   lazy?: boolean;
   /** The player's id, so chapter links can play it from a chapter (see ChapterLink). */
   id?: string;
@@ -26,13 +29,15 @@ export function VideoEmbed({
   id,
   start,
 }: VideoEmbedProps) {
-  // An upright player is never taller than the screen below the fixed header (9rem leaves
-  // room for it), so the whole video and its controls show, on a phone and when it is pinned
-  // beside a long list on a short laptop screen. Browsers without svh use the 340px width.
+  // A player is never taller than the screen below the fixed header, so the whole video and
+  // its controls show: an upright one on a phone and when it is pinned beside a long list on
+  // a short laptop screen (9rem leaves room for the header), a wide one at the top of the page
+  // on a short laptop screen or a phone held sideways (12rem also leaves the page's top
+  // padding). Browsers without svh units use the full width.
   const frame =
     orientation === 'portrait'
       ? 'mx-auto aspect-[9/16] w-full max-w-[340px] supports-[height:100svh]:max-w-[min(340px,calc((100svh_-_9rem)*9/16))]'
-      : 'aspect-video w-full';
+      : 'mx-auto aspect-video w-full supports-[height:100svh]:max-w-[calc((100svh_-_12rem)*16/9)]';
   return (
     <div
       className={`${frame} overflow-hidden rounded-2xl bg-[#172524] shadow-sm`}

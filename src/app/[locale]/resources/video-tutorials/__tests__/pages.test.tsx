@@ -99,6 +99,39 @@ describe('/resources/video-tutorials/[slug]', () => {
     ).toBeTruthy();
   });
 
+  it('opens on the phone video on a phone, and on the iPad and desktop video on a bigger screen', async () => {
+    const { container } = render(
+      await VideoTutorialPage({
+        params: { locale: 'en', slug: withTablet.slug },
+      }),
+    );
+    const [phone, wide] = Array.from(container.querySelectorAll('iframe'));
+    expect(phone.getAttribute('src')).toContain(withTablet.phone.videoId);
+    expect(wide.getAttribute('src')).toContain(withTablet.tablet!.videoId);
+    // A phone gets the HTML order: its video first, above the title.
+    const title = screen.getByRole('heading', { level: 1 });
+    expect(
+      title.compareDocumentPosition(phone) & Node.DOCUMENT_POSITION_PRECEDING,
+    ).toBeTruthy();
+    // From 640px wide (iPads and computers) CSS puts the wide video at the top and the phone
+    // video at the bottom. jsdom does no layout, so this checks the classes that do it.
+    const phoneSection = phone.closest('section')!;
+    const wideSection = wide.closest('section')!;
+    expect(phoneSection.parentElement).toBe(wideSection.parentElement);
+    expect(phoneSection.parentElement).toHaveClass('flex', 'flex-col');
+    expect(wideSection).toHaveClass('sm:order-first');
+    expect(phoneSection).toHaveClass('sm:order-last');
+    // Both transcripts stay on the page.
+    const transcript = screen.getByRole('heading', {
+      name: 'Transcript',
+    }).parentElement!;
+    for (const line of [
+      ...withTablet.transcript,
+      ...withTablet.tablet!.transcript,
+    ])
+      expect(transcript).toHaveTextContent(line);
+  });
+
   it('marks the page up as a video, a how-to and a breadcrumb, with the transcript in the video data', async () => {
     const { container } = render(
       await VideoTutorialPage({

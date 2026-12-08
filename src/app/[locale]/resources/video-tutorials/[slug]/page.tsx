@@ -163,6 +163,111 @@ async function ShortVideoPage({
   const tabletId = video.tablet ? ids[video.tablet.link] : undefined;
   const pageUrl = `${BASE_URL}/${locale}${videoTutorialPath(video.slug)}`;
   const intro = [video.answer, ...video.why].join(' ');
+  /** The iPad and desktop version, with its current upload, when there is one. */
+  const wide =
+    video.tablet && tabletId
+      ? { ...video.tablet, videoId: tabletId }
+      : undefined;
+
+  const titleBlock = (
+    <div>
+      <nav aria-label="Breadcrumb" className="mb-4 text-sm text-[#586968]">
+        <Link
+          href={`/${locale}${VIDEO_TUTORIALS_PATH}`}
+          className="hover:text-primary"
+        >
+          Video tutorials
+        </Link>
+        {topic && (
+          <>
+            <span className="mx-2">/</span>
+            <Link
+              href={`/${locale}${VIDEO_TUTORIALS_PATH}#${topic.slug}`}
+              className="hover:text-primary"
+            >
+              {topic.label}
+            </Link>
+          </>
+        )}
+      </nav>
+      <h1 className="mb-4 text-3xl font-bold text-[#172524] lg:text-4xl">
+        {heading}
+      </h1>
+      <p
+        className="text-lg leading-relaxed text-[#455150]"
+        data-geo-answer="true"
+      >
+        {intro}
+      </p>
+    </div>
+  );
+
+  const stepsBlock = (
+    <div>
+      <h2 className="mb-6 text-2xl font-bold text-[#172524]">Steps</h2>
+      <ol className="space-y-4">
+        {video.steps.map((step, index) => (
+          <li
+            key={index}
+            className="rounded-2xl border border-[#E8E9E9] bg-white p-5 shadow-sm"
+          >
+            <div className="flex items-start gap-4">
+              <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
+                {index + 1}
+              </span>
+              <div>
+                <h3 className="text-lg font-bold text-[#172524]">
+                  {step.caption}
+                </h3>
+                <p className="mt-1 text-[#455150]">{step.say}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+      {video.proof && (
+        <div className="mt-6 rounded-2xl border border-primaryBtn/30 bg-primary/5 p-5">
+          <h3 className="mb-1 text-lg font-bold text-[#172524]">
+            How you know it worked
+          </h3>
+          <p className="text-[#455150]">{video.proof}</p>
+        </div>
+      )}
+    </div>
+  );
+
+  // The narration, word for word. The iPad and desktop version says nearly the same, so its
+  // transcript sits here too, folded, rather than beside its player, which is at the top of
+  // the page on a bigger screen.
+  const transcriptSection = (
+    <section className="px-4 py-12">
+      <div className="mx-auto max-w-5xl">
+        <h2 className="mb-2 text-2xl font-bold text-[#172524]">Transcript</h2>
+        <p className="mb-6 text-sm text-[#586968]">
+          {wide
+            ? 'What the phone video says, word for word.'
+            : 'What the video says, word for word.'}
+        </p>
+        <div className="space-y-3 text-lg leading-relaxed text-[#455150]">
+          {video.transcript.map((line, index) => (
+            <p key={index}>{line}</p>
+          ))}
+        </div>
+        {wide && (
+          <details className="mt-6 rounded-lg border border-[#E8E9E9] bg-white">
+            <summary className="cursor-pointer p-4 font-medium text-[#172524]">
+              Transcript of the iPad and desktop video
+            </summary>
+            <div className="space-y-3 border-t border-[#E8E9E9] p-4 text-[#455150]">
+              {wide.transcript.map((line, index) => (
+                <p key={index}>{line}</p>
+              ))}
+            </div>
+          </details>
+        )}
+      </div>
+    </section>
+  );
 
   return (
     <main className="min-h-screen bg-white" dir="ltr">
@@ -183,16 +288,16 @@ async function ShortVideoPage({
         url={pageUrl}
         transcript={video.transcript.join(' ')}
       />
-      {video.tablet && tabletId && (
+      {wide && (
         <VideoObjectSchema
           name={`${heading} on iPad and desktop`}
           description={intro}
-          thumbnailUrl={youtubeThumbnail(tabletId)}
-          uploadDate={video.tablet.publishedAt}
-          duration={isoDuration(video.tablet.seconds)}
-          embedUrl={youtubeEmbedUrl(tabletId)}
+          thumbnailUrl={youtubeThumbnail(wide.videoId)}
+          uploadDate={wide.publishedAt}
+          duration={isoDuration(wide.seconds)}
+          embedUrl={youtubeEmbedUrl(wide.videoId)}
           url={pageUrl}
-          transcript={video.tablet.transcript.join(' ')}
+          transcript={wide.transcript.join(' ')}
         />
       )}
       <HowToSchema
@@ -201,129 +306,77 @@ async function ShortVideoPage({
         steps={video.steps.map((s) => ({ name: s.caption, text: s.say }))}
       />
 
-      {/* The video comes first, so a phone opens on it. On a wider screen it stays on the
-          left, beside the title and the steps (CSS only, so the server sends one page for all). */}
-      <section className="bg-[#F8F5F3] px-4 pb-12 pt-6 md:py-16">
-        <div className="mx-auto grid max-w-5xl items-start gap-x-10 gap-y-8 md:grid-cols-[340px_1fr] md:grid-rows-[auto_1fr]">
-          <div className="md:sticky md:top-32 md:row-span-2">
-            <VideoEmbed
-              videoId={phoneId}
-              title={heading}
-              orientation="portrait"
-            />
-          </div>
-          <div>
-            <nav
-              aria-label="Breadcrumb"
-              className="mb-4 text-sm text-[#586968]"
-            >
-              <Link
-                href={`/${locale}${VIDEO_TUTORIALS_PATH}`}
-                className="hover:text-primary"
-              >
-                Video tutorials
-              </Link>
-              {topic && (
-                <>
-                  <span className="mx-2">/</span>
-                  <Link
-                    href={`/${locale}${VIDEO_TUTORIALS_PATH}#${topic.slug}`}
-                    className="hover:text-primary"
-                  >
-                    {topic.label}
-                  </Link>
-                </>
-              )}
-            </nav>
-            <h1 className="mb-4 text-3xl font-bold text-[#172524] lg:text-4xl">
-              {heading}
-            </h1>
-            <p
-              className="text-lg leading-relaxed text-[#455150]"
-              data-geo-answer="true"
-            >
-              {intro}
-            </p>
-          </div>
-          <div>
-            <h2 className="mb-6 text-2xl font-bold text-[#172524]">Steps</h2>
-            <ol className="space-y-4">
-              {video.steps.map((step, index) => (
-                <li
-                  key={index}
-                  className="rounded-2xl border border-[#E8E9E9] bg-white p-5 shadow-sm"
-                >
-                  <div className="flex items-start gap-4">
-                    <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
-                      {index + 1}
-                    </span>
-                    <div>
-                      <h3 className="text-lg font-bold text-[#172524]">
-                        {step.caption}
-                      </h3>
-                      <p className="mt-1 text-[#455150]">{step.say}</p>
-                    </div>
-                  </div>
-                </li>
-              ))}
-            </ol>
-            {video.proof && (
-              <div className="mt-6 rounded-2xl border border-primaryBtn/30 bg-primary/5 p-5">
-                <h3 className="mb-1 text-lg font-bold text-[#172524]">
-                  How you know it worked
-                </h3>
-                <p className="text-[#455150]">{video.proof}</p>
-              </div>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* The narration, word for word */}
-      <section className="px-4 py-12">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="mb-2 text-2xl font-bold text-[#172524]">Transcript</h2>
-          <p className="mb-6 text-sm text-[#586968]">
-            What the video says, word for word.
-          </p>
-          <div className="space-y-3 text-lg leading-relaxed text-[#455150]">
-            {video.transcript.map((line, index) => (
-              <p key={index}>{line}</p>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {video.tablet && tabletId && (
-        <section className="bg-[#F8F5F3] px-4 py-12">
-          <div className="mx-auto max-w-5xl">
-            <h2 className="mb-2 text-2xl font-bold text-[#172524]">
-              On iPad or a computer
-            </h2>
-            <p className="mb-6 text-[#455150]">
-              On a bigger screen some buttons are in different places. This
-              version shows that layout.
-            </p>
-            <div className="mx-auto max-w-3xl">
+      {wide ? (
+        // Two versions of the video: the page opens on the one that fits the screen. A phone
+        // gets the HTML order (phone video, title, steps, transcript, wide video). From 640px
+        // wide (iPads, upright too, and computers) CSS moves the wide video to the top and the
+        // phone video to the bottom. Each player is in the HTML once and the server sends the
+        // same page to every screen; only the order changes. Both are marked lazy, so the
+        // browser loads the top one at once and may hold back the one lower down.
+        <div className="flex flex-col">
+          <section className="bg-[#F8F5F3] px-4 pt-6 sm:order-last sm:py-12">
+            <figure className="mx-auto max-w-5xl sm:grid sm:grid-cols-[1fr_300px] sm:items-center sm:gap-10">
+              <figcaption className="hidden sm:block">
+                <span className="mb-2 block text-2xl font-bold text-[#172524]">
+                  On a phone
+                </span>
+                <span className="block text-[#455150]">
+                  On a smaller screen some buttons are in different places. This
+                  version shows that layout.
+                </span>
+              </figcaption>
               <VideoEmbed
-                videoId={tabletId}
+                videoId={phoneId}
+                title={heading}
+                orientation="portrait"
+                lazy
+              />
+            </figure>
+          </section>
+          <section className="bg-[#F8F5F3] px-4 pb-12 pt-8 sm:pb-16 sm:pt-0">
+            <div className="mx-auto max-w-5xl space-y-8">
+              {titleBlock}
+              {stepsBlock}
+            </div>
+          </section>
+          {transcriptSection}
+          <section className="bg-[#F8F5F3] px-4 py-12 sm:order-first sm:pb-8 sm:pt-16">
+            <div className="mx-auto max-w-5xl">
+              <h2 className="mb-2 text-2xl font-bold text-[#172524] sm:hidden">
+                On iPad or a computer
+              </h2>
+              <p className="mb-6 text-[#455150] sm:hidden">
+                On a bigger screen some buttons are in different places. This
+                version shows that layout.
+              </p>
+              <VideoEmbed
+                videoId={wide.videoId}
                 title={`${heading} on iPad and desktop`}
                 orientation="landscape"
                 lazy
               />
             </div>
-            <details className="mx-auto mt-6 max-w-3xl rounded-lg border border-[#E8E9E9] bg-white">
-              <summary className="cursor-pointer p-4 font-medium text-[#172524]">
-                Transcript of the iPad and desktop video
-              </summary>
-              <div className="space-y-3 border-t border-[#E8E9E9] p-4 text-[#455150]">
-                {video.tablet.transcript.map((line, index) => (
-                  <p key={index}>{line}</p>
-                ))}
+          </section>
+        </div>
+      ) : (
+        <>
+          {/* The video comes first, so a phone opens on it. On a wider screen it stays on the
+              left, beside the title and the steps (CSS only, so the server sends one page for all). */}
+          <section className="bg-[#F8F5F3] px-4 pb-12 pt-6 md:py-16">
+            <div className="mx-auto grid max-w-5xl items-start gap-x-10 gap-y-8 md:grid-cols-[340px_1fr] md:grid-rows-[auto_1fr]">
+              <div className="md:sticky md:top-32 md:row-span-2">
+                <VideoEmbed
+                  videoId={phoneId}
+                  title={heading}
+                  orientation="portrait"
+                />
               </div>
-            </details>
-          </div>
-        </section>
+              {titleBlock}
+              {stepsBlock}
+            </div>
+          </section>
+          {transcriptSection}
+        </>
       )}
 
       {/* The permanent link the app and messages use */}
