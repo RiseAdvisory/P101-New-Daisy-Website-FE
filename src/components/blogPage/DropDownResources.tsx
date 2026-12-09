@@ -118,29 +118,33 @@ export const DropdownResources = ({
         {listResources.title}
       </h2>
       <Separator className="my-6 bg-[#E8E9E9]" />
-      <ul className="grid grid-cols-2 gap-x-4 md:gap-x-8 lg:gap-x-[100px] gap-y-4 max-w-full">
-        {listResources.itemResources.map((item, index) => (
-          <li
-            key={index}
-            className="py-[18px] hover:bg-[#E8E9E9] rounded-xl hover:outline-gray-300 hover:outline w-full"
-            onMouseEnter={() => handleMouseEnter(item.nav)}
-            onMouseLeave={handleMouseLeave}
-          >
-            <Link
-              href={localePath(item.nav, locale)}
-              onClick={() => setOpenBlog(!openBlog)}
-              className="block ltr:pl-4 rtl:pr-4"
-            >
-              <h3 className="text-base ltr:font-montserrat font-semibold rtl:font-cairo rtl:text-right">
-                {item.title}
-              </h3>
-              <p className="text-base ltr:font-montserrat text-primaryBtn rtl:font-cairo rtl:text-right">
-                {item.description}
-              </p>
-            </Link>
-          </li>
+      <div className="grid grid-cols-2 gap-x-4 md:gap-x-8 lg:gap-x-[100px] max-w-full">
+        {listResources.columns.map((column, columnIndex) => (
+          <ul key={columnIndex} className="flex flex-col gap-y-4">
+            {column.map((item) => (
+              <li
+                key={item.nav}
+                className="py-[18px] hover:bg-[#E8E9E9] rounded-xl hover:outline-gray-300 hover:outline w-full"
+                onMouseEnter={() => handleMouseEnter(item.nav)}
+                onMouseLeave={handleMouseLeave}
+              >
+                <Link
+                  href={localePath(item.nav, locale)}
+                  onClick={() => setOpenBlog(!openBlog)}
+                  className="block ltr:pl-4 rtl:pr-4"
+                >
+                  <h3 className="text-base ltr:font-montserrat font-semibold rtl:font-cairo rtl:text-right">
+                    {item.title}
+                  </h3>
+                  <p className="text-base ltr:font-montserrat text-primaryBtn rtl:font-cairo rtl:text-right">
+                    {item.description}
+                  </p>
+                </Link>
+              </li>
+            ))}
+          </ul>
         ))}
-      </ul>
+      </div>
     </div>
   );
 
