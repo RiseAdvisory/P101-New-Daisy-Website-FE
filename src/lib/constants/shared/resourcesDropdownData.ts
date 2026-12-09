@@ -8,7 +8,8 @@ export interface ResourceItem {
 
 export interface ResourcesDropdownContent {
   title: string;
-  itemResources: ResourceItem[];
+  /** The menu's two columns, each read from top to bottom. */
+  columns: [ResourceItem[], ResourceItem[]];
 }
 
 export type ResourcesDropdownPageType =
@@ -21,173 +22,96 @@ export type ResourcesDropdownData = Record<
   I18nContent<ResourcesDropdownContent>
 >;
 
+const en = {
+  blog: {
+    nav: '/resources/blog-post',
+    title: 'Blog posts',
+    description: 'Find cool stories and ideas',
+  },
+  updates: {
+    nav: '/resources/updates',
+    title: 'Updates',
+    description: 'Latest features and improvements',
+  },
+  tutorials: {
+    nav: '/resources/tutorials',
+    title: 'Tutorials & Guides',
+    description: 'Step-by-step guides to get the most from Daisy',
+  },
+  videoTutorials: {
+    nav: '/resources/video-tutorials',
+    title: 'Video tutorials',
+    description: 'Watch how to use the Daisy app',
+  },
+  testimonials: {
+    nav: '/resources/testimonials',
+    title: 'Customer testimonials',
+    description: 'Real stories from happy customers',
+  },
+} satisfies Record<string, ResourceItem>;
+
+// No video tutorials in Arabic yet: the videos are English only.
+const ar = {
+  blog: {
+    nav: '/resources/blog-post',
+    title: 'مقالات المدونة',
+    description: 'اكتشف قصصًا وأفكارًا مميزة',
+  },
+  updates: {
+    nav: '/resources/updates',
+    title: 'التحديثات',
+    description: 'أحدث الميزات والتحسينات',
+  },
+  tutorials: {
+    nav: '/resources/tutorials',
+    title: 'الدروس والأدلة',
+    description: 'أدلة خطوة بخطوة للاستفادة القصوى من ديزي',
+  },
+  testimonials: {
+    nav: '/resources/testimonials',
+    title: 'شهادات العملاء',
+    description: 'قصص حقيقية من عملاء سعداء',
+  },
+} satisfies Record<string, ResourceItem>;
+
 export const resourcesDropdownData: ResourcesDropdownData = {
+  // The customer menu has no video tutorials: the videos show the business side of the app.
   customer: {
     en: {
       title: 'CUSTOMER',
-      itemResources: [
-        {
-          nav: '/resources/blog-post',
-          title: 'Blog posts',
-          description: 'Find cool stories and ideas',
-        },
-        {
-          nav: '/resources/tutorials',
-          title: 'Tutorials & Guides',
-          description: 'Step-by-step guides to get the most from Daisy',
-        },
-        {
-          nav: '/resources/testimonials',
-          title: 'Customer testimonials',
-          description: 'Real stories from happy customers',
-        },
-        {
-          nav: '/resources/updates',
-          title: 'Updates',
-          description: 'Latest features and improvements',
-        },
-      ],
+      columns: [[en.blog, en.updates, en.tutorials], [en.testimonials]],
     },
     ar: {
       title: 'العملاء',
-      itemResources: [
-        {
-          nav: '/resources/blog-post',
-          title: 'مقالات المدونة',
-          description: 'اكتشف قصصًا وأفكارًا مميزة',
-        },
-        {
-          nav: '/resources/tutorials',
-          title: 'الدروس والأدلة',
-          description: 'أدلة خطوة بخطوة للاستفادة القصوى من ديزي',
-        },
-        {
-          nav: '/resources/testimonials',
-          title: 'شهادات العملاء',
-          description: 'قصص حقيقية من عملاء سعداء',
-        },
-        {
-          nav: '/resources/updates',
-          title: 'التحديثات',
-          description: 'أحدث الميزات والتحسينات',
-        },
-      ],
+      columns: [[ar.blog, ar.updates, ar.tutorials], [ar.testimonials]],
     },
   },
 
   business: {
     en: {
       title: 'BUSINESS',
-      itemResources: [
-        {
-          nav: '/resources/blog-post',
-          title: 'Blog posts',
-          description: 'Find cool stories and ideas',
-        },
-        {
-          nav: '/resources/tutorials',
-          title: 'Tutorials & Guides',
-          description: 'Step-by-step guides to get the most from Daisy',
-        },
-        {
-          nav: '/resources/video-tutorials',
-          title: 'Video tutorials',
-          description: 'Watch how to use the Daisy app',
-        },
-        {
-          nav: '/resources/testimonials',
-          title: 'Customer testimonials',
-          description: 'Real stories from happy customers',
-        },
-        {
-          nav: '/resources/updates',
-          title: 'Updates',
-          description: 'Latest features and improvements',
-        },
+      columns: [
+        [en.blog, en.updates, en.tutorials, en.videoTutorials],
+        [en.testimonials],
       ],
     },
     ar: {
       title: 'الأعمال',
-      itemResources: [
-        {
-          nav: '/resources/blog-post',
-          title: 'مقالات المدونة',
-          description: 'اكتشف قصصًا وأفكارًا مميزة',
-        },
-        {
-          nav: '/resources/tutorials',
-          title: 'الدروس والأدلة',
-          description: 'أدلة خطوة بخطوة للاستفادة القصوى من ديزي',
-        },
-        {
-          nav: '/resources/testimonials',
-          title: 'شهادات العملاء',
-          description: 'قصص حقيقية من عملاء سعداء',
-        },
-        {
-          nav: '/resources/updates',
-          title: 'التحديثات',
-          description: 'أحدث الميزات والتحسينات',
-        },
-      ],
+      columns: [[ar.blog, ar.updates, ar.tutorials], [ar.testimonials]],
     },
   },
 
   professional: {
     en: {
       title: 'PROFESSIONAL',
-      itemResources: [
-        {
-          nav: '/resources/blog-post',
-          title: 'Blog posts',
-          description: 'Find cool stories and ideas',
-        },
-        {
-          nav: '/resources/tutorials',
-          title: 'Tutorials & Guides',
-          description: 'Step-by-step guides to get the most from Daisy',
-        },
-        {
-          nav: '/resources/video-tutorials',
-          title: 'Video tutorials',
-          description: 'Watch how to use the Daisy app',
-        },
-        {
-          nav: '/resources/testimonials',
-          title: 'Customer testimonials',
-          description: 'Real stories from happy customers',
-        },
-        {
-          nav: '/resources/updates',
-          title: 'Updates',
-          description: 'Latest features and improvements',
-        },
+      columns: [
+        [en.blog, en.updates, en.tutorials, en.videoTutorials],
+        [en.testimonials],
       ],
     },
     ar: {
       title: 'المحترفون',
-      itemResources: [
-        {
-          nav: '/resources/blog-post',
-          title: 'مقالات المدونة',
-          description: 'اكتشف قصصًا وأفكارًا مميزة',
-        },
-        {
-          nav: '/resources/testimonials',
-          title: 'شهادات العملاء',
-          description: 'قصص حقيقية من عملاء سعداء',
-        },
-        {
-          nav: '/resources/tutorials',
-          title: 'الدروس والأدلة',
-          description: 'أدلة خطوة بخطوة للاستفادة القصوى من ديزي',
-        },
-        {
-          nav: '/resources/updates',
-          title: 'التحديثات',
-          description: 'أحدث الميزات والتحسينات',
-        },
-      ],
+      columns: [[ar.blog, ar.updates, ar.tutorials], [ar.testimonials]],
     },
   },
 };

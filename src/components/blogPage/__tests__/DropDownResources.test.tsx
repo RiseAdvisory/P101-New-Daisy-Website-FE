@@ -1,4 +1,4 @@
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, within } from '@testing-library/react';
 import { DropdownResources } from '../DropDownResources';
 import { usePathname } from 'next/navigation';
 import { resourcesDropdownData } from '@/lib/constants/shared/resourcesDropdownData';
@@ -327,7 +327,7 @@ describe('DropdownResources', () => {
     it('links to them from the professional menu too, but not the customer one', () => {
       // The videos show the business side of the app, which customers do not use.
       const navs = (persona: 'customer' | 'business' | 'professional') =>
-        resourcesDropdownData[persona].en.itemResources.map((i) => i.nav);
+        resourcesDropdownData[persona].en.columns.flat().map((i) => i.nav);
       expect(navs('professional')).toContain('/resources/video-tutorials');
       expect(navs('customer')).not.toContain('/resources/video-tutorials');
     });
@@ -335,8 +335,47 @@ describe('DropdownResources', () => {
     it('has a picture for every item in every menu', () => {
       for (const persona of Object.values(resourcesDropdownData))
         for (const content of Object.values(persona))
-          for (const item of content.itemResources)
+          for (const item of content.columns.flat())
             expect(resourcesDropDownImages[item.nav]).toBeDefined();
+    });
+  });
+
+  describe('Columns', () => {
+    const columnTitles = () =>
+      screen.getAllByRole('list').map((list) =>
+        within(list)
+          .getAllByRole('heading', { level: 3 })
+          .map((h) => h.textContent),
+      );
+
+    it('lists Blog posts, Updates, Tutorials & Guides and Video tutorials in the first column', () => {
+      (usePathname as jest.Mock).mockReturnValue('/en/business');
+      render(
+        <DropdownResources
+          openBlog={true}
+          setOpenBlog={mockSetOpenBlog}
+          setActive={mockSetActive}
+        />,
+      );
+      expect(columnTitles()).toEqual([
+        ['Blog posts', 'Updates', 'Tutorials & Guides', 'Video tutorials'],
+        ['Customer testimonials'],
+      ]);
+    });
+
+    it('uses the same order in every menu, without the videos where there are none', () => {
+      for (const persona of Object.values(resourcesDropdownData))
+        for (const content of Object.values(persona)) {
+          const navs = content.columns.map((column) =>
+            column.map((i) => i.nav),
+          );
+          expect(navs[0].slice(0, 3)).toEqual([
+            '/resources/blog-post',
+            '/resources/updates',
+            '/resources/tutorials',
+          ]);
+          expect(navs[1]).toEqual(['/resources/testimonials']);
+        }
     });
   });
 
