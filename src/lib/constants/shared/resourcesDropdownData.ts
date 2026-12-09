@@ -79,11 +79,11 @@ export const resourcesDropdownData: ResourcesDropdownData = {
   customer: {
     en: {
       title: 'CUSTOMER',
-      columns: [[en.blog, en.updates, en.tutorials], [en.testimonials]],
+      columns: [[en.blog, en.updates, en.testimonials], [en.tutorials]],
     },
     ar: {
       title: 'العملاء',
-      columns: [[ar.blog, ar.updates, ar.tutorials], [ar.testimonials]],
+      columns: [[ar.blog, ar.updates, ar.testimonials], [ar.tutorials]],
     },
   },
 
@@ -91,13 +91,13 @@ export const resourcesDropdownData: ResourcesDropdownData = {
     en: {
       title: 'BUSINESS',
       columns: [
-        [en.blog, en.updates, en.tutorials, en.videoTutorials],
-        [en.testimonials],
+        [en.blog, en.updates, en.testimonials],
+        [en.tutorials, en.videoTutorials],
       ],
     },
     ar: {
       title: 'الأعمال',
-      columns: [[ar.blog, ar.updates, ar.tutorials], [ar.testimonials]],
+      columns: [[ar.blog, ar.updates, ar.testimonials], [ar.tutorials]],
     },
   },
 
@@ -105,13 +105,13 @@ export const resourcesDropdownData: ResourcesDropdownData = {
     en: {
       title: 'PROFESSIONAL',
       columns: [
-        [en.blog, en.updates, en.tutorials, en.videoTutorials],
-        [en.testimonials],
+        [en.blog, en.updates, en.testimonials],
+        [en.tutorials, en.videoTutorials],
       ],
     },
     ar: {
       title: 'المحترفون',
-      columns: [[ar.blog, ar.updates, ar.tutorials], [ar.testimonials]],
+      columns: [[ar.blog, ar.updates, ar.testimonials], [ar.tutorials]],
     },
   },
 };
