@@ -76,6 +76,11 @@ export const headerData: I18nContent<HeaderData> = {
             nav: '/resources/tutorials',
           },
           {
+            title: 'Video tutorials',
+            subtitle: 'Watch how to use the Daisy app',
+            nav: '/resources/video-tutorials',
+          },
+          {
             title: 'Stay Updated',
             subtitle: 'Latest news and platform updates',
             nav: '/resources/updates',

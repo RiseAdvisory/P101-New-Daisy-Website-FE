@@ -90,6 +90,11 @@ export const resourcesDropdownData: ResourcesDropdownData = {
           description: 'Step-by-step guides to get the most from Daisy',
         },
         {
+          nav: '/resources/video-tutorials',
+          title: 'Video tutorials',
+          description: 'Watch how to use the Daisy app',
+        },
+        {
           nav: '/resources/testimonials',
           title: 'Customer testimonials',
           description: 'Real stories from happy customers',
@@ -141,6 +146,11 @@ export const resourcesDropdownData: ResourcesDropdownData = {
           nav: '/resources/tutorials',
           title: 'Tutorials & Guides',
           description: 'Step-by-step guides to get the most from Daisy',
+        },
+        {
+          nav: '/resources/video-tutorials',
+          title: 'Video tutorials',
+          description: 'Watch how to use the Daisy app',
         },
         {
           nav: '/resources/testimonials',
