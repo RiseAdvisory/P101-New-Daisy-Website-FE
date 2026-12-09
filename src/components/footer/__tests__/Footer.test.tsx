@@ -1,9 +1,4 @@
-import {
-  render,
-  screen,
-  cleanup,
-  act,
-} from '@testing-library/react';
+import { render, screen, cleanup, act } from '@testing-library/react';
 import { Footer } from '../Footer';
 
 // Mock next/navigation
@@ -88,6 +83,13 @@ describe('Footer', () => {
     expect(screen.getByText('Privacy')).toBeInTheDocument();
   });
 
+  it('links to the video tutorials on every page, so crawlers can reach them', () => {
+    render(<Footer />);
+    expect(
+      screen.getByRole('link', { name: 'Video tutorials' }),
+    ).toHaveAttribute('href', '/en/resources/video-tutorials');
+  });
+
   it('renders social links', () => {
     render(<Footer />);
     expect(screen.getByTestId('facebook-icon')).toBeInTheDocument();
@@ -137,9 +139,13 @@ describe('Footer', () => {
       render(<Footer />);
 
       const links = screen.getAllByRole('link');
-      const featuresLink = links.find((l) => l.getAttribute('href')?.includes('/features/'));
+      const featuresLink = links.find((l) =>
+        l.getAttribute('href')?.includes('/features/'),
+      );
       if (featuresLink) {
-        expect(featuresLink.getAttribute('href')).toContain('/features/business');
+        expect(featuresLink.getAttribute('href')).toContain(
+          '/features/business',
+        );
       }
     });
 
@@ -150,9 +156,13 @@ describe('Footer', () => {
       render(<Footer />);
 
       const links = screen.getAllByRole('link');
-      const featuresLink = links.find((l) => l.getAttribute('href')?.includes('/features/'));
+      const featuresLink = links.find((l) =>
+        l.getAttribute('href')?.includes('/features/'),
+      );
       if (featuresLink) {
-        expect(featuresLink.getAttribute('href')).toContain('/features/professional');
+        expect(featuresLink.getAttribute('href')).toContain(
+          '/features/professional',
+        );
       }
     });
 
@@ -163,9 +173,13 @@ describe('Footer', () => {
       render(<Footer />);
 
       const links = screen.getAllByRole('link');
-      const featuresLink = links.find((l) => l.getAttribute('href')?.includes('/features/'));
+      const featuresLink = links.find((l) =>
+        l.getAttribute('href')?.includes('/features/'),
+      );
       if (featuresLink) {
-        expect(featuresLink.getAttribute('href')).toContain('/features/business');
+        expect(featuresLink.getAttribute('href')).toContain(
+          '/features/business',
+        );
       }
     });
   });
@@ -203,5 +217,4 @@ describe('Footer', () => {
       expect(bizLink).toHaveTextContent(/For Business/i);
     });
   });
-
 });

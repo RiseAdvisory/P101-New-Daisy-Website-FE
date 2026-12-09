@@ -1,6 +1,8 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import { DropdownResources } from '../DropDownResources';
 import { usePathname } from 'next/navigation';
+import { resourcesDropdownData } from '@/lib/constants/shared/resourcesDropdownData';
+import { resourcesDropDownImages } from '@/lib/constants/resources/resourcesList';
 
 // Mock next/navigation
 jest.mock('next/navigation', () => ({
@@ -82,7 +84,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       expect(screen.getByText('BUSINESS')).toBeInTheDocument();
@@ -94,7 +96,7 @@ describe('DropdownResources', () => {
           openBlog={false}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       // Dropdown content is still rendered so crawlers see all the
@@ -114,7 +116,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
       const wrapper = container.firstElementChild as HTMLElement;
       expect(wrapper.getAttribute('aria-hidden')).toBe('false');
@@ -128,7 +130,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       expect(screen.getByText('Blog posts')).toBeInTheDocument();
@@ -147,7 +149,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       const dropdown = container.querySelector('.fixed');
@@ -162,7 +164,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       // Click outside the dropdown
@@ -177,7 +179,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       fireEvent.click(screen.getByText('Blog posts'));
@@ -191,7 +193,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       const flexContainer = container.querySelector('.flex.ltr\\:flex-row');
@@ -215,10 +217,10 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
-      expect(screen.getByText('شركة')).toBeInTheDocument();
+      expect(screen.getByText('الأعمال')).toBeInTheDocument();
     });
 
     it('should display all menu items in Arabic with correct text alignment', () => {
@@ -227,12 +229,12 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       expect(screen.getByText('مقالات المدونة')).toBeInTheDocument();
-      expect(screen.getByText('الدروس التعليمية والأدلة')).toBeInTheDocument();
-      expect(screen.getByText('آراء العملاء')).toBeInTheDocument();
+      expect(screen.getByText('الدروس والأدلة')).toBeInTheDocument();
+      expect(screen.getByText('شهادات العملاء')).toBeInTheDocument();
       expect(screen.getByText('التحديثات')).toBeInTheDocument();
 
       // Check for right padding in RTL mode
@@ -246,10 +248,10 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
-      const heading = screen.getByText('شركة');
+      const heading = screen.getByText('الأعمال');
       expect(heading).toHaveClass('rtl:text-right');
     });
 
@@ -259,7 +261,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       const flexContainer = container.querySelector('.flex.ltr\\:flex-row');
@@ -274,7 +276,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       const flexContainer = container.querySelector('.flex');
@@ -293,13 +295,48 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       const listItem = screen.getByText('Blog posts').closest('li');
       expect(listItem).toHaveClass('hover:bg-[#E8E9E9]');
       expect(listItem).toHaveClass('hover:outline-gray-300');
       expect(listItem).toHaveClass('hover:outline');
+    });
+  });
+
+  describe('Video tutorials', () => {
+    beforeEach(() => {
+      (usePathname as jest.Mock).mockReturnValue('/en/business');
+    });
+
+    it('links to the video tutorials from the business menu', () => {
+      render(
+        <DropdownResources
+          openBlog={true}
+          setOpenBlog={mockSetOpenBlog}
+          setActive={mockSetActive}
+        />,
+      );
+      expect(screen.getByText('Video tutorials').closest('a')).toHaveAttribute(
+        'href',
+        '/en/resources/video-tutorials',
+      );
+    });
+
+    it('links to them from the professional menu too, but not the customer one', () => {
+      // The videos show the business side of the app, which customers do not use.
+      const navs = (persona: 'customer' | 'business' | 'professional') =>
+        resourcesDropdownData[persona].en.itemResources.map((i) => i.nav);
+      expect(navs('professional')).toContain('/resources/video-tutorials');
+      expect(navs('customer')).not.toContain('/resources/video-tutorials');
+    });
+
+    it('has a picture for every item in every menu', () => {
+      for (const persona of Object.values(resourcesDropdownData))
+        for (const content of Object.values(persona))
+          for (const item of content.itemResources)
+            expect(resourcesDropDownImages[item.nav]).toBeDefined();
     });
   });
 
@@ -313,7 +350,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       expect(screen.getByText('CUSTOMER')).toBeInTheDocument();
@@ -328,7 +365,7 @@ describe('DropdownResources', () => {
           openBlog={true}
           setOpenBlog={mockSetOpenBlog}
           setActive={mockSetActive}
-        />
+        />,
       );
 
       expect(screen.getByText('PROFESSIONAL')).toBeInTheDocument();

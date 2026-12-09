@@ -39,6 +39,7 @@ export const footerData: I18nContent<FooterData> = {
         links: [
           { name: 'Blog', nav: '/resources/blog-post' },
           { name: 'Tutorials', nav: '/resources/tutorials' },
+          { name: 'Video tutorials', nav: '/resources/video-tutorials' },
           { name: 'Testimonials', nav: '/resources/testimonials' },
           { name: 'Updates', nav: '/resources/updates' },
           { name: 'Guides', nav: '/guides' },

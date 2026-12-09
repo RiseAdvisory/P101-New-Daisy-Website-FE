@@ -3,9 +3,19 @@ import Image from 'next/image';
 import Separator from '../separator/Separator';
 import { resourcesLinkList } from '@/lib/constants/resourcesLink';
 import Link from 'next/link';
-import { Dispatch, SetStateAction, useEffect, useMemo, useState, useRef } from 'react';
+import {
+  Dispatch,
+  SetStateAction,
+  useEffect,
+  useMemo,
+  useState,
+  useRef,
+} from 'react';
 import { usePathname } from 'next/navigation';
-import { resourcesDropDownList } from '@/lib/constants/resources/resourcesList';
+import {
+  resourcesDropDownDefaultImage,
+  resourcesDropDownImages,
+} from '@/lib/constants/resources/resourcesList';
 import { useChangePage } from '@/store/currentPage';
 import { t } from '@/lib/constants/i18n';
 import {
@@ -26,15 +36,19 @@ export const DropdownResources = ({
   setOpenBlog,
   setActive,
 }: IPropsResources) => {
-  const [currentImage, setCurrentImage] = useState(resourcesDropDownList[3]);
+  const [currentImage, setCurrentImage] = useState(
+    resourcesDropDownDefaultImage,
+  );
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  const handleMouseEnter = (index: any) => {
-    setCurrentImage(resourcesDropDownList[index]);
+  const handleMouseEnter = (nav: string) => {
+    setCurrentImage(
+      resourcesDropDownImages[nav] ?? resourcesDropDownDefaultImage,
+    );
   };
 
   const handleMouseLeave = () => {
-    setCurrentImage(resourcesDropDownList[3]);
+    setCurrentImage(resourcesDropDownDefaultImage);
   };
 
   const path = usePathname();
@@ -65,7 +79,10 @@ export const DropdownResources = ({
   // Click outside to close dropdown
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+      if (
+        dropdownRef.current &&
+        !dropdownRef.current.contains(event.target as Node)
+      ) {
         setOpenBlog(false);
         if (setActive) setActive(path);
       }
@@ -106,7 +123,7 @@ export const DropdownResources = ({
           <li
             key={index}
             className="py-[18px] hover:bg-[#E8E9E9] rounded-xl hover:outline-gray-300 hover:outline w-full"
-            onMouseEnter={() => handleMouseEnter(index)}
+            onMouseEnter={() => handleMouseEnter(item.nav)}
             onMouseLeave={handleMouseLeave}
           >
             <Link
