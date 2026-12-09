@@ -348,7 +348,7 @@ describe('DropdownResources', () => {
           .map((h) => h.textContent),
       );
 
-    it('lists Blog posts, Updates, Tutorials & Guides and Video tutorials in the first column', () => {
+    it('lists Blog posts, Updates and Customer testimonials first, then Tutorials & Guides and Video tutorials', () => {
       (usePathname as jest.Mock).mockReturnValue('/en/business');
       render(
         <DropdownResources
@@ -358,8 +358,8 @@ describe('DropdownResources', () => {
         />,
       );
       expect(columnTitles()).toEqual([
-        ['Blog posts', 'Updates', 'Tutorials & Guides', 'Video tutorials'],
-        ['Customer testimonials'],
+        ['Blog posts', 'Updates', 'Customer testimonials'],
+        ['Tutorials & Guides', 'Video tutorials'],
       ]);
     });
 
@@ -369,12 +369,12 @@ describe('DropdownResources', () => {
           const navs = content.columns.map((column) =>
             column.map((i) => i.nav),
           );
-          expect(navs[0].slice(0, 3)).toEqual([
+          expect(navs[0]).toEqual([
             '/resources/blog-post',
             '/resources/updates',
-            '/resources/tutorials',
+            '/resources/testimonials',
           ]);
-          expect(navs[1]).toEqual(['/resources/testimonials']);
+          expect(navs[1][0]).toBe('/resources/tutorials');
         }
     });
   });
