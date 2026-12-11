@@ -8,6 +8,7 @@ on:
       - 'src/lib/constants/**'
       - 'src/app/sitemap.ts'
       - 'public/llms*.txt'
+      - 'src/lib/release/**'
 
   # Manual trigger from GitHub Actions UI
   workflow_dispatch:

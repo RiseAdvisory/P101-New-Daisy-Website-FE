@@ -2,13 +2,15 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ClockIcon } from '@/assets/icons/clockIcon/ClockIcon';
 import { CalendarIcon } from '@/assets/icons/calendarIcon/CalendarIcon';
-import { blogHeroData } from '@/lib/constants/blog/blogData';
+import { blogHeroData } from '@/lib/constants/blog/blogPageCopy';
 import { t } from '@/lib/constants/i18n';
 import { formatBlogDate, formatReadTime } from '@/lib/utils/blogFormat';
 import { getAuthorBio } from '@/lib/constants/blog/authorData';
 import { translateTag } from '@/lib/constants/blog/tagTranslations';
 import { getAllBlogPosts, type UserType, type BlogPost } from '@/lib/api/blog';
 import { ResourceListingHero } from '@/components/resources/ResourceListingHero';
+import { UnreleasedBadge } from '@/components/release/UnreleasedNotice';
+import { isReleased } from '@/lib/release';
 
 export const PERSONAS: UserType[] = ['business', 'professional', 'customer'];
 
@@ -35,10 +37,13 @@ export async function BlogPostList({ locale, persona }: BlogPostListProps) {
       const posts = await getAllBlogPosts(p, locale);
       return {
         persona: p,
-        posts: (posts || []).slice().sort(
-          (a: BlogPost, b: BlogPost) =>
-            ((b.attributes?.sortId as number) ?? 0) - ((a.attributes?.sortId as number) ?? 0),
-        ),
+        posts: (posts || [])
+          .slice()
+          .sort(
+            (a: BlogPost, b: BlogPost) =>
+              ((b.attributes?.sortId as number) ?? 0) -
+              ((a.attributes?.sortId as number) ?? 0),
+          ),
       };
     }),
   );
@@ -52,7 +57,8 @@ export async function BlogPostList({ locale, persona }: BlogPostListProps) {
       <ResourceListingHero
         locale={locale}
         eyebrow={
-          hero.breadcrumbs ?? (isRtl ? 'الموارد / المقالات' : 'Resources / Blog Posts')
+          hero.breadcrumbs ??
+          (isRtl ? 'الموارد / المقالات' : 'Resources / Blog Posts')
         }
         title={hero.title ?? ''}
         description={hero.subtitle ?? ''}
@@ -100,7 +106,9 @@ export async function BlogPostList({ locale, persona }: BlogPostListProps) {
                     />
                   </div>
                   <div className="px-6 py-4">
-                    <div className="flex justify-start gap-2 text-sm">
+                    <div className="flex flex-wrap justify-start gap-2 text-sm">
+                      {/* Staging builds list switched-off posts too */}
+                      {!isReleased('blog', a.slug) && <UnreleasedBadge />}
                       {a.tags?.category && (
                         <span className="rounded-sm bg-[#E9ECF7] px-3 py-1 text-[#2543AD]">
                           {translateTag(a.tags.category, 'category', locale)}
@@ -122,7 +130,9 @@ export async function BlogPostList({ locale, persona }: BlogPostListProps) {
                     >
                       <span
                         className={`hidden items-center px-2 md:flex ${
-                          isRtl ? 'first:pr-0 last:pl-0' : 'first:pl-0 last:pr-0'
+                          isRtl
+                            ? 'first:pr-0 last:pl-0'
+                            : 'first:pl-0 last:pr-0'
                         }`}
                       >
                         <Image
@@ -132,11 +142,15 @@ export async function BlogPostList({ locale, persona }: BlogPostListProps) {
                           height={18}
                           className="rounded-full ltr:mr-[10px] rtl:ml-[10px]"
                         />
-                        <span className="text-sm text-gray-500">{authorName}</span>
+                        <span className="text-sm text-gray-500">
+                          {authorName}
+                        </span>
                       </span>
                       <span
                         className={`flex items-center px-2 ${
-                          isRtl ? 'first:pr-0 last:pl-0' : 'first:pl-0 last:pr-0'
+                          isRtl
+                            ? 'first:pr-0 last:pl-0'
+                            : 'first:pl-0 last:pr-0'
                         }`}
                       >
                         <CalendarIcon className="ltr:mr-[10px] rtl:ml-[10px]" />
@@ -144,7 +158,9 @@ export async function BlogPostList({ locale, persona }: BlogPostListProps) {
                       </span>
                       <span
                         className={`flex items-center px-2 ${
-                          isRtl ? 'first:pr-0 last:pl-0' : 'first:pl-0 last:pr-0'
+                          isRtl
+                            ? 'first:pr-0 last:pl-0'
+                            : 'first:pl-0 last:pr-0'
                         }`}
                       >
                         <ClockIcon className="ltr:mr-2 rtl:ml-2" />

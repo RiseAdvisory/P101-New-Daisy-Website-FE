@@ -1,8 +1,13 @@
 import { Metadata } from 'next';
 import { localeAlternates } from '@/lib/utils/metadata';
 import { LegalClient } from './LegalClient';
+import { getSimilarTopicPosts } from '@/lib/api/blog';
 
-export function generateMetadata({ params }: { params: { locale: string } }): Metadata {
+export function generateMetadata({
+  params,
+}: {
+  params: { locale: string };
+}): Metadata {
   const { locale } = params;
   const isAr = locale === 'ar';
   return {
@@ -53,6 +58,12 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
   };
 }
 
-export default function LegalPage() {
-  return <LegalClient />;
+export default async function LegalPage({
+  params,
+}: {
+  params: { locale: string };
+}) {
+  return (
+    <LegalClient similarPosts={await getSimilarTopicPosts(params.locale)} />
+  );
 }

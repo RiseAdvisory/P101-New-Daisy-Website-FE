@@ -1,9 +1,6 @@
+import { render, screen } from '@testing-library/react';
 import { notFound } from 'next/navigation';
-import {
-  getBlogPostBySlug,
-  getAllBlogSlugs,
-  BlogPost,
-} from '@/lib/api/blog';
+import { getBlogPostBySlug, getAllBlogSlugs, BlogPost } from '@/lib/api/blog';
 import BlogPostPage, { generateMetadata, generateStaticParams } from '../page';
 
 // Mock dependencies
@@ -14,6 +11,9 @@ jest.mock('next/navigation', () => ({
 jest.mock('@/lib/api/blog', () => ({
   getBlogPostBySlug: jest.fn(),
   getAllBlogSlugs: jest.fn(),
+  getSimilarTopicPosts: jest
+    .fn()
+    .mockResolvedValue({ customer: [], business: [], professional: [] }),
 }));
 
 // Mock the child components
@@ -181,17 +181,25 @@ describe('Blog Post Page', () => {
           images: ['/images/blog/og-image.webp'],
         },
         alternates: {
-          canonical: 'https://www.jointhedaisy.com/en/resources/blog/customer/test-blog-post',
+          canonical:
+            'https://www.jointhedaisy.com/en/resources/blog/customer/test-blog-post',
           languages: {
             en: 'https://www.jointhedaisy.com/en/resources/blog/customer/test-blog-post',
             ar: 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'ar-AE': 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'ar-SA': 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'ar-KW': 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'ar-BH': 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'ar-OM': 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'ar-QA': 'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
-            'x-default': 'https://www.jointhedaisy.com/en/resources/blog/customer/test-blog-post',
+            'ar-AE':
+              'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
+            'ar-SA':
+              'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
+            'ar-KW':
+              'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
+            'ar-BH':
+              'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
+            'ar-OM':
+              'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
+            'ar-QA':
+              'https://www.jointhedaisy.com/ar/resources/blog/customer/test-blog-post',
+            'x-default':
+              'https://www.jointhedaisy.com/en/resources/blog/customer/test-blog-post',
           },
         },
       });
@@ -238,9 +246,7 @@ describe('Blog Post Page', () => {
       expect(metadata.openGraph?.images).toEqual([
         { url: '/images/blog/featured.webp' },
       ]);
-      expect(metadata.twitter?.images).toEqual([
-        '/images/blog/featured.webp',
-      ]);
+      expect(metadata.twitter?.images).toEqual(['/images/blog/featured.webp']);
     });
 
     it('should handle missing images gracefully', async () => {
@@ -338,6 +344,39 @@ describe('Blog Post Page', () => {
 
       // Verify the component structure
       expect(result).toBeTruthy();
+    });
+
+    it('marks a post whose release switch is off (only staging renders one)', async () => {
+      // test-blog-post isn't in src/lib/release/releases.ts, so its switch counts as off.
+      mockedGetBlogPostBySlug.mockResolvedValueOnce(mockBlogPost);
+
+      const result = await BlogPostPage({
+        params: { locale: 'en', userType: 'business', slug: 'test-blog-post' },
+      });
+      render(result);
+
+      expect(screen.getByRole('note')).toHaveTextContent('Not released');
+    });
+
+    it('does not mark a released post', async () => {
+      mockedGetBlogPostBySlug.mockResolvedValueOnce({
+        ...mockBlogPost,
+        attributes: {
+          ...mockBlogPost.attributes,
+          slug: 'white-label-salon-booking',
+        },
+      });
+
+      const result = await BlogPostPage({
+        params: {
+          locale: 'en',
+          userType: 'business',
+          slug: 'white-label-salon-booking',
+        },
+      });
+      render(result);
+
+      expect(screen.queryByRole('note')).not.toBeInTheDocument();
     });
 
     it('should handle business user type', async () => {

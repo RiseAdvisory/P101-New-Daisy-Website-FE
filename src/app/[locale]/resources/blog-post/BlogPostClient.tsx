@@ -4,7 +4,7 @@ import { HeroPage } from '@/components/heroSection/HeroSection';
 import { useChoosePath } from '@/store/currentPath';
 import { useEffect, useMemo, useState } from 'react';
 import { useMyContext } from '@/app/MyContext';
-import { blogHeroData } from '@/lib/constants/blog/blogData';
+import { blogHeroData } from '@/lib/constants/blog/blogPageCopy';
 import { t } from '@/lib/constants/i18n';
 import { usePathname } from 'next/navigation';
 import { getLocaleFromPathname } from '@/lib/utils/locale';
@@ -15,7 +15,10 @@ export const BlogPostClient = () => {
   const [userType, setUserType] = useState<string>('customer');
 
   const fullPathname = usePathname();
-  const locale = useMemo(() => getLocaleFromPathname(fullPathname), [fullPathname]);
+  const locale = useMemo(
+    () => getLocaleFromPathname(fullPathname),
+    [fullPathname],
+  );
   const { chooseBreadcrumb, choosePathStrapi } = useChoosePath();
   const { userChange: currentPage } = useMyContext();
 

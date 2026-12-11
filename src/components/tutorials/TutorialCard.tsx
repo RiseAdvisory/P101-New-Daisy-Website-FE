@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { TutorialArticle } from '@/lib/constants/tutorials/getTutorialArticles';
+import type { TutorialArticle } from '@/lib/constants/tutorials/getTutorialArticles';
 import { localePath } from '@/lib/utils/locale';
 import { CalendarIcon } from '@/assets/icons/calendarIcon/CalendarIcon';
 import { ClockIcon } from '@/assets/icons/clockIcon/ClockIcon';
@@ -35,7 +35,10 @@ export const TutorialCard = ({ article, locale }: TutorialCardProps) => {
         <h3 className="text-lg ltr:font-montserrat font-semibold line-clamp-2">
           {article.title}
         </h3>
-        <div className="flex justify-start gap-2 text-gray-500 text-sm mt-4" dir={isRtl ? 'rtl' : 'ltr'}>
+        <div
+          className="flex justify-start gap-2 text-gray-500 text-sm mt-4"
+          dir={isRtl ? 'rtl' : 'ltr'}
+        >
           {dateText && (
             <span className="flex items-center ltr:border-r ltr:pr-[10px] rtl:border-l rtl:pl-[10px]">
               <CalendarIcon className="ltr:mr-[10px] rtl:ml-[10px]" />

@@ -1,4 +1,4 @@
-import { I18nContent } from '@/lib/constants/i18n';
+import 'server-only';
 import {
   aiIntelligenceBusinessArticles,
   aiIntelligenceProfessionalArticles,
@@ -59,6 +59,10 @@ import {
 } from './articles/industry-trends';
 import { salonAnalyticsBusinessArticles } from './articles/salon-analytics';
 import { multiChannelBusinessArticles } from './articles/multi-channel';
+
+// Server only: this is every post's full text, and the release switches
+// (src/lib/release) decide which of it the public may see. Page copy that
+// browser components need lives in ./blogPageCopy.
 
 /**
  * Blog post data structure matching the Strapi response shape
@@ -206,47 +210,4 @@ export const blogPostsByUserType: Record<string, LocalBlogPost[]> = {
   customer: customerBlogPosts,
   business: businessBlogPosts,
   professional: professionalBlogPosts,
-};
-
-/**
- * Blog hero data (formerly from hero-resources-blogposts endpoint)
- */
-export const blogHeroData: I18nContent<{
-  title: string;
-  subtitle: string;
-  description?: string;
-  breadcrumbs?: string;
-}> = {
-  en: {
-    title: 'Blog Posts',
-    subtitle: 'Insights, tips, and stories from the world of beauty and wellness',
-    description: 'Stay up to date with the latest trends, expert advice, and platform updates.',
-    breadcrumbs: 'Resources > Blog Posts',
-  },
-  ar: {
-    title: 'مقالات المدونة',
-    subtitle: 'رؤى ونصائح وقصص من عالم الجمال والعافية',
-    description: 'ابقَ على اطلاع بأحدث الاتجاهات ونصائح الخبراء وتحديثات المنصة.',
-    breadcrumbs: 'الموارد > مقالات المدونة',
-  },
-};
-
-/**
- * CTA data (formerly from legal-downloads endpoint)
- */
-export const blogCTAData: I18nContent<{
-  textCreate: string;
-  textDownload: string;
-  titleSimilar: string;
-}> = {
-  en: {
-    textCreate: 'Try The Daisy Free for 14 Days. No Commitment, No Card Required',
-    textDownload: 'Download the app and start your free trial today.',
-    titleSimilar: 'Other Topics That May Interest You',
-  },
-  ar: {
-    textCreate: 'جرّب ديزي مجانًا لمدة 14 يومًا. من دون التزام أو بطاقة.',
-    textDownload: 'حمّل التطبيق وابدأ تجربتك المجانية اليوم.',
-    titleSimilar: 'مواضيع أخرى قد تهمك',
-  },
 };

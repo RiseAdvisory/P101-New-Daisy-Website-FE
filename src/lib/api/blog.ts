@@ -8,6 +8,7 @@ export {
   getBlogPostBySlug,
   getAllBlogSlugs,
   getRelatedBlogPosts,
+  getSimilarTopicPosts,
 } from '@/lib/blog/local';
 
-export type { UserType, BlogPost } from '@/lib/blog/local';
+export type { UserType, BlogPost, BlogPostCard } from '@/lib/blog/local';

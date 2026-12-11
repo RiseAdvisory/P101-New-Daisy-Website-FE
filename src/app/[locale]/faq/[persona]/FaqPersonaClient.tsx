@@ -6,7 +6,7 @@ import { HeroPage } from '@/components/heroSection/HeroSection';
 import { FaqCategorySection } from '@/components/faqPage/FaqCategorySection';
 import { CreatePerfect } from '@/components/blogPage/blogPosts/CreatePerfect';
 import { faqPageData, FaqPersona } from '@/lib/constants/pages/faqPageData';
-import { blogCTAData } from '@/lib/constants/blog/blogData';
+import { blogCTAData } from '@/lib/constants/blog/blogPageCopy';
 import { t } from '@/lib/constants/i18n';
 import { getLocaleFromPathname } from '@/lib/utils/locale';
 
