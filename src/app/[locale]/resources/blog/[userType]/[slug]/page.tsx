@@ -4,8 +4,11 @@ import { notFound } from 'next/navigation';
 import {
   getBlogPostBySlug,
   getAllBlogSlugs,
+  getSimilarTopicPosts,
   UserType,
 } from '@/lib/api/blog';
+import { isReleased } from '@/lib/release';
+import { UnreleasedNotice } from '@/components/release/UnreleasedNotice';
 import BlogPostContent from './BlogPostContent';
 import BlogPostJsonLd from './BlogPostJsonLd';
 import { SpeakableSchema } from '@/components/seo/SpeakableSchema';
@@ -62,9 +65,10 @@ export async function generateMetadata({
     '';
 
   // Get OG image URL - now uses local paths directly
-  const ogImageUrl = attributes.ogImage?.data?.attributes?.url
-    ?? attributes.picture?.data?.attributes?.url
-    ?? undefined;
+  const ogImageUrl =
+    attributes.ogImage?.data?.attributes?.url ??
+    attributes.picture?.data?.attributes?.url ??
+    undefined;
 
   return {
     title: metaTitle,
@@ -105,30 +109,44 @@ export default async function BlogPostPage({ params }: PageProps) {
   const metaTitle = post.attributes.metaTitle || post.attributes.title;
   const authorName = post.attributes.user?.data?.attributes?.name || '';
   const author = getAuthorBio(authorName, locale);
+  const similarPosts = await getSimilarTopicPosts(locale);
 
   return (
     <>
       {/* JSON-LD Structured Data */}
-      <BlogPostJsonLd post={post} userType={userType as UserType} locale={locale} />
-      {author && author.name !== 'The Daisy Team' && author.name !== 'فريق ديزي' && (
-        <ProfilePageSchema
-          url={`https://www.jointhedaisy.com/${locale}/resources/blog/${userType}/${slug}`}
-          type="Person"
-          name={author.name}
-          description={author.bio}
-          image={author.image}
-          jobTitle={author.jobTitle}
-          worksFor={locale === 'ar' ? 'ديزي' : 'The Daisy'}
-        />
-      )}
+      <BlogPostJsonLd
+        post={post}
+        userType={userType as UserType}
+        locale={locale}
+      />
+      {author &&
+        author.name !== 'The Daisy Team' &&
+        author.name !== 'فريق ديزي' && (
+          <ProfilePageSchema
+            url={`https://www.jointhedaisy.com/${locale}/resources/blog/${userType}/${slug}`}
+            type="Person"
+            name={author.name}
+            description={author.bio}
+            image={author.image}
+            jobTitle={author.jobTitle}
+            worksFor={locale === 'ar' ? 'ديزي' : 'The Daisy'}
+          />
+        )}
       <SpeakableSchema
         title={metaTitle}
         url={`https://www.jointhedaisy.com/${locale}/resources/blog/${userType}/${slug}`}
         cssSelectors={['[data-geo-answer]', 'article > p:first-of-type']}
       />
 
+      {/* Only staging builds render a post whose switch is off */}
+      {!isReleased('blog', slug) && <UnreleasedNotice />}
+
       {/* Blog Post Content */}
-      <BlogPostContent post={post} userType={userType as UserType} />
+      <BlogPostContent
+        post={post}
+        userType={userType as UserType}
+        similarPosts={similarPosts}
+      />
     </>
   );
 }

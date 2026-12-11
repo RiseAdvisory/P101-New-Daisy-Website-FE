@@ -10,6 +10,7 @@ import { FaqSchema } from '@/components/seo/FaqSchema';
 import { PageBreadcrumbSchema } from '@/components/seo/PageBreadcrumbSchema';
 import { PillarArticleSchema } from '@/components/seo/PillarArticleSchema';
 import { renderSafeHtml } from '@/lib/utils/htmlContent';
+import { isHiddenLink, unlinkHiddenDeep } from '@/lib/release';
 
 const uiStrings = {
   en: {
@@ -25,7 +26,28 @@ interface PillarPageTemplateProps {
   locale: string;
 }
 
-export function PillarPageTemplate({ data, locale }: PillarPageTemplateProps) {
+/**
+ * The pillar as this build shows it: links in the text to blog posts that
+ * aren't released become plain text, and "Related reading" drops them.
+ */
+function withoutHiddenLinks(pillar: PillarPageData): PillarPageData {
+  const data = unlinkHiddenDeep(pillar);
+  return {
+    ...data,
+    sections: data.sections.map((section) => ({
+      ...section,
+      relatedLinks: section.relatedLinks?.filter(
+        (link) => !isHiddenLink(link.url),
+      ),
+    })),
+  };
+}
+
+export function PillarPageTemplate({
+  data: pillar,
+  locale,
+}: PillarPageTemplateProps) {
+  const data = withoutHiddenLinks(pillar);
   const t = uiStrings[locale as keyof typeof uiStrings] || uiStrings.en;
   // Content is static TypeScript data (not user input), safe to render directly
   const introHtml = renderSafeHtml(data.introduction);
@@ -35,9 +57,7 @@ export function PillarPageTemplate({ data, locale }: PillarPageTemplateProps) {
   return (
     <main className="min-h-screen bg-white">
       {/* Schema */}
-      <PageBreadcrumbSchema
-        items={[{ name: data.title, url: baseUrl }]}
-      />
+      <PageBreadcrumbSchema items={[{ name: data.title, url: baseUrl }]} />
       <PillarArticleSchema
         title={data.title}
         description={data.metaDescription}
