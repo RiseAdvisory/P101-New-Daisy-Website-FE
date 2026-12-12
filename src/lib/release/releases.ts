@@ -7,8 +7,9 @@
  *          sitemap, llms.txt or links from other pages.
  *
  * Anything missing from this table counts as false, so new content stays
- * hidden until someone switches it on here. A switch flipped on main is live
- * a few minutes after the merge.
+ * hidden until someone switches it on here. Flip a switch on develop and it
+ * goes live with the next release (the develop -> main PR), a few minutes
+ * after that merges. See "Branches and releases" in the README.
  */
 export const releases = {
   /** Blog posts, by slug: /resources/blog/<persona>/<slug> */
