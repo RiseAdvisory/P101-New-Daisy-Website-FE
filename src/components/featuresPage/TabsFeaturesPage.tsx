@@ -31,7 +31,10 @@ export const TabsFeaturesProfessional: React.FC<
   const [activeTab, setActiveTab] = useState(dataList?.[0]?.attributes.title);
 
   const fullPathname = usePathname();
-  const locale = useMemo(() => getLocaleFromPathname(fullPathname), [fullPathname]);
+  const locale = useMemo(
+    () => getLocaleFromPathname(fullPathname),
+    [fullPathname],
+  );
 
   useEffect(() => {
     setActiveTab(dataList?.[0]?.attributes.title);
@@ -77,31 +80,37 @@ export const TabsFeaturesProfessional: React.FC<
                 ))}
               </ul>
             </TabsList>
-            {dataList.map((item, index) => {
-              const imageUrl = item.attributes.picture.data[0].attributes.url;
+            {/* Every panel stays on the page, stacked in one cell, and only the active one is
+                visible. Hidden panels use visibility, not display: none, so the browser still
+                loads their (lazy) images as the section nears the screen, before a card is clicked. */}
+            <div className="grid min-w-0 flex-1">
+              {dataList.map((item, index) => {
+                const imageUrl = item.attributes.picture.data[0].attributes.url;
 
-              return (
-                <TabsContent
-                  key={index}
-                  value={item.attributes.title}
-                  className="px-2 py-4 w-full pr-16 rtl:pr-0 rtl:pl-16 my-auto"
-                >
-                  <div className="w-full min-h-[480px] bg-[#435655] rounded-[16px] border border-[#828E8E] relative overflow-hidden">
-                    <ImageWrapper
-                      src={imageUrl}
-                      alt={item.attributes.title}
-                      stylePicture={item?.attributes?.stylePicture}
-                    />
-                    <Image
-                      src={bgImage}
-                      alt=""
-                      role="presentation"
-                      className={`${styleLeaf} z-10`}
-                    />
-                  </div>
-                </TabsContent>
-              );
-            })}
+                return (
+                  <TabsContent
+                    key={index}
+                    value={item.attributes.title}
+                    forceMount
+                    className="col-start-1 row-start-1 px-2 py-4 w-full pr-16 rtl:pr-0 rtl:pl-16 my-auto data-[state=inactive]:invisible"
+                  >
+                    <div className="w-full min-h-[480px] bg-[#435655] rounded-[16px] border border-[#828E8E] relative overflow-hidden">
+                      <ImageWrapper
+                        src={imageUrl}
+                        alt={item.attributes.title}
+                        stylePicture={item?.attributes?.stylePicture}
+                      />
+                      <Image
+                        src={bgImage}
+                        alt=""
+                        role="presentation"
+                        className={`${styleLeaf} z-10`}
+                      />
+                    </div>
+                  </TabsContent>
+                );
+              })}
+            </div>
           </Tabs>
         </div>
       )}
