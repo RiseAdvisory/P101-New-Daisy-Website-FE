@@ -30,7 +30,7 @@ const source = (locale: string) =>
 
 /** The first paragraph of the body, as text. */
 const firstParagraph = (html: string) =>
-  /<p>([\s\S]*?)<\/p>/
+  /<p\b[^>]*>([\s\S]*?)<\/p>/
     .exec(html)![1]
     .replace(/<[^>]+>/g, '')
     .slice(0, 60);
@@ -68,7 +68,9 @@ describe.each(['en', 'ar'])('a blog post in the server HTML (%s)', (locale) => {
     const body = source(locale).aboutPosts!;
     expect(text(html)).toContain(text(firstParagraph(body)).trim());
     // The last paragraph too, so it isn't cut short.
-    const last = Array.from(body.matchAll(/<p>([\s\S]*?)<\/p>/g)).pop()![1];
+    const last = Array.from(
+      body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g),
+    ).pop()![1];
     expect(text(html)).toContain(text(last).trim().slice(0, 60).trim());
   });
 

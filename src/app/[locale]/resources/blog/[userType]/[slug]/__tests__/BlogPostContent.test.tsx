@@ -65,15 +65,21 @@ describe('BlogPostContent', () => {
     },
   };
 
+  const noSimilarPosts = { customer: [], business: [], professional: [] };
+
   beforeEach(() => {
     jest.clearAllMocks();
   });
 
   it('should render all child components', () => {
     const { getByTestId } = render(
-      <BlogPostContent post={mockPost} userType="customer">
+      <BlogPostContent
+        post={mockPost}
+        userType="customer"
+        similarPosts={noSimilarPosts}
+      >
         <div data-testid="article-body">Body</div>
-      </BlogPostContent>
+      </BlogPostContent>,
     );
 
     expect(getByTestId('hero-blog-page')).toBeInTheDocument();
@@ -85,9 +91,13 @@ describe('BlogPostContent', () => {
 
   it('hands the post to the hero and the author box as props, so the server renders them', () => {
     const { getByTestId } = render(
-      <BlogPostContent post={mockPost} userType="customer">
+      <BlogPostContent
+        post={mockPost}
+        userType="customer"
+        similarPosts={noSimilarPosts}
+      >
         <div data-testid="article-body">Body</div>
-      </BlogPostContent>
+      </BlogPostContent>,
     );
 
     expect(getByTestId('hero-blog-page')).toHaveTextContent('Test Blog Post');
@@ -96,25 +106,35 @@ describe('BlogPostContent', () => {
 
   it('should display CTA text from local data', () => {
     const { getByTestId } = render(
-      <BlogPostContent post={mockPost} userType="customer">
+      <BlogPostContent
+        post={mockPost}
+        userType="customer"
+        similarPosts={noSimilarPosts}
+      >
         <div data-testid="article-body">Body</div>
-      </BlogPostContent>
+      </BlogPostContent>,
     );
 
-    expect(getByTestId('text-download')).toHaveTextContent('Download the app and start your free trial today.');
+    expect(getByTestId('text-download')).toHaveTextContent(
+      'Download the app and start your free trial today.',
+    );
     expect(getByTestId('text-create')).toHaveTextContent(
-      'Try The Daisy Free for 14 Days. No Commitment, No Card Required'
+      'Try The Daisy Free for 14 Days. No Commitment, No Card Required',
     );
     expect(getByTestId('title-similar')).toHaveTextContent(
-      'Other Topics That May Interest You'
+      'Other Topics That May Interest You',
     );
   });
 
   it('should handle business user type', () => {
     const { getByTestId } = render(
-      <BlogPostContent post={mockPost} userType="business">
+      <BlogPostContent
+        post={mockPost}
+        userType="business"
+        similarPosts={noSimilarPosts}
+      >
         <div data-testid="article-body">Body</div>
-      </BlogPostContent>
+      </BlogPostContent>,
     );
 
     expect(getByTestId('hero-blog-page')).toBeInTheDocument();
@@ -122,9 +142,13 @@ describe('BlogPostContent', () => {
 
   it('should handle professional user type', () => {
     const { getByTestId } = render(
-      <BlogPostContent post={mockPost} userType="professional">
+      <BlogPostContent
+        post={mockPost}
+        userType="professional"
+        similarPosts={noSimilarPosts}
+      >
         <div data-testid="article-body">Body</div>
-      </BlogPostContent>
+      </BlogPostContent>,
     );
 
     expect(getByTestId('hero-blog-page')).toBeInTheDocument();

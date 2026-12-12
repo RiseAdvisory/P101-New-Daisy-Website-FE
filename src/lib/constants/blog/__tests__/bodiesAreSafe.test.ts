@@ -1,20 +1,15 @@
 /**
  * @jest-environment jsdom
  */
-import createDOMPurify from 'dompurify';
 import { blogPostsByUserType } from '../blogData';
+import { sanitizeBody } from '@/lib/blog/sanitizeBody';
 
 /**
- * Blog post bodies go into the page as HTML, on the server, without running
- * DOMPurify on every request (it would load jsdom, almost a second per new
- * server instance). They are files in this repo, not user input. This test
- * keeps them to markup DOMPurify would let through unchanged, and to no
- * scripts, frames or inline event handlers, so unsafe markup in a body fails
- * here instead of reaching the site.
+ * Blog post bodies go into the page as HTML, cleaned on the server by
+ * sanitizeBody. These checks make sure the cleaning never changes a real
+ * article (so its allowlist covers everything articles use) and that it does
+ * remove anything unsafe.
  */
-
-// Bound to this test's window, so the check doesn't depend on any global set-up.
-const DOMPurify = createDOMPurify(window);
 
 /** The HTML as the browser writes it back out, to compare like with like. */
 function asTheBrowserWritesIt(html: string): string {
@@ -32,14 +27,15 @@ const posts = Object.entries(blogPostsByUserType).flatMap(([userType, list]) =>
 
 describe('blog post bodies', () => {
   it('covers every post', () => {
-    expect(DOMPurify.isSupported).toBe(true);
     expect(posts.length).toBeGreaterThan(200);
   });
 
-  it('are left unchanged by DOMPurify, so they are safe to put in the page as they are', () => {
+  it('come through the cleaning unchanged, so no article loses anything', () => {
     const changed = posts
       .filter(
-        ({ html }) => DOMPurify.sanitize(html) !== asTheBrowserWritesIt(html),
+        ({ html }) =>
+          asTheBrowserWritesIt(sanitizeBody(html)) !==
+          asTheBrowserWritesIt(html),
       )
       .map(({ name }) => name);
     expect(changed).toEqual([]);
@@ -53,9 +49,33 @@ describe('blog post bodies', () => {
       .map(({ name }) => name);
     expect(found).toEqual([]);
   });
+});
 
-  it('would be caught by these checks if they held a script', () => {
-    const html = '<p onclick="steal()">Hi<script>alert(1)</script></p>';
-    expect(DOMPurify.sanitize(html)).not.toBe(asTheBrowserWritesIt(html));
+describe('sanitizeBody', () => {
+  it.each([
+    ['a script', '<p>Hi<script>alert(1)</script></p>', '<p>Hi</p>'],
+    ['an inline event handler', '<p onclick="steal()">Hi</p>', '<p>Hi</p>'],
+    [
+      'a frame',
+      '<p>Hi</p><iframe src="https://evil.test"></iframe>',
+      '<p>Hi</p>',
+    ],
+    ['a javascript: link', '<a href="javascript:alert(1)">x</a>', '<a>x</a>'],
+    [
+      'a data: link',
+      '<a href="data:text/html,<script>alert(1)</script>">x</a>',
+      '<a>x</a>',
+    ],
+    ['a protocol-relative link', '<a href="//evil.test">x</a>', '<a>x</a>'],
+    ['a style attribute', '<p style="background:url(x)">Hi</p>', '<p>Hi</p>'],
+    ['an image', '<p><img src="x" onerror="steal()">Hi</p>', '<p>Hi</p>'],
+  ])('removes %s', (_name, html, clean) => {
+    expect(sanitizeBody(html)).toBe(clean);
+  });
+
+  it('keeps links to our own pages and to https addresses', () => {
+    const html =
+      '<p><a href="/en/salon-marketing-strategies">guide</a> and <a href="https://www.example.com/x">source</a></p>';
+    expect(sanitizeBody(html)).toBe(html);
   });
 });
