@@ -1,0 +1,51 @@
+name: Sync develop with main
+
+# develop is where work happens; main is what the public site runs. After
+# anything lands on main (a release, a hotfix, an automated PR), merge main
+# into develop so develop always holds everything that is live. After a
+# release this is a fast-forward, so it adds no commit.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-develop
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge main into develop
+        run: |
+          if ! git ls-remote --exit-code --heads origin develop >/dev/null; then
+            echo "There is no develop branch, so there is nothing to sync."
+            exit 0
+          fi
+
+          git fetch origin main develop
+          git checkout -B develop origin/develop
+
+          if git merge-base --is-ancestor origin/main develop; then
+            echo "develop already has everything on main."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if ! git merge --no-edit -m "Merge main into develop" origin/main; then
+            git merge --abort
+            echo "::error::main and develop changed the same lines. Merge main into develop by hand (git checkout develop && git merge origin/main), resolve the conflicts and push."
+            exit 1
+          fi
+
+          git push origin develop

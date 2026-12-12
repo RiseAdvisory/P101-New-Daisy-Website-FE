@@ -1,5 +1,17 @@
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+## Branches and releases
+
+| Branch    | Deploys to                                                                                                                                                       | Shows                                                                   |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| `develop` | Staging: [p101-new-daisy-website-fe-git-develop-rise-advisory.vercel.app](https://p101-new-daisy-website-fe-git-develop-rise-advisory.vercel.app) (Vercel login) | Everything. Content that isn't released carries a "Not released" label. |
+| `main`    | Production: [jointhedaisy.com](https://www.jointhedaisy.com)                                                                                                     | Only content whose switch is on in `src/lib/release/releases.ts`.       |
+
+- **Work goes to `develop`.** Branch from `develop` and open the PR against it.
+- **A release is a PR from `develop` to `main`.** Once it merges, production deploys in about three minutes.
+- **The switch table decides what the public sees.** Unfinished content can ride along in a release as long as its switch is off. To release it, turn the switch on in `develop` and release.
+- **Urgent fixes** go on a `hotfix/*` branch with a PR straight to `main`. The `Sync develop with main` workflow then merges `main` back into `develop`, as it does after every push to `main`.
+
 ## Getting Started
 
 First, run the development server:
