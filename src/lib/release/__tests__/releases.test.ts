@@ -223,4 +223,48 @@ describe('links to blog posts', () => {
     // switched off. Filter it with isShown or isHiddenLink from src/lib/release.
     expect(uncovered).toEqual([]);
   });
+
+  it('point at posts that exist, under the right persona', () => {
+    const fs = jest.requireActual('fs') as typeof import('fs');
+    const path = jest.requireActual('path') as typeof import('path');
+    const posts = new Set(
+      Object.entries(blogPostsByUserType).flatMap(([userType, list]) =>
+        list.map((post) => `${userType}/${post.attributes.slug}`),
+      ),
+    );
+
+    const files: string[] = [
+      path.join(process.cwd(), 'public', 'llms.txt'),
+      path.join(process.cwd(), 'public', 'llms-full.txt'),
+    ];
+    const walk = (dir: string) => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) {
+          if (entry.name !== '__tests__' && entry.name !== '__fixtures__')
+            walk(full);
+        } else if (/\.tsx?$/.test(entry.name)) {
+          files.push(full);
+        }
+      }
+    };
+    walk(path.join(process.cwd(), 'src'));
+
+    const broken = files.flatMap((file) =>
+      Array.from(
+        fs
+          .readFileSync(file, 'utf8')
+          // Up to the end of the URL, so a slug with stray words in it counts.
+          .matchAll(
+            /\/resources\/blog\/((?:customer|business|professional)\/[^"'`\s)<>#?/\]]+)/g,
+          ),
+      )
+        .filter((match) => !match[1].includes('${'))
+        .filter((match) => !posts.has(match[1]))
+        .map((match) => `${path.relative(process.cwd(), file)}: ${match[0]}`),
+    );
+
+    // Pillar guides live at /<locale>/<slug>, not under /resources/blog/.
+    expect([...new Set(broken)]).toEqual([]);
+  });
 });

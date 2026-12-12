@@ -43,7 +43,7 @@ const howToStartBeautyBusinessArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Starting a beauty business is more accessible than ever</h2>
 <p>The global beauty services market is projected to reach $580 billion by 2027, growing at 5.5% annually. Independent salons, studios, and specialty businesses are taking a growing share of that as clients move away from mass-market options toward something personal and well done. If launching has been on your mind, conditions are as good as they have been.</p>
-<p>A growing market still guarantees nothing on its own. What separates the businesses that last from the ones that close inside two years is planning, execution, and the operational systems you put in from day one. What follows covers the <a href="/en/resources/blog/business/beauty-business-growth-guide">beauty business growth journey</a> end to end, from the first idea to a salon that runs.</p>
+<p>A growing market still guarantees nothing on its own. What separates the businesses that last from the ones that close inside two years is planning, execution, and the operational systems you put in from day one. What follows covers the <a href="/en/beauty-business-growth-guide">beauty business growth journey</a> end to end, from the first idea to a salon that runs.</p>
 
 <h2>Step 1: define your business concept</h2>
 <p>Start by getting very clear on what you are building and who you are building it for.</p>
@@ -130,7 +130,7 @@ const howToStartBeautyBusinessArticle: LocalBlogPost = {
 <li><strong>Pre-launch:</strong> claim your Google Business Profile, set up social accounts, put a "coming soon" site live, and post the build-out and the team as it happens.</li>
 <li><strong>Soft opening:</strong> bring in friends, family, and local influencers for a week. Discount the services in exchange for honest reviews and coverage.</li>
 <li><strong>Grand opening:</strong> run an event with a promotion on first bookings, and collect an email address and a follow from everyone who comes.</li>
-<li><strong>Ongoing:</strong> move to the full strategy in our <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing guide</a>.</li>
+<li><strong>Ongoing:</strong> move to the full strategy in our <a href="/en/salon-marketing-strategies">salon marketing guide</a>.</li>
 </ul>
 
 <h2>Common startup mistakes to avoid</h2>
@@ -228,7 +228,7 @@ const salonPricingStrategyArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Pricing is the most powerful revenue lever in your salon</h2>
 <p>A 10% increase in your average service price does more for profitability than a 10% increase in client volume. Most owners still set prices by copying competitors or applying a markup that feels about right, and leave real money behind doing it. Nothing else improves your finances as fast without adding a single client.</p>
-<p>What follows is a data-driven approach to pricing, part of your <a href="/en/resources/blog/business/beauty-business-growth-guide">beauty business growth strategy</a>. It works whether you are opening or tuning something established.</p>
+<p>What follows is a data-driven approach to pricing, part of your <a href="/en/beauty-business-growth-guide">beauty business growth strategy</a>. It works whether you are opening or tuning something established.</p>
 
 <h2>Understanding your true costs</h2>
 <p>Strategic pricing starts with knowing exactly what each service costs to deliver. Owners routinely underestimate this and end up with prices that look profitable and are not.</p>
@@ -405,7 +405,7 @@ const increaseSalonRevenueArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Revenue growth does not always require more clients</h2>
 <p>The instinct when you want more revenue is to go find more clients. The faster and cheaper gains sit in what you already have: your existing clients, your menu, your team's capacity, and how efficiently the place runs. A salon doing $30,000 a month can often reach $40,000-$45,000 without a single new client.</p>
-<p>Ten strategies follow, each drawing more revenue out of current operations, with the steps to implement, the impact to expect, and how to measure it. They form the core of a sustainable <a href="/en/resources/blog/business/beauty-business-growth-guide">beauty business growth plan</a>.</p>
+<p>Ten strategies follow, each drawing more revenue out of current operations, with the steps to implement, the impact to expect, and how to measure it. They form the core of a sustainable <a href="/en/beauty-business-growth-guide">beauty business growth plan</a>.</p>
 
 <h2>1. Optimise your service pricing</h2>
 <p>Pricing moves revenue faster than anything else. If your prices have not gone up in 12 months, inflation means you are earning less than you were a year ago. Our <a href="/en/resources/blog/business/salon-pricing-strategy-guide">salon pricing strategy guide</a> has the full framework.</p>
@@ -557,7 +557,7 @@ const expandingSalonLocationsArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Expansion is the natural next step for successful salons</h2>
 <p>Once the salon turns a reliable profit, the team is solid, and demand outstrips what you can fit in the book, a second location starts to make sense. Multi-location businesses gain from brand leverage, operational efficiency, and revenue spread across sites. Going from one to two is also the sharpest turn a salon ever takes: done well it becomes an enterprise, done badly it puts both locations at risk.</p>
-<p>What follows is the framework for adding locations within your <a href="/en/resources/blog/business/beauty-business-growth-guide">beauty business growth plan</a>, covering everything from deciding whether you are ready to running several branches at once.</p>
+<p>What follows is the framework for adding locations within your <a href="/en/beauty-business-growth-guide">beauty business growth plan</a>, covering everything from deciding whether you are ready to running several branches at once.</p>
 
 <h2>Assessing expansion readiness</h2>
 <p>Plenty of successful salons are not ready to expand. Look at these honestly before you commit.</p>
@@ -716,7 +716,7 @@ const salonMembershipModelsArticle: LocalBlogPost = {
       'Design and launch a salon membership or subscription programme that generates predictable recurring revenue. Covers membership models, pricing strategies, programme design, member retention, and financial planning for beauty businesses.',
     aboutPosts: `
 <h2>Recurring revenue transforms salon financial stability</h2>
-<p>A traditional salon never quite knows what next month holds, because income depends entirely on how many people walk in. A membership or subscription programme builds a base underneath that: steadier finances, cash flow you can forecast, and more value from every client over time. Few changes do more for your salon's <a href="/en/resources/blog/business/beauty-business-growth-guide">business growth trajectory</a>.</p>
+<p>A traditional salon never quite knows what next month holds, because income depends entirely on how many people walk in. A membership or subscription programme builds a base underneath that: steadier finances, cash flow you can forecast, and more value from every client over time. Few changes do more for your salon's <a href="/en/beauty-business-growth-guide">business growth trajectory</a>.</p>
 <p>Industry data shows that salon members visit 40-60% more frequently, spend 25-35% more per visit once you count non-membership services and retail, and retain at 2-3x the rate of non-members. It works because paying up front creates commitment. A client who has already spent the money feels invested, where a client deciding fresh each time might not.</p>
 
 <h2>Membership vs. subscription: understanding the difference</h2>
@@ -888,7 +888,7 @@ const buildingFreelanceBeautyBusinessArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>The freelance beauty economy is booming</h2>
 <p>More professionals are going independent every year, leaving employment to rent a chair, run a home studio, or take the work mobile. The draw is obvious: your schedule, your clients, your prices, your income. What it also demands is the business side, and cosmetology school teaches none of that.</p>
-<p>Below is the full <a href="/en/resources/blog/business/beauty-business-growth-guide">business growth roadmap</a> for going independent. It works whether you are still weighing it up or launching next week, and it covers what separates the independents who thrive from the ones back in employment within the year.</p>
+<p>Below is the full <a href="/en/beauty-business-growth-guide">business growth roadmap</a> for going independent. It works whether you are still weighing it up or launching next week, and it covers what separates the independents who thrive from the ones back in employment within the year.</p>
 
 <h2>Step 1: choose your business model</h2>
 <p>Independents work under several models, each with its own costs, client access, and ceiling.</p>
@@ -1071,7 +1071,7 @@ const salonBusinessPlanArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>A business plan is your salon's strategic foundation</h2>
 <p>A salon business plan earns its keep as the blueprint behind every major decision you make, long before any investor or loan officer reads it. Owners working from a written plan hit their revenue targets more often, handle cash flow better, and make growth decisions with more confidence than those running on instinct.</p>
-<p>What follows is how to write each section, as part of your <a href="/en/resources/blog/business/beauty-business-growth-guide">beauty business growth strategy</a>. The template holds whether you are opening, raising money to expand, or finally putting structure around a business you already run.</p>
+<p>What follows is how to write each section, as part of your <a href="/en/beauty-business-growth-guide">beauty business growth strategy</a>. The template holds whether you are opening, raising money to expand, or finally putting structure around a business you already run.</p>
 
 <h2>Section 1: executive summary</h2>
 <p>One page covering the whole plan. Write it last, once everything else exists, and put it first. Cover:</p>
@@ -1140,7 +1140,7 @@ const salonBusinessPlanArticle: LocalBlogPost = {
 <li><strong>Retention strategy:</strong> loyalty programmes, memberships, re-engagement campaigns, and the standard of experience you hold to.</li>
 <li><strong>Marketing budget:</strong> monthly and annual spend, split by channel.</li>
 </ul>
-<p>Our <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing guide</a> has the tactical detail behind each of these.</p>
+<p>Our <a href="/en/salon-marketing-strategies">salon marketing guide</a> has the tactical detail behind each of these.</p>
 
 <h2>Section 6: operations plan</h2>
 <p>How the salon actually runs day to day:</p>
@@ -1271,7 +1271,7 @@ const howToStartBeautyBusinessArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>بدء مشروع تجميل أصبح أسهل من أي وقت مضى</h2>
 <p>من المتوقع أن يصل سوق خدمات التجميل العالمي إلى 580 مليار دولار بحلول عام 2027، بمعدل نمو سنوي يبلغ 5.5%. ضمن هذا النمو، تستحوذ الصالونات المستقلة والاستوديوهات ومشاريع التجميل المتخصصة على حصة متزايدة مع تحول المستهلكين نحو التجارب الشخصية عالية الجودة بدلاً من البدائل العامة. إذا كنت تفكر في إطلاق مشروع تجميل، فإن ظروف السوق لم تكن أفضل من ذلك أبداً.</p>
-<p>لكن السوق المتنامي لا يضمن النجاح الفردي. الفرق بين مشاريع التجميل التي تزدهر وتلك التي تغلق خلال عامين يعود إلى التخطيط والتنفيذ والأنظمة التشغيلية التي تضعها من اليوم الأول. يرشدك هذا الدليل خلال كل خطوة من <a href="/ar/resources/blog/business/beauty-business-growth-guide">رحلة نمو مشروع التجميل</a>، من المفهوم الأولي إلى صالون أو استوديو يعمل بكامل طاقته.</p>
+<p>لكن السوق المتنامي لا يضمن النجاح الفردي. الفرق بين مشاريع التجميل التي تزدهر وتلك التي تغلق خلال عامين يعود إلى التخطيط والتنفيذ والأنظمة التشغيلية التي تضعها من اليوم الأول. يرشدك هذا الدليل خلال كل خطوة من <a href="/ar/beauty-business-growth-guide">رحلة نمو مشروع التجميل</a>، من المفهوم الأولي إلى صالون أو استوديو يعمل بكامل طاقته.</p>
 
 <h2>الخطوة 1: حدد مفهوم مشروعك</h2>
 <p>قبل أي شيء آخر، كن واضحاً تماماً حول نوع مشروع التجميل الذي تبنيه ولمن تبنيه.</p>
@@ -1358,7 +1358,7 @@ const howToStartBeautyBusinessArticleAr: LocalBlogPost = {
 <li><strong>ما قبل الإطلاق:</strong> أنشئ ملفك التجاري على جوجل، وأنشئ حسابات وسائل التواصل الاجتماعي، وأطلق موقع "قريباً"، وابدأ بنشر محتوى من وراء الكواليس عن التجهيز وفريقك.</li>
 <li><strong>الافتتاح التجريبي:</strong> ادعُ الأصدقاء والعائلة والمؤثرين المحليين لأسبوع افتتاح تجريبي. قدم خدمات بأسعار مخفضة مقابل تقييمات صادقة وتغطية على وسائل التواصل الاجتماعي.</li>
 <li><strong>الافتتاح الكبير:</strong> أقم حدثاً مع عروض ترويجية للحجوزات الأولى. اجمع عناوين البريد الإلكتروني ومتابعات وسائل التواصل الاجتماعي من كل حاضر.</li>
-<li><strong>مستمر:</strong> طبق استراتيجية التسويق الكاملة الموضحة في <a href="/ar/resources/blog/business/salon-marketing-strategies">دليل تسويق الصالون</a>.</li>
+<li><strong>مستمر:</strong> طبق استراتيجية التسويق الكاملة الموضحة في <a href="/ar/salon-marketing-strategies">دليل تسويق الصالون</a>.</li>
 </ul>
 
 <h2>أخطاء البدء الشائعة التي يجب تجنبها</h2>
@@ -1452,7 +1452,7 @@ const salonPricingStrategyArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>التسعير هو أقوى رافعة للإيرادات في صالونك</h2>
 <p>زيادة بنسبة 10% في متوسط سعر خدمتك لها تأثير أكبر على الربحية من زيادة بنسبة 10% في حجم العملاء. ومع ذلك، يحدد معظم أصحاب الصالونات أسعارهم بتقليد المنافسين أو استخدام هامش ربح حدسي، مما يترك إيرادات كبيرة على الطاولة. التسعير الاستراتيجي هو أسرع طريقة لتحسين الصحة المالية لصالونك دون إضافة عميل جديد واحد.</p>
-<p>يقدم هذا الدليل نهجاً قائماً على البيانات لتسعير الصالون كجزء من <a href="/ar/resources/blog/business/beauty-business-growth-guide">استراتيجية نمو مشروع التجميل</a>. سواء كنت تطلق صالوناً جديداً أو تحسن مشروعاً قائماً، ستساعدك هذه الأطر على التسعير بثقة.</p>
+<p>يقدم هذا الدليل نهجاً قائماً على البيانات لتسعير الصالون كجزء من <a href="/ar/beauty-business-growth-guide">استراتيجية نمو مشروع التجميل</a>. سواء كنت تطلق صالوناً جديداً أو تحسن مشروعاً قائماً، ستساعدك هذه الأطر على التسعير بثقة.</p>
 
 <h2>فهم تكاليفك الحقيقية</h2>
 <p>قبل أن تتمكن من التسعير بشكل استراتيجي، تحتاج لمعرفة بالضبط ما تكلفك كل خدمة لتقديمها. يقلل العديد من أصحاب الصالونات من تقدير تكاليفهم، مما يؤدي إلى أسعار تبدو مربحة لكنها ليست كذلك.</p>
@@ -1625,7 +1625,7 @@ const increaseSalonRevenueArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>نمو الإيرادات لا يتطلب دائمًا المزيد من العملاء</h2>
 <p>يركز معظم أصحاب الصالونات على جذب عملاء جدد عندما يريدون زيادة الإيرادات. لكن أسرع وأكثر التحسينات فعالية من حيث التكلفة تأتي من تحسين ما لديك بالفعل: عملاؤك الحاليون وقائمة خدماتك وقدرة فريقك وكفاءتك التشغيلية. يمكن لصالون يحقق 30,000 دولار شهرياً أن يصل غالبًا إلى 40,000-45,000 دولار دون إضافة عميل جديد واحد.</p>
-<p>يقدم هذا الدليل 10 استراتيجيات تزيد الإيرادات من عملياتك الحالية. تتضمن كل استراتيجية خطوات التنفيذ والأثر المتوقع وكيفية قياس النتائج. هذه مكونات أساسية لـ <a href="/ar/resources/blog/business/beauty-business-growth-guide">خطة نمو مستدامة لمشروع التجميل</a>.</p>
+<p>يقدم هذا الدليل 10 استراتيجيات تزيد الإيرادات من عملياتك الحالية. تتضمن كل استراتيجية خطوات التنفيذ والأثر المتوقع وكيفية قياس النتائج. هذه مكونات أساسية لـ <a href="/ar/beauty-business-growth-guide">خطة نمو مستدامة لمشروع التجميل</a>.</p>
 
 <h2>1. حسّن تسعير خدماتك</h2>
 <p>أسرع طريقة لزيادة الإيرادات هي التسعير. إذا لم ترتفع أسعارك خلال الاثني عشر شهرًا الماضية، فأنت فعليًا تكسب أقل مما كنت تكسبه قبل عام بسبب تضخم التكاليف. راجع <a href="/ar/resources/blog/business/salon-pricing-strategy-guide">دليل استراتيجية تسعير الصالون</a> لإطار عمل كامل.</p>
@@ -1773,7 +1773,7 @@ const expandingSalonLocationsArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>التوسع هو الخطوة التالية الطبيعية للصالونات الناجحة</h2>
 <p>عندما يكون صالونك مربحاً باستمرار وفريقك قوي وطلب العملاء يتجاوز طاقتك، يصبح فتح موقع ثانٍ استراتيجية نمو منطقية. تستفيد مشاريع التجميل متعددة المواقع من قوة العلامة التجارية والكفاءة التشغيلية والإيرادات المتنوعة. لكن الانتقال من موقع واحد إلى مواقع متعددة هو أهم نقطة تحول في دورة حياة الصالون - أنجح فيها وستبني مؤسسة؛ أخطئ فيها وستخاطر بكلا الموقعين.</p>
-<p>يقدم هذا الدليل الإطار الاستراتيجي لإضافة مواقع كجزء من <a href="/ar/resources/blog/business/beauty-business-growth-guide">خطة نمو مشروع التجميل</a>. يغطي كل مرحلة من تقييم الجاهزية إلى إدارة عملية متعددة الفروع.</p>
+<p>يقدم هذا الدليل الإطار الاستراتيجي لإضافة مواقع كجزء من <a href="/ar/beauty-business-growth-guide">خطة نمو مشروع التجميل</a>. يغطي كل مرحلة من تقييم الجاهزية إلى إدارة عملية متعددة الفروع.</p>
 
 <h2>تقييم جاهزية التوسع</h2>
 <p>ليس كل صالون ناجح جاهز للتوسع. قيم هذه المعايير بصدق قبل الالتزام بموقع ثانٍ.</p>
@@ -1928,7 +1928,7 @@ const salonMembershipModelsArticleAr: LocalBlogPost = {
       'دليل لنماذج عضوية واشتراك الصالون التي تولد إيرادات متكررة قابلة للتنبؤ. يغطي هياكل الأسعار وتخطيط المزايا والإطلاق والإدارة والمقاييس لأعمال التجميل.',
     aboutPosts: `
 <h2>الإيرادات المتكررة تحول الاستقرار المالي للصالون</h2>
-<p>نموذج إيرادات الصالون التقليدي غير قابل للتنبؤ بطبيعته: يعتمد الدخل كلياً على عدد العملاء الذين يدخلون كل شهر. يخلق برنامج العضوية أو الاشتراك قاعدة إيرادات متكررة توفر الاستقرار المالي وتحسن التنبؤ بالتدفق النقدي وتزيد القيمة الدائمة للعميل. إنه أحد أكثر التغييرات تأثيراً التي يمكنك إجراؤها على <a href="/ar/resources/blog/business/beauty-business-growth-guide">مسار نمو أعمال صالونك</a>.</p>
+<p>نموذج إيرادات الصالون التقليدي غير قابل للتنبؤ بطبيعته: يعتمد الدخل كلياً على عدد العملاء الذين يدخلون كل شهر. يخلق برنامج العضوية أو الاشتراك قاعدة إيرادات متكررة توفر الاستقرار المالي وتحسن التنبؤ بالتدفق النقدي وتزيد القيمة الدائمة للعميل. إنه أحد أكثر التغييرات تأثيراً التي يمكنك إجراؤها على <a href="/ar/beauty-business-growth-guide">مسار نمو أعمال صالونك</a>.</p>
 <p>تُظهر بيانات الصناعة أن أعضاء الصالون يزورون بنسبة 40-60% أكثر تكراراً، وينفقون 25-35% أكثر لكل زيارة (بما في ذلك الخدمات غير العضوية والتجزئة)، ولديهم معدلات احتفاظ أعلى 2-3 مرات من غير الأعضاء. يعمل النموذج لأن العضوية تخلق التزاماً: العملاء الذين دفعوا بالفعل يشعرون بالاستثمار ويكونون أكثر احتمالاً للعودة من أولئك الذين يتخذون قرارات حجز فردية في كل مرة.</p>
 
 <h2>العضوية مقابل الاشتراك: فهم الفرق</h2>
@@ -2096,7 +2096,7 @@ const buildingFreelanceBeautyBusinessArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>اقتصاد التجميل الحر يزدهر</h2>
 <p>التحول نحو العمل المستقل في التجميل يتسارع. أكثر من أي وقت مضى، يترك المحترفون التوظيف التقليدي لبناء مشاريع تجميلهم الخاصة - كمستأجري كراسي أو مشغلي استوديوهات منزلية أو مقدمي خدمات متنقلة. الجاذبية واضحة: السيطرة على جدولك وعملائك وتسعيرك ودخلك. لكن النجاح كمستقل يتطلب أكثر من المهارة الفنية؛ إنه يتطلب فطنة تجارية لا تعلمها مدرسة التجميل.</p>
-<p>يقدم هذا الدليل <a href="/ar/resources/blog/business/beauty-business-growth-guide">خارطة طريق نمو الأعمال</a> الكاملة لمحترفي التجميل الذين يريدون الاستقلال. سواء كنت بدأت للتو في التفكير بالعمل الحر أو أنت مستعد للإطلاق هذا الأسبوع، هذه هي الخطوات التي تفصل المستقلين المزدهرين عن أولئك الذين يعودون للتوظيف خلال عام.</p>
+<p>يقدم هذا الدليل <a href="/ar/beauty-business-growth-guide">خارطة طريق نمو الأعمال</a> الكاملة لمحترفي التجميل الذين يريدون الاستقلال. سواء كنت بدأت للتو في التفكير بالعمل الحر أو أنت مستعد للإطلاق هذا الأسبوع، هذه هي الخطوات التي تفصل المستقلين المزدهرين عن أولئك الذين يعودون للتوظيف خلال عام.</p>
 
 <h2>الخطوة 1: اختر نموذج عملك</h2>
 <p>يعمل محترفو التجميل المستقلون بعدة نماذج، لكل منها هياكل تكلفة مختلفة ووصول للعملاء وإمكانية نمو.</p>
@@ -2275,7 +2275,7 @@ const salonBusinessPlanArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>خطة العمل هي الأساس الاستراتيجي لصالونك</h2>
 <p>خطة عمل الصالون ليست مجرد وثيقة للمستثمرين أو مسؤولي القروض - إنها المخطط الاستراتيجي الذي يوجه كل قرار رئيسي في مشروع التجميل. أصحاب الصالونات الذين يعملون بخطة عمل مكتوبة أكثر احتمالاً بشكل كبير لتحقيق أهداف إيراداتهم وإدارة التدفق النقدي بفعالية واتخاذ قرارات نمو واثقة مقارنة بأولئك الذين يعملون بدونها.</p>
-<p>يرشدك هذا الدليل خلال كتابة كل قسم من خطة عمل صالون احترافية كجزء من <a href="/ar/resources/blog/business/beauty-business-growth-guide">استراتيجية نمو مشروع التجميل</a>. سواء كنت تطلق صالوناً جديداً أو تسعى لتمويل للتوسع أو تريد ببساطة إضفاء طابع احترافي على عملك الحالي، يوفر هذا القالب الهيكل الذي تحتاجه.</p>
+<p>يرشدك هذا الدليل خلال كتابة كل قسم من خطة عمل صالون احترافية كجزء من <a href="/ar/beauty-business-growth-guide">استراتيجية نمو مشروع التجميل</a>. سواء كنت تطلق صالوناً جديداً أو تسعى لتمويل للتوسع أو تريد ببساطة إضفاء طابع احترافي على عملك الحالي، يوفر هذا القالب الهيكل الذي تحتاجه.</p>
 
 <h2>القسم 1: الملخص التنفيذي</h2>
 <p>الملخص التنفيذي هو نظرة عامة من صفحة واحدة على خطة عملك بالكامل. اكتبه أخيراً (بعد جميع الأقسام الأخرى) لكن ضعه أولاً. يجب أن يغطي:</p>
@@ -2344,7 +2344,7 @@ const salonBusinessPlanArticleAr: LocalBlogPost = {
 <li><strong>استراتيجية الاحتفاظ:</strong> برامج الولاء ونماذج العضوية وحملات إعادة التفاعل ومعايير تجربة العميل.</li>
 <li><strong>ميزانية التسويق:</strong> الإنفاق التسويقي الشهري والسنوي مقسماً حسب القناة.</li>
 </ul>
-<p>ارجع إلى استراتيجيات محددة من <a href="/ar/resources/blog/business/salon-marketing-strategies">دليل تسويق الصالون</a> لخطط تكتيكية مفصلة.</p>
+<p>ارجع إلى استراتيجيات محددة من <a href="/ar/salon-marketing-strategies">دليل تسويق الصالون</a> لخطط تكتيكية مفصلة.</p>
 
 <h2>القسم 6: خطة العمليات</h2>
 <p>صف كيف يعمل صالونك يومياً:</p>
