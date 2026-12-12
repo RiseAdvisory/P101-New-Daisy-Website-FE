@@ -8,6 +8,9 @@ on:
   pull_request:
     branches: [develop, main]
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -17,7 +20,7 @@ jobs:
       # Production runs on Node 24.x (the Vercel project's setting), so CI does too.
       - uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 24.x
           cache: npm
 
       - run: npm ci

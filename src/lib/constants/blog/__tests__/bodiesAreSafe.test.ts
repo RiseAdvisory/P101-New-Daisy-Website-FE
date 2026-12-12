@@ -88,6 +88,35 @@ describe('sanitizeBody', () => {
     expect(cachedBodyCount()).toBe(MAX_CACHED_BODIES);
   });
 
+  it.each([
+    ['a site path', '/en/salon-marketing-strategies'],
+    ['a site path with a query and an anchor', '/en/pricing?plan=pro#compare'],
+    ['an anchor on the same page', '#section'],
+    ['an https address', 'https://www.example.com/x'],
+    ['a mailto: address', 'mailto:hello@example.com'],
+  ])('keeps a link to %s', (_name, href) => {
+    const html = `<p><a href="${href}">x</a></p>`;
+    expect(sanitizeBody(html)).toBe(html);
+  });
+
+  it.each([
+    ['mixed case', 'JaVaScRiPt:alert(1)'],
+    ['a leading space and a tab inside', ' java\tscript:alert(1)'],
+    ['an encoded letter', '&#x6A;avascript:alert(1)'],
+    ['vbscript:', 'vbscript:msgbox(1)'],
+    ['plain http', 'http://example.com'],
+  ])('drops a link written with %s', (_name, href) => {
+    expect(sanitizeBody(`<a href="${href}">x</a>`)).toBe('<a>x</a>');
+  });
+
+  it('drops target and rel, so links open in the same tab', () => {
+    expect(
+      sanitizeBody(
+        '<a href="https://example.com" target="_blank" rel="opener">x</a>',
+      ),
+    ).toBe('<a href="https://example.com">x</a>');
+  });
+
   it('keeps links to our own pages and to https addresses', () => {
     const html =
       '<p><a href="/en/salon-marketing-strategies">guide</a> and <a href="https://www.example.com/x">source</a></p>';

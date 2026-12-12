@@ -47,6 +47,15 @@ export const BODY_ALLOWLIST: sanitizeHtml.IOptions = {
     th: ['colspan', 'rowspan', 'scope'],
     td: ['colspan', 'rowspan'],
   },
+  // Link policy:
+  // - An href with a scheme must use one of these. sanitize-html reads the scheme the way a
+  //   browser does (case, entities, whitespace and control characters), so every
+  //   javascript:, vbscript: and data: form is dropped.
+  // - An href without a scheme (a site path like /en/pricing, a #section anchor) is kept:
+  //   those are the links articles use most.
+  // - //host links (protocol-relative) are dropped.
+  // - No target or rel: links open in the same tab, so there's no tabnabbing to guard
+  //   against. Allowing target="_blank" later would need rel="noopener noreferrer" with it.
   allowedSchemes: ['https', 'mailto', 'tel'],
   allowedSchemesAppliedToAttributes: ['href'],
   allowProtocolRelative: false,
