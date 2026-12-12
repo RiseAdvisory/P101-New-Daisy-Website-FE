@@ -20,5 +20,23 @@ const customJestConfig = {
   ],
 };
 
+// htmlparser2 (used by sanitize-html) and its helpers ship as ES modules only, so Jest
+// has to transform them. next/jest's default is to transform nothing in node_modules
+// and no CSS modules; this sets that list in full, with those packages let through.
+const ES_MODULE_PACKAGES = [
+  'htmlparser2',
+  'domhandler',
+  'domutils',
+  'dom-serializer',
+  'domelementtype',
+  'entities',
+];
+
 // createJestConfig is exported this way to ensure that next/jest can load the Next.js config which is async
-module.exports = createJestConfig(customJestConfig);
+module.exports = async () => ({
+  ...(await createJestConfig(customJestConfig)()),
+  transformIgnorePatterns: [
+    `/node_modules/(?!(${ES_MODULE_PACKAGES.join('|')})/)`,
+    '^.+\\.module\\.(css|sass|scss)$',
+  ],
+});

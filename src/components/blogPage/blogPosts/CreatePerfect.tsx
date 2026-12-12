@@ -11,9 +11,9 @@ export const CreatePerfect = ({
 }) => {
   return (
     <div className="bg-[#2E4342] py-[68px] px-4 mt-28 md:mx-16 md:rounded-[16px] md:px-28 md:py-16 md:flex">
-      <h1 className="text-white font-semibold text-[32px] leading-10  ltr:md:mr-[150px] rtl:md:ml-[150px]">
+      <h2 className="text-white font-semibold text-[32px] leading-10  ltr:md:mr-[150px] rtl:md:ml-[150px]">
         {textCreate}
-      </h1>
+      </h2>
       <Separator className="my-4 md:hidden" />
       <div>
         <p className="ltr:font-montserrat text-[16px] leading-6 text-white mb-4">

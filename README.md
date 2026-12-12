@@ -14,6 +14,8 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 ## Getting Started
 
+Use Node 24.x, the version production runs on Vercel (`package.json` `engines` and `.nvmrc` say the same). With nvm, `nvm use` picks it up. Then install with `npm ci`.
+
 First, run the development server:
 
 ```bash

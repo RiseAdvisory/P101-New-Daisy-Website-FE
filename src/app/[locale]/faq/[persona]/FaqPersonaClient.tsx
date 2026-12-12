@@ -33,6 +33,7 @@ export const FaqPersonaClient = ({ persona }: FaqPersonaClientProps) => {
         visibleDescriiton={false}
         heightScreen={false}
         secondDescription={personaData.heroDescription}
+        pageHeading
       />
       <div className="bg-[#F8F5F3] px-4 py-12 md:px-[288px] md:py-16">
         {personaData.categories.map((category, index) => (

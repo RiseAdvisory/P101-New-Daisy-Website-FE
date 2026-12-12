@@ -26,6 +26,7 @@ export const HeroPage = ({
   titleScroll = 'Don’t believe us? Keep reading...',
   features,
   bredCrumbHref,
+  pageHeading,
 }: {
   title: string;
   description: string;
@@ -41,11 +42,16 @@ export const HeroPage = ({
   titleScroll?: string;
   features?: boolean;
   bredCrumbHref?: string;
+  /**
+   * Render the headline as the page's h1 (otherwise an h2). `features` turns this on too,
+   * along with its other layout changes; pages whose h1 lives elsewhere leave both out.
+   */
+  pageHeading?: boolean;
 }) => {
   const path = usePathname();
   const isAr = path?.split('/')[1] === 'ar';
   const scrollPrompt = isAr ? SCROLL_PROMPT_AR[titleScroll] ?? titleScroll : titleScroll;
-  const Heading = features ? 'h1' : 'h2';
+  const Heading = features || pageHeading ? 'h1' : 'h2';
   const scrollToTopOfBlock = () => {
     if (blockRef.current) {
       blockRef.current.scrollIntoView({ behavior: 'smooth' });

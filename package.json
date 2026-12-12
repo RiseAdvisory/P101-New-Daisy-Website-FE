@@ -2,6 +2,9 @@
   "name": "p101-new-daisy-website-fe",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -11,6 +14,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
+    "test:blog": "jest --ci src/lib/constants/blog src/lib/blog src/lib/release src/app/llms 'src/app/.+/resources/blog'",
     "prepare": "husky",
     "analyze": "ANALYZE=true next build",
     "indexnow": "node scripts/indexnow-submit.mjs",
@@ -57,6 +61,7 @@
     "react-responsive": "^10.0.0",
     "react-toastify": "^10.0.5",
     "rehype-raw": "^7.0.0",
+    "sanitize-html": "^2.18.2",
     "sharp": "^0.33.4",
     "tailwind-merge": "^2.3.0",
     "tailwindcss-animate": "^1.0.7",
@@ -71,9 +76,10 @@
     "@types/country-data": "^0.0.5",
     "@types/dompurify": "^3.0.5",
     "@types/jest": "^30.0.0",
-    "@types/node": "^20",
+    "@types/node": "^24.19.4",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "@types/sanitize-html": "^2.16.2",
     "eslint": "^8",
     "eslint-config-next": "^15.5.9",
     "husky": "^9.0.11",

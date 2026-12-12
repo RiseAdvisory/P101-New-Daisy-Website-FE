@@ -6,14 +6,22 @@ import { usePostStore } from '@/store/post';
 import { usePathname } from 'next/navigation';
 import { getLocaleFromPathname } from '@/lib/utils/locale';
 import { getAuthorBio } from '@/lib/constants/blog/authorData';
+import type { BlogPostAttributes } from '@/lib/api/blog';
 
 const uiStrings = {
   en: { aboutTheAuthor: 'About the Author' },
   ar: { aboutTheAuthor: 'عن الكاتب' },
 };
 
-export const AboutAuthor = () => {
-  const { post } = usePostStore();
+/**
+ * `post`: the post's attributes, so the server renders the box. Without them it reads the post
+ * store (the same attributes), which only fills after the page loads.
+ */
+export const AboutAuthor = ({
+  post: postProp,
+}: { post?: BlogPostAttributes } = {}) => {
+  const { post: storedPost } = usePostStore();
+  const post = postProp ?? storedPost;
   const fullPathname = usePathname();
   const locale = useMemo(() => getLocaleFromPathname(fullPathname), [fullPathname]);
 

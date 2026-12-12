@@ -11,15 +11,23 @@ import { usePathname } from 'next/navigation';
 import { getLocaleFromPathname } from '@/lib/utils/locale';
 import { formatBlogDate, formatReadTime } from '@/lib/utils/blogFormat';
 import { getAuthorBio } from '@/lib/constants/blog/authorData';
+import type { BlogPostAttributes } from '@/lib/api/blog';
 
 interface HeroBlogPageProps {
+  /**
+   * The post's attributes, as the blog post page passes them so the server renders the hero.
+   * Without them the hero reads the post store (the same attributes), which only fills after
+   * the page loads; the old /resources/legal route still works that way.
+   */
+  post?: BlogPostAttributes;
   breadcrumbTitle?: string;
   breadcrumbDescription?: string;
   breadcrumbHref?: string;
 }
 
-export const HeroBlogPage = ({ breadcrumbTitle, breadcrumbDescription, breadcrumbHref }: HeroBlogPageProps = {}) => {
-  const { post } = usePostStore();
+export const HeroBlogPage = ({ post: postProp, breadcrumbTitle, breadcrumbDescription, breadcrumbHref }: HeroBlogPageProps = {}) => {
+  const { post: storedPost } = usePostStore();
+  const post = postProp ?? storedPost;
   const fullPathname = usePathname();
   const locale = useMemo(() => getLocaleFromPathname(fullPathname), [fullPathname]);
   const isRtl = locale === 'ar';
