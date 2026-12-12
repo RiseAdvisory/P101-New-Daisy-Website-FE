@@ -12,7 +12,8 @@ import sanitizeHtml from 'sanitize-html';
  * sanitize-html parses with htmlparser2, without a DOM, so it loads in tens of
  * milliseconds (DOMPurify on the server needs jsdom, almost a second). Bodies
  * don't change while the site runs, so each one is cleaned once per server
- * instance and then reused.
+ * instance and then reused, up to MAX_CACHED_BODIES of them (the site has about
+ * 240 bodies; past the cap the oldest entry goes).
  */
 export const BODY_ALLOWLIST: sanitizeHtml.IOptions = {
   allowedTags: [
@@ -52,6 +53,8 @@ export const BODY_ALLOWLIST: sanitizeHtml.IOptions = {
   disallowedTagsMode: 'discard',
 };
 
+export const MAX_CACHED_BODIES = 600;
+
 const cleaned = new Map<string, string>();
 
 export function sanitizeBody(html: string): string {
@@ -59,6 +62,15 @@ export function sanitizeBody(html: string): string {
   if (clean === undefined) {
     clean = sanitizeHtml(html, BODY_ALLOWLIST);
     cleaned.set(html, clean);
+    // A Map keeps insertion order, so its first key is the oldest entry.
+    if (cleaned.size > MAX_CACHED_BODIES) {
+      cleaned.delete(cleaned.keys().next().value as string);
+    }
   }
   return clean;
+}
+
+/** How many cleaned bodies are kept, for the tests. */
+export function cachedBodyCount(): number {
+  return cleaned.size;
 }

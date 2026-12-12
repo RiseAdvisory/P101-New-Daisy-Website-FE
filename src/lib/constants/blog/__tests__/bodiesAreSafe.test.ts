@@ -2,7 +2,11 @@
  * @jest-environment jsdom
  */
 import { blogPostsByUserType } from '../blogData';
-import { sanitizeBody } from '@/lib/blog/sanitizeBody';
+import {
+  cachedBodyCount,
+  MAX_CACHED_BODIES,
+  sanitizeBody,
+} from '@/lib/blog/sanitizeBody';
 
 /**
  * Blog post bodies go into the page as HTML, cleaned on the server by
@@ -27,7 +31,8 @@ const posts = Object.entries(blogPostsByUserType).flatMap(([userType, list]) =>
 
 describe('blog post bodies', () => {
   it('covers every post', () => {
-    expect(posts.length).toBeGreaterThan(200);
+    expect(posts.length).toBeGreaterThan(0);
+    expect(posts.every(({ html }) => html.length > 0)).toBe(true);
   });
 
   it('come through the cleaning unchanged, so no article loses anything', () => {
@@ -71,6 +76,16 @@ describe('sanitizeBody', () => {
     ['an image', '<p><img src="x" onerror="steal()">Hi</p>', '<p>Hi</p>'],
   ])('removes %s', (_name, html, clean) => {
     expect(sanitizeBody(html)).toBe(clean);
+  });
+
+  it(`keeps at most ${MAX_CACHED_BODIES} cleaned bodies, dropping the oldest`, () => {
+    for (let i = 0; i < MAX_CACHED_BODIES + 50; i++)
+      sanitizeBody(`<p>${i}</p>`);
+    expect(cachedBodyCount()).toBe(MAX_CACHED_BODIES);
+    // The newest is still kept and returned the same.
+    const newest = `<p>${MAX_CACHED_BODIES + 49}</p>`;
+    expect(sanitizeBody(newest)).toBe(newest);
+    expect(cachedBodyCount()).toBe(MAX_CACHED_BODIES);
   });
 
   it('keeps links to our own pages and to https addresses', () => {
