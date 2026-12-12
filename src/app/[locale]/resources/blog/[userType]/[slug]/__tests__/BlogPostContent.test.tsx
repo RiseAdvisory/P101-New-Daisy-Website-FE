@@ -1,6 +1,6 @@
 import { render } from '@testing-library/react';
 import BlogPostContent from '../BlogPostContent';
-import { BlogPost } from '@/lib/api/blog';
+import type { BlogPost, BlogPostAttributes } from '@/lib/api/blog';
 
 // Mock dependencies
 jest.mock('@/store/post', () => ({
@@ -24,13 +24,13 @@ jest.mock('next/navigation', () => ({
 
 // Mock components
 jest.mock('@/components/blogPage/blogPosts/HeroBlogId', () => ({
-  HeroBlogPage: ({ post }: any) => (
+  HeroBlogPage: ({ post }: { post?: BlogPostAttributes }) => (
     <div data-testid="hero-blog-page">{post?.title}</div>
   ),
 }));
 
 jest.mock('@/components/blogPage/blogPosts/AboutAuthor', () => ({
-  AboutAuthor: ({ post }: any) => (
+  AboutAuthor: ({ post }: { post?: BlogPostAttributes }) => (
     <div data-testid="about-author">{post?.title}</div>
   ),
 }));

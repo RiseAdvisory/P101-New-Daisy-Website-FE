@@ -11,4 +11,9 @@ export {
   getSimilarTopicPosts,
 } from '@/lib/blog/local';
 
-export type { UserType, BlogPost, BlogPostCard } from '@/lib/blog/local';
+export type {
+  UserType,
+  BlogPost,
+  BlogPostAttributes,
+  BlogPostCard,
+} from '@/lib/blog/local';

@@ -15,10 +15,13 @@ export type UserType = 'customer' | 'business' | 'professional';
 // Re-export the blog post type under the same name used previously
 export type BlogPost = LocalBlogPost;
 
+/** A post's attributes without its body: what a card, the hero and the author box need. */
+export type BlogPostAttributes = Omit<BlogPost['attributes'], 'aboutPosts'>;
+
 /** A post without its body: what a post card needs. */
 export type BlogPostCard = {
   id: number;
-  attributes: Omit<BlogPost['attributes'], 'aboutPosts'>;
+  attributes: BlogPostAttributes;
 };
 
 /**

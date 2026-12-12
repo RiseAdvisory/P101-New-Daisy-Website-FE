@@ -42,7 +42,10 @@ export const HeroPage = ({
   titleScroll?: string;
   features?: boolean;
   bredCrumbHref?: string;
-  /** The hero's headline is the page's h1. Pages whose h1 lives elsewhere leave it out. */
+  /**
+   * Render the headline as the page's h1 (otherwise an h2). `features` turns this on too,
+   * along with its other layout changes; pages whose h1 lives elsewhere leave both out.
+   */
   pageHeading?: boolean;
 }) => {
   const path = usePathname();
