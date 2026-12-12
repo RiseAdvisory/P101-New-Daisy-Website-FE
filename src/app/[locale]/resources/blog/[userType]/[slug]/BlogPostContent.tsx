@@ -1,11 +1,10 @@
 'use client';
 
-import { useEffect, useMemo } from 'react';
-import type { BlogPost, BlogPostCard, UserType } from '@/lib/api/blog';
+import { useEffect, useMemo, type ReactNode } from 'react';
+import type { BlogPostCard, UserType } from '@/lib/api/blog';
 import { usePostStore } from '@/store/post';
 import { useChoosePath } from '@/store/currentPath';
 import { HeroBlogPage } from '@/components/blogPage/blogPosts/HeroBlogId';
-import { AboutPosts } from '@/components/blogPage/blogPosts/AboutPosts';
 import { AboutAuthor } from '@/components/blogPage/blogPosts/AboutAuthor';
 import { CreatePerfect } from '@/components/blogPage/blogPosts/CreatePerfect';
 import { SimilarTopics } from '@/components/blogPage/blogPosts/SimilarTopics';
@@ -15,8 +14,11 @@ import { usePathname } from 'next/navigation';
 import { getLocaleFromPathname } from '@/lib/utils/locale';
 
 interface BlogPostContentProps {
-  post: BlogPost;
+  /** The post without its body: the body comes as `children`, rendered on the server. */
+  post: BlogPostCard;
   userType: UserType;
+  /** The post's body (ArticleBody), so it is in the HTML the server sends. */
+  children: ReactNode;
   /** Cards for the "similar topics" list, from getSimilarTopicPosts. */
   similarPosts: Record<UserType, BlogPostCard[]>;
 }
@@ -24,6 +26,7 @@ interface BlogPostContentProps {
 export default function BlogPostContent({
   post,
   userType,
+  children,
   similarPosts,
 }: BlogPostContentProps) {
   const { handlePost, setHandleId } = usePostStore();
@@ -70,13 +73,16 @@ export default function BlogPostContent({
 
   return (
     <div className="w-full">
+      {/* The post comes in as props, not from the store (which is only filled after the
+          page loads), so the server's HTML has the title, author, date and body. */}
       <HeroBlogPage
+        post={post.attributes}
         breadcrumbTitle={breadcrumbTitle}
         breadcrumbDescription={breadcrumbDescription}
         breadcrumbHref={`/${locale}/resources/blog/${userType}`}
       />
-      <AboutPosts />
-      <AboutAuthor />
+      {children}
+      <AboutAuthor post={post.attributes} />
       <CreatePerfect
         textDownload={ctaData.textDownload}
         textCreate={ctaData.textCreate}

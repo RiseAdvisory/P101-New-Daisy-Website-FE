@@ -10,6 +10,7 @@ import {
 import { isReleased } from '@/lib/release';
 import { UnreleasedNotice } from '@/components/release/UnreleasedNotice';
 import BlogPostContent from './BlogPostContent';
+import { ArticleBody } from '@/components/blogPage/blogPosts/ArticleBody';
 import BlogPostJsonLd from './BlogPostJsonLd';
 import { SpeakableSchema } from '@/components/seo/SpeakableSchema';
 import { ProfilePageSchema } from '@/components/seo/ProfilePageSchema';
@@ -110,6 +111,9 @@ export default async function BlogPostPage({ params }: PageProps) {
   const authorName = post.attributes.user?.data?.attributes?.name || '';
   const author = getAuthorBio(authorName, locale);
   const similarPosts = await getSimilarTopicPosts(locale);
+  // The body is rendered here, on the server; the client part gets the post without it,
+  // so the article isn't sent twice.
+  const { aboutPosts: body = '', ...attributes } = post.attributes;
 
   return (
     <>
@@ -143,10 +147,12 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {/* Blog Post Content */}
       <BlogPostContent
-        post={post}
+        post={{ id: post.id, attributes }}
         userType={userType as UserType}
         similarPosts={similarPosts}
-      />
+      >
+        <ArticleBody html={body} />
+      </BlogPostContent>
     </>
   );
 }

@@ -12,8 +12,10 @@ const uiStrings = {
   ar: { aboutTheAuthor: 'عن الكاتب' },
 };
 
-export const AboutAuthor = () => {
-  const { post } = usePostStore();
+/** `post`: the post's attributes. Without them it reads the post store, which only fills after the page loads. */
+export const AboutAuthor = ({ post: postProp }: { post?: any } = {}) => {
+  const { post: storedPost } = usePostStore();
+  const post = postProp ?? storedPost;
   const fullPathname = usePathname();
   const locale = useMemo(() => getLocaleFromPathname(fullPathname), [fullPathname]);
 

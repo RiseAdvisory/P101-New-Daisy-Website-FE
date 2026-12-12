@@ -13,13 +13,16 @@ import { formatBlogDate, formatReadTime } from '@/lib/utils/blogFormat';
 import { getAuthorBio } from '@/lib/constants/blog/authorData';
 
 interface HeroBlogPageProps {
+  /** The post's attributes. Without them the hero reads the post store, which only fills after the page loads. */
+  post?: any;
   breadcrumbTitle?: string;
   breadcrumbDescription?: string;
   breadcrumbHref?: string;
 }
 
-export const HeroBlogPage = ({ breadcrumbTitle, breadcrumbDescription, breadcrumbHref }: HeroBlogPageProps = {}) => {
-  const { post } = usePostStore();
+export const HeroBlogPage = ({ post: postProp, breadcrumbTitle, breadcrumbDescription, breadcrumbHref }: HeroBlogPageProps = {}) => {
+  const { post: storedPost } = usePostStore();
+  const post = postProp ?? storedPost;
   const fullPathname = usePathname();
   const locale = useMemo(() => getLocaleFromPathname(fullPathname), [fullPathname]);
   const isRtl = locale === 'ar';
