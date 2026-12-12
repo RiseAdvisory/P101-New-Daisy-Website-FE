@@ -26,4 +26,4 @@ jobs:
       - run: npm ci
 
       - name: Blog and release tests
-        run: npx jest src/lib/constants/blog src/lib/blog src/lib/release 'src/app/\[locale\]/resources/blog'
+        run: npm run test:blog

@@ -14,6 +14,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
+    "test:blog": "jest --ci src/lib/constants/blog src/lib/blog src/lib/release src/app/llms 'src/app/.+/resources/blog'",
     "prepare": "husky",
     "analyze": "ANALYZE=true next build",
     "indexnow": "node scripts/indexnow-submit.mjs",
