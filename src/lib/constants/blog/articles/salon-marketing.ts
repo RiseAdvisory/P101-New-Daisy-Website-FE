@@ -43,7 +43,7 @@ const salonMarketingIdeas2026Article: LocalBlogPost = {
     aboutPosts: `
 <h2>Why salon marketing has changed, and what works now</h2>
 <p>Marketing a salon in 2026 bears little resemblance to five years ago. Discount flyers, the same post sent everywhere, and hoping people walk past will not grow a business now. Clients find salons through search, social media, reviews, and AI recommendations. The ones doing well are wherever their clients already are, on a phone, expecting something that feels aimed at them.</p>
-<p>Below are 15 <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing strategies</a> that work at the moment, each with the steps, what to expect, and how to tell whether it worked. They apply whether you run one location or several.</p>
+<p>Below are 15 <a href="/en/salon-marketing-strategies">salon marketing strategies</a> that work at the moment, each with the steps, what to expect, and how to tell whether it worked. They apply whether you run one location or several.</p>
 
 <h2>1. Optimise your Google Business Profile</h2>
 <p>Nothing else you own for free matters as much. Someone searching "hair salon near me" or "best salon in [city]" gets Business Profile listings above everything else, and a complete one with correct hours, services, photos, and reviews consistently outranks paid ads on local beauty searches.</p>
@@ -195,7 +195,7 @@ const salonSocialMediaMarketingArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Social media is the new shopfront for salons</h2>
 <p>This is where beauty businesses get found in 2026. More people choose their next salon through Instagram and TikTok than through Google search, word of mouth, and walking past, combined. It is not a marketing channel you might use. It is the window people look through.</p>
-<p>What follows is platform by platform, for every network that matters to a beauty business. Starting from nothing or tidying up what you have, these are the <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing strategies</a> that produce bookings rather than numbers that look nice.</p>
+<p>What follows is platform by platform, for every network that matters to a beauty business. Starting from nothing or tidying up what you have, these are the <a href="/en/salon-marketing-strategies">salon marketing strategies</a> that produce bookings rather than numbers that look nice.</p>
 
 <h2>Instagram: your visual portfolio and booking engine</h2>
 <p>Instagram still leads for beauty. The format suits transformations, technique, and the feel of a place. Doing well on it in 2026 takes more than posting attractive photographs.</p>
@@ -359,7 +359,7 @@ const salonEmailMarketingArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Email marketing is the highest-ROI channel for salons</h2>
 <p>Email marketing delivers an average return of $36 for every $1 spent, which is more than any other digital channel open to a salon. Social media hands an algorithm the decision about who sees you. Email arrives in the inbox, and the relationship belongs to you rather than to a platform.</p>
-<p>It works particularly well in beauty because you already hold the thing that matters, which is the address every booking gave you. What follows is the complete <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing framework</a> for email: templates, automation sequences, and how to measure any of it. For setting campaigns up in Daisy specifically, see our <a href="/en/resources/blog/business/email-marketing-salons-templates">email marketing platform guide</a>.</p>
+<p>It works particularly well in beauty because you already hold the thing that matters, which is the address every booking gave you. What follows is the complete <a href="/en/salon-marketing-strategies">salon marketing framework</a> for email: templates, automation sequences, and how to measure any of it. For setting campaigns up in Daisy specifically, see our <a href="/en/resources/blog/business/email-marketing-salons-templates">email marketing platform guide</a>.</p>
 
 <h2>Building your salon email list</h2>
 <p>Size means very little on its own. 500 clients who open what you send beat 5,000 who never do, every time.</p>
@@ -520,7 +520,7 @@ const salonLoyaltyProgramGuideArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Client retention is the most profitable growth strategy</h2>
 <p>A 5% increase in client retention produces a 25-95% increase in profits, according to research from Harvard Business School. In a salon, where the regulars are the revenue, a loyalty programme multiplies profit rather than decorating the business. Most beauty businesses either have none or run one so badly that clients have forgotten it exists.</p>
-<p>What follows takes you from idea to launch, using a <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing approach</a> built around keeping people. For setting it up inside The Daisy specifically, see our <a href="/en/resources/blog/business/complete-guide-salon-loyalty-programs">loyalty program implementation guide</a>.</p>
+<p>What follows takes you from idea to launch, using a <a href="/en/salon-marketing-strategies">salon marketing approach</a> built around keeping people. For setting it up inside The Daisy specifically, see our <a href="/en/resources/blog/business/complete-guide-salon-loyalty-programs">loyalty program implementation guide</a>.</p>
 
 <h2>Why generic loyalty programs fail in salons</h2>
 <p>Most of them underperform because they were copied from retail, which works differently. A coffee shop punch card works because every cup is the same cup. Salon visits differ in service, price, and who performed it, and the programme has to cope with that.</p>
@@ -692,7 +692,7 @@ const salonReferralProgramGuideArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Referrals are the highest-quality client acquisition channel</h2>
 <p>No other channel produces clients this profitable. Industry data shows that referred salon clients have a 37% higher retention rate, a 25% higher lifetime value, and a 16% higher average transaction value compared to clients who find you through advertising. The reason is not complicated: they arrived already trusting you, on the word of someone whose judgement they respect.</p>
-<p>Most salons still leave this to luck, hoping happy clients mention them. A structured programme turns that hope into something you can run and measure. What follows is the <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing blueprint</a> for a referral engine that keeps working without you. For setting campaigns up inside Daisy, see our <a href="/en/resources/blog/business/salon-referral-programs-that-work">referral program implementation guide</a>.</p>
+<p>Most salons still leave this to luck, hoping happy clients mention them. A structured programme turns that hope into something you can run and measure. What follows is the <a href="/en/salon-marketing-strategies">salon marketing blueprint</a> for a referral engine that keeps working without you. For setting campaigns up inside Daisy, see our <a href="/en/resources/blog/business/salon-referral-programs-that-work">referral program implementation guide</a>.</p>
 
 <h2>Why most salon referral programs underperform</h2>
 <p>A programme that exists and produces nothing usually has one of these five problems:</p>
@@ -851,7 +851,7 @@ const googleMyBusinessSalonArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Your Google Business Profile is your most valuable free marketing asset</h2>
 <p>Someone searching "salon near me" or "best hair salon in [city]" sees Business Profile listings before anything else. They sit above the organic results, above the paid ads on a phone, and carry photos, reviews, hours, and a booking link. Optimised properly, this brings salons more new client enquiries than any other single channel.</p>
-<p>Google reports that businesses with complete profiles receive 7x more clicks than those with incomplete information. In beauty, where anybody searching is usually looking to book something, that gap in visibility is a gap in revenue. This sits inside our wider <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing strategy</a> series.</p>
+<p>Google reports that businesses with complete profiles receive 7x more clicks than those with incomplete information. In beauty, where anybody searching is usually looking to book something, that gap in visibility is a gap in revenue. This sits inside our wider <a href="/en/salon-marketing-strategies">salon marketing strategy</a> series.</p>
 
 <h2>Step 1: claim and verify your profile</h2>
 <p>Do this today if it is not done. Search for yourself on Google Maps, and where a listing already exists, click "Claim this business" and work through the verification, which is usually a postcard, a phone call, or an email. Where nothing exists, create it at business.google.com.</p>
@@ -1022,7 +1022,7 @@ const salonSeoLocalSearchArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Local SEO is the most cost-effective client acquisition channel for salons</h2>
 <p>Local SEO is the work that puts you near the top when someone nearby searches for what you do. Paid advertising stops producing the day you stop paying. This compounds instead, and what you do today keeps bringing visibility and bookings for months and years.</p>
-<p>Intent in this industry is unusually strong. Anyone typing "hair salon near me" or "balayage specialist [city]" wants an appointment rather than a browse. Catching them there is the shortest route from a search to a booking. This sits inside our <a href="/en/resources/blog/business/salon-marketing-strategies">salon marketing strategy</a> series and covers local SEO for salons end to end.</p>
+<p>Intent in this industry is unusually strong. Anyone typing "hair salon near me" or "balayage specialist [city]" wants an appointment rather than a browse. Catching them there is the shortest route from a search to a booking. This sits inside our <a href="/en/salon-marketing-strategies">salon marketing strategy</a> series and covers local SEO for salons end to end.</p>
 
 <h2>Understanding how local search works for salons</h2>
 <p>Google ranks local businesses on three things: relevance, distance, and prominence. Knowing which is which tells you where the effort goes.</p>
@@ -1212,7 +1212,7 @@ const independentBeautyProfessionalMarketingArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>Independent beauty professionals need a different marketing approach</h2>
 <p>This is not salon marketing at a smaller scale. There is no brand, no team, and no budget standing behind you, because you are the brand. Every decision lands on you personally, and every new client starts from your reputation rather than anyone else's.</p>
-<p>You also hold advantages no salon can match. The relationships go deeper, you can turn on a trend in an afternoon, and the brand is genuinely yours. What follows is a <a href="/en/resources/blog/business/salon-marketing-strategies">marketing framework</a> written for freelancers, whether you rent a chair, work from home, or travel to clients.</p>
+<p>You also hold advantages no salon can match. The relationships go deeper, you can turn on a trend in an afternoon, and the brand is genuinely yours. What follows is a <a href="/en/salon-marketing-strategies">marketing framework</a> written for freelancers, whether you rent a chair, work from home, or travel to clients.</p>
 
 <h2>Building your personal brand foundation</h2>
 <p>Nothing else you own works as hard. It is what decides whether someone picks you out of the hundreds nearby offering roughly the same thing.</p>
@@ -1381,7 +1381,7 @@ const salonMarketingIdeas2026ArticleAr: LocalBlogPost = {
       'اكتشف 15 فكرة تسويقية مثبتة للصالونات لعام 2026 والتي تؤدي إلى اكتساب عملاء جدد وتكرار الحجوزات. يغطي الاستراتيجيات الرقمية والتواصل المحلي والشراكات والحملات المدعومة بالتكنولوجيا والتي تحقق نتائج قابلة للقياس.',
     aboutPosts: `<h2>لماذا تغير تسويق الصالونات - وما الذي ينجح الآن</h2>
 <p> تسويق الصالونات في عام 2026 لم يعد كما كان قبل خمس سنوات. لم تعد منشورات الخصم العامة والمشاركات الاجتماعية ذات الحجم الواحد الذي يناسب الجميع والاعتماد على حركة المرور كافية للحفاظ على أعمال التجميل المتنامية. يكتشف عملاء اليوم الصالونات من خلال محركات البحث ووسائل التواصل الاجتماعي والمراجعات عبر الإنترنت والتوصيات المدعومة بالذكاء الاصطناعي. الصالونات التي تزدهر هي تلك التي تلتقي بالعملاء أينما كانوا - عبر الإنترنت، وعلى هواتفهم، وتتوقع تجارب شخصية.</p>
-<p>يقدم لك هذا الدليل 15 <a href="/ar/resources/blog/business/salon-marketing-strategies">إستراتيجيات تسويق صالونات</a> قابلة للتنفيذ والتي تعمل الآن. تتضمن كل فكرة خطوات التنفيذ والنتائج المتوقعة وكيفية قياس النجاح. سواء كنت صالونًا في موقع واحد أو تدير عدة فروع، فإن هذه الاستراتيجيات تتناسب مع عملك.</p>
+<p>يقدم لك هذا الدليل 15 <a href="/ar/salon-marketing-strategies">إستراتيجيات تسويق صالونات</a> قابلة للتنفيذ والتي تعمل الآن. تتضمن كل فكرة خطوات التنفيذ والنتائج المتوقعة وكيفية قياس النجاح. سواء كنت صالونًا في موقع واحد أو تدير عدة فروع، فإن هذه الاستراتيجيات تتناسب مع عملك.</p>
 
 <h2>1. تحسين ملفك التجاري على جوجل</h2>
 <p> يعد ملفك التجاري على جوجل أهم الأصول التسويقية المجانية التي يمتلكها صالونك. عندما يبحث عميل محتمل عن "صالون تصفيف الشعر بالقرب مني" أو "أفضل صالون في [المدينة]"، تهيمن قوائم الملفات التجارية على جوجل على النتائج. ملف شخصي محسّن بالكامل يحتوي على ساعات وخدمات وصور ومراجعات دقيقة يتفوق باستمرار على الإعلانات المدفوعة لعمليات البحث المحلية عن الجمال.</p>
@@ -1405,7 +1405,7 @@ const salonMarketingIdeas2026ArticleAr: LocalBlogPost = {
 
 <h2>6. إرسال حملات بريد إلكتروني مستهدفة</h2>
 <p> يقدم التسويق عبر البريد الإلكتروني أعلى عائد على الاستثمار مقارنة بأي قناة تسويق رقمية - بمتوسط 36 دولارًا لكل دولار يتم إنفاقه. بالنسبة للصالونات، يعتبر البريد الإلكتروني فعالا بشكل خاص لأنك تمتلك بالفعل معلومات الاتصال الخاصة بعملائك من الحجوزات.</p>
-<p>قم بتقسيم قائمة بريدك الإلكتروني حسب تكرار الزيارة والخدمات المحجوزة ومستوى الإنفاق. إرسال حملات مخصصة: تذكيرات إعادة الحجز للعملاء الذين يقتربون من فترة الزيارة النموذجية، وعروض أعياد الميلاد، والعروض الترويجية للخدمات الموسمية، وإعلانات الخدمة الجديدة. راجع <a href="/ar/resources/blog/business/salon-البريد الإلكتروني-marketing-templates">دليل نماذج التسويق عبر البريد الإلكتروني</a> للحصول على تسلسلات جاهزة للاستخدام.</p>
+<p>قم بتقسيم قائمة بريدك الإلكتروني حسب تكرار الزيارة والخدمات المحجوزة ومستوى الإنفاق. إرسال حملات مخصصة: تذكيرات إعادة الحجز للعملاء الذين يقتربون من فترة الزيارة النموذجية، وعروض أعياد الميلاد، والعروض الترويجية للخدمات الموسمية، وإعلانات الخدمة الجديدة. راجع <a href="/ar/resources/blog/business/salon-email-marketing-templates">دليل نماذج التسويق عبر البريد الإلكتروني</a> للحصول على تسلسلات جاهزة للاستخدام.</p>
 
 <h2>7. الشراكة مع الشركات المحلية</h2>
 <p> يؤدي الترويج المتبادل مع الأنشطة التجارية المحلية التكميلية إلى وضع صالونك أمام الجماهير المؤهلة مسبقًا. شارك مع استوديوهات اللياقة البدنية، ومحلات الزفاف، والبوتيكات، والمنتجعات الصحية، ومراكز العافية لإنشاء عمليات تبادل الإحالة، والعروض الترويجية المشتركة، والتجارب المجمعة.</p>
@@ -1527,7 +1527,7 @@ const salonSocialMediaMarketingArticleAr: LocalBlogPost = {
       'أتقن التسويق عبر وسائل التواصل الاجتماعي لصالونك عبر Instagram وTikTok وFacebook والمنصات الناشئة. تعرف على إستراتيجيات المحتوى وجداول النشر وأساليب المشاركة وأساليب التحويل التي تحول المتابعين إلى عملاء محجوزين.',
     aboutPosts: `<h2>وسائل التواصل الاجتماعي هي الواجهة الجديدة للصالونات</h2>
 <p> تعد وسائل التواصل الاجتماعي قناة الاكتشاف الأساسية لشركات التجميل في عام 2026. يعثر عدد أكبر من العملاء المحتملين على صالونهم التالي من خلال إنستغرام وTikTok أكثر من أي قناة أخرى - بما في ذلك بحث جوجل، والكلمات الشفهية، والزيارات المباشرة مجتمعة. بالنسبة للصالونات، وسائل التواصل الاجتماعي ليست تسويقًا اختياريًا؛ إنها واجهة متجرك الرقمي.</p>
-<p> يغطي هذا الدليل الاستراتيجيات الخاصة بالمنصة لكل شبكة اجتماعية رئيسية ذات صلة بأعمال التجميل. سواء كنت تقوم بالبناء من الصفر أو تحسين وجود حالي، فهذه هي <a href="/ar/resources/blog/business/salon-marketing-strategies">استراتيجيات تسويق الصالون</a> التي تنشئ حجوزات حقيقية، وليس مجرد مقاييس مخصصة.</p>
+<p> يغطي هذا الدليل الاستراتيجيات الخاصة بالمنصة لكل شبكة اجتماعية رئيسية ذات صلة بأعمال التجميل. سواء كنت تقوم بالبناء من الصفر أو تحسين وجود حالي، فهذه هي <a href="/ar/salon-marketing-strategies">استراتيجيات تسويق الصالون</a> التي تنشئ حجوزات حقيقية، وليس مجرد مقاييس مخصصة.</p>
 
 <h2>إنستغرام: محفظتك المرئية ومحرك الحجز</h2>
 <p> يظل إنستغرام هو المنصة المهيمنة لشركات التجميل. إن شكله المرئي مناسب تمامًا لعرض التحولات والتقنيات وثقافة الصالون. لكن النجاح على إنستغرام في عام 2026 يتطلب أكثر من مجرد نشر صور جميلة.</p>
@@ -1684,7 +1684,7 @@ const salonEmailMarketingArticleAr: LocalBlogPost = {
       'أنشئ حملات تسويق عبر البريد الإلكتروني عالية التحويل لصالونك باستخدام قوالب جاهزة للاستخدام وتسلسلات تلقائية. يغطي سلسلة الترحيب، وتذكيرات إعادة الحجز، والعروض الترويجية الموسمية، وحملات الاسترداد التي تحقق إيرادات قابلة للقياس.',
     aboutPosts: `<h2>التسويق عبر البريد الإلكتروني هو القناة ذات أعلى عائد استثمار للصالونات</h2>
 <p> يحقق التسويق عبر البريد الإلكتروني عائدًا متوسطًا قدره 36 دولارًا لكل دولار يتم إنفاقه، مما يجعله قناة التسويق الرقمي الأعلى عائدًا على الاستثمار المتاحة للصالونات. على عكس وسائل التواصل الاجتماعي، حيث تتحكم الخوارزميات في من يرى المحتوى الخاص بك، يصل البريد الإلكتروني مباشرة إلى صندوق الوارد الخاص بعميلك. أنت تملك العلاقة، وليس المنصة.</p>
-<p> بالنسبة لشركات التجميل، يعد البريد الإلكتروني قويًا بشكل خاص لأنك تمتلك بالفعل الأصول الأكثر قيمة: معلومات الاتصال بعميلك من الحجوزات. يوفر هذا الدليل إطار <a href="/ar/resources/blog/business/salon-marketing-strategies">تسويق الصالون</a> الكامل للبريد الإلكتروني، بما في ذلك القوالب وتسلسلات التشغيل الآلي واستراتيجيات القياس. لإعداد حملة البريد الإلكتروني الخاصة بـ ديزي، راجع <a href="/ar/resources/blog/business/البريد الإلكتروني-marketing-salons-templates">دليل منصة التسويق عبر البريد الإلكتروني</a>.</p>
+<p> بالنسبة لشركات التجميل، يعد البريد الإلكتروني قويًا بشكل خاص لأنك تمتلك بالفعل الأصول الأكثر قيمة: معلومات الاتصال بعميلك من الحجوزات. يوفر هذا الدليل إطار <a href="/ar/salon-marketing-strategies">تسويق الصالون</a> الكامل للبريد الإلكتروني، بما في ذلك القوالب وتسلسلات التشغيل الآلي واستراتيجيات القياس. لإعداد حملة البريد الإلكتروني الخاصة بـ ديزي، راجع <a href="/ar/resources/blog/business/email-marketing-salons-templates">دليل منصة التسويق عبر البريد الإلكتروني</a>.</p>
 
 <h2>إنشاء قائمة البريد الإلكتروني لصالونك</h2>
 <p> لا تقل قيمة قائمة بريدك الإلكتروني عن جودتها. إن القائمة التي تضم 500 عميل مشارك يفتحون رسائل البريد الإلكتروني الخاصة بك تتفوق على قائمة تضم 5000 جهة اتصال غير مشاركة في كل مرة.</p>
@@ -1838,7 +1838,7 @@ const salonLoyaltyProgramGuideArticleAr: LocalBlogPost = {
       'دليل خطوة بخطوة لإنشاء برنامج ولاء للصالون يزيد من الاحتفاظ بالعملاء والقيمة مدى الحياة. يغطي أنواع البرامج وهياكل المكافآت واستراتيجيات الإطلاق وأطر القياس المصممة لشركات التجميل.',
     aboutPosts: `<h2>الاحتفاظ بالعملاء هو استراتيجية النمو الأكثر ربحية</h2>
 <p> تؤدي زيادة الاحتفاظ بالعملاء بنسبة 5% إلى زيادة في الأرباح بنسبة 25-95%، وفقًا لبحث أجرته كلية هارفارد للأعمال. بالنسبة للصالونات، حيث يشكل العملاء المتكررون العمود الفقري للإيرادات، فإن برنامج الولاء ليس أمرًا لطيفًا - بل هو مضاعف للربح. ومع ذلك، تفتقر العديد من شركات التجميل إلى برنامج ولاء رسمي أو تديره بشكل سيء للغاية لدرجة أن العملاء ينسون وجوده.</p>
-<p> يأخذك هذا الدليل من المفهوم إلى الإطلاق باستخدام <a href="/ar/resources/blog/business/salon-marketing-strategies">نهج تسويق الصالون</a> المصمم خصيصًا للاحتفاظ. لإعداد الولاء الخاص بالمنصة باستخدام ديزي، راجع <a href="/ar/resources/blog/business/complete-guide-salon-loyalty-programs">دليل تنفيذ برنامج الولاء التفصيلي</a>.</p>
+<p> يأخذك هذا الدليل من المفهوم إلى الإطلاق باستخدام <a href="/ar/salon-marketing-strategies">نهج تسويق الصالون</a> المصمم خصيصًا للاحتفاظ. لإعداد الولاء الخاص بالمنصة باستخدام ديزي، راجع <a href="/ar/resources/blog/business/complete-guide-salon-loyalty-programs">دليل تنفيذ برنامج الولاء التفصيلي</a>.</p>
 
 <h2>لماذا تفشل برامج الولاء العامة في الصالونات</h2>
 <p> أداء معظم برامج الولاء للصالونات ضعيف لأنها تنسخ نماذج البيع بالتجزئة التي لا تتناسب مع ديناميكيات صناعة التجميل. تعمل بطاقة المقهى لأن المنتج متطابق في كل زيارة. تختلف زيارات الصالون من حيث الخدمة والسعر ومقدم الخدمة - يجب أن يأخذ برنامج الولاء في الاعتبار هذا التعقيد.</p>
@@ -2003,7 +2003,7 @@ const salonReferralProgramGuideArticleAr: LocalBlogPost = {
       'قم بتصميم وإطلاق برنامج إحالة صالون يحول أسعد عملائك إلى سفراء نشطين. يغطي هياكل الحوافز، والأتمتة، والتتبع، والاستراتيجيات المثبتة لزيادة حجم الإحالة ومعدلات التحويل.',
     aboutPosts: `<h2>الإحالات هي قناة اكتساب العملاء الأعلى جودة</h2>
 <p> العملاء المحالون أكثر ربحية من العملاء الذين يتم الحصول عليهم من خلال أي قناة أخرى. تظهر بيانات الصناعة أن عملاء الصالونات المحالين لديهم معدل احتفاظ أعلى بنسبة 37%، وقيمة عمر أعلى بنسبة 25%، ومتوسط ​​قيمة معاملات أعلى بنسبة 16% مقارنة بالعملاء الذين يعثرون عليك من خلال الإعلانات. السبب بسيط: تأتي الإحالة مصحوبة بثقة مدمجة من شخص يعرفه العميل الجديد ويحترمه بالفعل.</p>
-<p> ومع ذلك، فإن معظم الصالونات تترك الإحالات للصدفة، على أمل أن يخبر العملاء الراضون أصدقاءهم بشكل طبيعي. يقوم برنامج الإحالة المنظم بتحويل هذا الأمل السلبي إلى قناة اكتساب نشطة وقابلة للقياس. يوفر هذا الدليل <a href="/ar/resources/blog/business/salon-marketing-strategies">مخطط التسويق للصالون</a> لبناء محرك إحالة يعمل على الطيار الآلي. لإعداد حملة الإحالة الخاصة بـ ديزي، راجع <a href="/ar/resources/blog/business/salon-referral-programs-that-work">دليل تنفيذ برنامج الإحالة</a>.</p>
+<p> ومع ذلك، فإن معظم الصالونات تترك الإحالات للصدفة، على أمل أن يخبر العملاء الراضون أصدقاءهم بشكل طبيعي. يقوم برنامج الإحالة المنظم بتحويل هذا الأمل السلبي إلى قناة اكتساب نشطة وقابلة للقياس. يوفر هذا الدليل <a href="/ar/salon-marketing-strategies">مخطط التسويق للصالون</a> لبناء محرك إحالة يعمل على الطيار الآلي. لإعداد حملة الإحالة الخاصة بـ ديزي، راجع <a href="/ar/resources/blog/business/salon-referral-programs-that-work">دليل تنفيذ برنامج الإحالة</a>.</p>
 
 <h2>لماذا يكون أداء معظم برامج الإحالة إلى الصالونات ضعيفًا</h2>
 <p>إذا كان لدى صالونك برنامج إحالة ولكنه نادرًا ما يجذب عملاء جدد، فمن المحتمل أن تكون واحدة أو أكثر من هذه المشكلات هي السبب:</p>
@@ -2156,7 +2156,7 @@ const googleMyBusinessSalonArticleAr: LocalBlogPost = {
       'قم بتحسين الملف التجاري على Google لصالونك بالكامل للسيطرة على نتائج البحث المحلية. يغطي المطالبة والتحقق واختيار الفئة واستراتيجية الصور وإدارة المراجعة والمشاركات والتكتيكات المتقدمة لتحقيق أقصى قدر من الرؤية المحلية.',
     aboutPosts: `<h2>ملفك التجاري على جوجل هو الأصول التسويقية المجانية الأكثر قيمة</h2>
 <p> عندما يبحث عميل محتمل عن "صالون بالقرب مني" أو "أفضل صالون لتصفيف الشعر في [المدينة]"، تهيمن قوائم الملف التجاري على جوجل على صفحة النتائج. تظهر هذه القوائم أعلى نتائج البحث العضوية، وفوق الإعلانات المدفوعة على الهاتف المحمول، وتتضمن الصور والتعليقات وساعات العمل ورابط الحجز المباشر. بالنسبة إلى الصالونات، يؤدي الملف التجاري المحسّن على جوجل إلى توليد المزيد من الاستفسارات للعملاء الجدد باستمرار أكثر من أي قناة تسويق فردية أخرى.</p>
-<p>تشير جوجل إلى أن الأنشطة التجارية التي لديها ملفات شخصية كاملة تتلقى نقرات أكثر بمقدار 7 أضعاف من تلك التي لديها معلومات غير كاملة. بالنسبة لشركات التجميل، حيث تكون نية البحث المحلية مرتفعة للغاية (يبحث العملاء بنشاط عن صالون للحجز)، فإن فجوة الرؤية هذه تترجم مباشرة إلى إيرادات. يعد هذا الدليل جزءًا من سلسلة <a href="/ar/resources/blog/business/salon-marketing-strategies">التسويق للصالون</a> الكاملة.</p>
+<p>تشير جوجل إلى أن الأنشطة التجارية التي لديها ملفات شخصية كاملة تتلقى نقرات أكثر بمقدار 7 أضعاف من تلك التي لديها معلومات غير كاملة. بالنسبة لشركات التجميل، حيث تكون نية البحث المحلية مرتفعة للغاية (يبحث العملاء بنشاط عن صالون للحجز)، فإن فجوة الرؤية هذه تترجم مباشرة إلى إيرادات. يعد هذا الدليل جزءًا من سلسلة <a href="/ar/salon-marketing-strategies">التسويق للصالون</a> الكاملة.</p>
 
 <h2>الخطوة 1: المطالبة بملفك الشخصي والتحقق منه</h2>
 <p>إذا لم تكن قد طالبت بملفك التجاري على جوجل بالفعل، فقم بذلك على الفور. ابحث عن عملك على خرائط جوجل. في حالة وجود بطاقة بيانات، انقر فوق "المطالبة بهذا النشاط التجاري" واتبع عملية التحقق (عادةً ما تكون بطاقة بريدية أو مكالمة هاتفية أو التحقق من البريد الإلكتروني). في حالة عدم وجود بطاقة بيانات، أنشئ واحدة على Business.google.com.</p>
@@ -2321,7 +2321,7 @@ const salonSeoLocalSearchArticleAr: LocalBlogPost = {
       'أتقن تحسين محركات البحث المحلية لصالونك حتى يتم تصنيفه في نتائج بحث Google والخرائط. يغطي التحسين على الصفحة، والاستشهادات المحلية، وبناء الروابط، واستراتيجية المحتوى، وتحسين محركات البحث الفنية المصممة خصيصًا لشركات التجميل.',
     aboutPosts: `<h2>تحسين محركات البحث المحلية هي قناة جذب العملاء الأكثر فعالية من حيث التكلفة للصالونات</h2>
 <p> إن تحسين محركات البحث المحلية هو ممارسة تهدف إلى تحسين تواجدك عبر الإنترنت بحيث يظهر صالونك بشكل بارز عندما يبحث العملاء المحتملون عن خدمات التجميل في منطقتك. على عكس الإعلانات المدفوعة، التي تتوقف عن جذب العملاء المحتملين في اللحظة التي تتوقف فيها عن الدفع، فإن مُحسّنات محرّكات البحث المحلية تحقق عوائد مضاعفة - فالعمل الذي تستثمره اليوم يستمر في زيادة الظهور والحجوزات لعدة أشهر وسنوات.</p>
-<p> بالنسبة للأنشطة التجارية المتعلقة بالجمال، تكون نية البحث المحلية مرتفعة للغاية. عندما يبحث أحد الأشخاص عن "صالون تصفيف الشعر بالقرب مني" أو "متخصص في balayage [مدينة]"، فهو يبحث بنشاط عن الحجز، وليس التصفح بشكل عرضي. إن التقاط هذه النية هو المسار الأكثر مباشرة من البحث إلى التعيين. يعد هذا الدليل جزءًا من سلسلة <a href="/ar/resources/blog/business/salon-marketing-strategies">salon إستراتيجيتنا التسويقية الكاملة</a> ويغطي كل جانب من جوانب تحسين محركات البحث المحلية للصالونات.</p>
+<p> بالنسبة للأنشطة التجارية المتعلقة بالجمال، تكون نية البحث المحلية مرتفعة للغاية. عندما يبحث أحد الأشخاص عن "صالون تصفيف الشعر بالقرب مني" أو "متخصص في balayage [مدينة]"، فهو يبحث بنشاط عن الحجز، وليس التصفح بشكل عرضي. إن التقاط هذه النية هو المسار الأكثر مباشرة من البحث إلى التعيين. يعد هذا الدليل جزءًا من سلسلة <a href="/ar/salon-marketing-strategies">salon إستراتيجيتنا التسويقية الكاملة</a> ويغطي كل جانب من جوانب تحسين محركات البحث المحلية للصالونات.</p>
 
 <h2>فهم آلية عمل البحث المحلي للصالونات</h2>
 <p>تستخدم جوجل ثلاثة عوامل أساسية لتصنيف الأنشطة التجارية المحلية: مدى الصلة بالموضوع، والمسافة، والشهرة. يساعدك فهم هذه العوامل على التحسين بشكل استراتيجي.</p>
@@ -2505,7 +2505,7 @@ const independentBeautyProfessionalMarketingArticleAr: LocalBlogPost = {
       'دليل تسويقي شامل لمحترفي التجميل المستقلين والمستقلين. يغطي العلامات التجارية الشخصية، وإستراتيجية وسائل التواصل الاجتماعي، واكتساب العملاء، والتواصل بشأن التسعير، وبناء قاعدة عملاء مستدامة دون وجود فريق صالون خلفك.',
     aboutPosts: `<h2>يحتاج محترفو التجميل المستقلون إلى نهج تسويقي مختلف</h2>
 <p> التسويق كمحترف تجميل مستقل يختلف جوهريًا عن تسويق الصالون. ليس لديك علامة تجارية أو فريق أو ميزانية تسويق خلفك، بل أنت العلامة التجارية. ينعكس كل قرار تسويقي عليك بشكل مباشر، وكل علاقة جديدة مع العميل تبدأ بسمعتك الشخصية.</p>
-<p> الخبر السار: يتمتع المحترفون المستقلون بمزايا لا تتمتع بها الصالونات. يمكنك بناء اتصالات شخصية أعمق، والتحرك بشكل أسرع في الاتجاهات، وإنشاء علامة تجارية أصلية يشعر العملاء بارتباطهم الشخصي بها. يوفر هذا الدليل <a href="/ar/resources/blog/business/salon-marketing-strategies">إطار عمل تسويقي</a> مصممًا خصيصًا لمحترفي التجميل المستقلين، سواء كنت تستأجر كرسيًا، أو تدير استوديوًا منزليًا، أو تقدم خدمات الهاتف المحمول.</p>
+<p> الخبر السار: يتمتع المحترفون المستقلون بمزايا لا تتمتع بها الصالونات. يمكنك بناء اتصالات شخصية أعمق، والتحرك بشكل أسرع في الاتجاهات، وإنشاء علامة تجارية أصلية يشعر العملاء بارتباطهم الشخصي بها. يوفر هذا الدليل <a href="/ar/salon-marketing-strategies">إطار عمل تسويقي</a> مصممًا خصيصًا لمحترفي التجميل المستقلين، سواء كنت تستأجر كرسيًا، أو تدير استوديوًا منزليًا، أو تقدم خدمات الهاتف المحمول.</p>
 
 <h2>أساس بناء علامتك التجارية الشخصية</h2>
 <p> علامتك التجارية الشخصية هي أهم الأصول التسويقية التي تمتلكها. فهو يحدد ما إذا كان العميل المحتمل سيختارك من بين مئات المحترفين الآخرين الذين يقدمون خدمات مماثلة في منطقتك.</p>

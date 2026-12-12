@@ -45,7 +45,7 @@ const salonSwitchingChecklistArticle: LocalBlogPost = {
 <h2>Why switching salon software feels harder than it is</h2>
 <p>Switching carries less risk than most owners assume. Staying put carries more, if the platform is capping your growth, raising its fees, or missing what the business needs in 2026. Between migration tools, cloud architecture, and proper onboarding support, a planned switch takes 30 days with no downtime and no lost bookings.</p>
 <p>What follows is a day-by-day plan: what to do, when, and what to watch. Leaving any incumbent platform - Fresha, Vagaro, Booksy or an on-premise system - makes no difference to the structure.</p>
-<p>For a migration guide covering the edge cases, see our <a href="/en/resources/blog/business/complete-salon-software-switching-guide">complete salon software switching guide</a>.</p>
+<p>For a migration guide covering the edge cases, see our <a href="/en/resources/blog/business/switching-salon-software-migration-guide">complete salon software switching guide</a>.</p>
 
 <h2>Week 1 (days 1-7): assessment and setup</h2>
 <p>Week one is groundwork. Nothing your clients or staff can see changes yet.</p>
@@ -736,7 +736,7 @@ const salonSwitchingChecklistArticleAr: LocalBlogPost = {
 <h2>لماذا يبدو تبديل برنامج الصالون أصعب مما هو عليه</h2>
 <p>تبديل برنامج إدارة الصالون ليس بالمخاطرة التي يعتقدها معظم أصحاب الصالونات. المخاطرة الحقيقية هي البقاء على منصة تحد من نموك أو تفرض رسومًا متزايدة أو تفتقر إلى الميزات التي يحتاجها عملك في 2026. أدوات النقل الحديثة والبنية السحابية ودعم التأهيل المخصص تعني أن عملية انتقال مخططة جيدًا يمكن إتمامها خلال 30 يومًا بدون أي توقف وبدون حجوزات مفقودة.</p>
 <p>تمنحك قائمة التحقق هذه خطة انتقال يومية حتى تعرف بالضبط ما يجب فعله ومتى وما يجب مراقبته. سواء كنت تنتقل من Fresha أو Vagaro أو Booksy أو نظام مثبَّت محلياً، فإن العملية تتبع نفس الهيكل المُثبت.</p>
-<p>للاطلاع على دليل انتقال شامل يغطي جميع الحالات، راجع <a href="/ar/resources/blog/business/complete-salon-software-switching-guide">دليل تبديل برنامج الصالون الكامل</a>.</p>
+<p>للاطلاع على دليل انتقال شامل يغطي جميع الحالات، راجع <a href="/ar/resources/blog/business/switching-salon-software-migration-guide">دليل تبديل برنامج الصالون الكامل</a>.</p>
 
 <h2>الأسبوع الأول (الأيام 1-7): التقييم والإعداد</h2>
 <p>الأسبوع الأول مخصص لوضع الأساس. لن تقوم بأي تغييرات يراها عملاؤك أو موظفوك - هذا تحضير محض.</p>

@@ -44,7 +44,7 @@ const staffSchedulingArticle: LocalBlogPost = {
       'A comprehensive guide to salon staff scheduling with ready-to-use templates, shift planning strategies, time-off management, and workload balancing techniques. Includes automation tips and common scheduling mistakes to avoid.',
     aboutPosts: `
 <h2>Why staff scheduling is the foundation of salon operations</h2>
-<p>The rota decides how many clients you can take, how much you can earn, how your team feels, and how good the work is. Built well it makes the rest of your <a href="/en/resources/blog/business/salon-staff-management">staff management workflow</a> possible, with the right people there at the right time. Built badly you get too many staff on a quiet Tuesday, too few on a busy Saturday, and everyone feeling either exhausted or overlooked.</p>
+<p>The rota decides how many clients you can take, how much you can earn, how your team feels, and how good the work is. Built well it makes the rest of your <a href="/en/salon-staff-management">staff management workflow</a> possible, with the right people there at the right time. Built badly you get too many staff on a quiet Tuesday, too few on a busy Saturday, and everyone feeling either exhausted or overlooked.</p>
 <p>According to a 2025 Homebase workforce study, beauty businesses that optimised their scheduling reduced labour costs by 12% while simultaneously increasing staff satisfaction scores by 18%. Both at once, which tells you the answer is not making anyone work harder. What follows is the frameworks, the templates, and the practices behind a rota that suits your salon, your team, and your clients.</p>
 
 <h2>Understanding your salon's scheduling patterns</h2>
@@ -269,7 +269,7 @@ const commissionStructuresArticle: LocalBlogPost = {
       'An in-depth guide to salon commission structures covering flat commission, tiered models, hybrid salary-plus-commission, booth rental, and team-based pay. Includes real calculations, pros and cons of each, and guidance on choosing the right model for your business.',
     aboutPosts: `
 <h2>Why your commission structure defines your salon culture</h2>
-<p>This is not a payroll setting. It is the strongest lever you have over how people behave, whether they stay, and what the place feels like to work in. How you pay decides whether anyone upsells, whether quality comes first, who survives the busy season, and whether your best stylist ends up at the salon across the road. Your <a href="/en/resources/blog/business/salon-staff-management">staff management approach</a> lives or dies here.</p>
+<p>This is not a payroll setting. It is the strongest lever you have over how people behave, whether they stay, and what the place feels like to work in. How you pay decides whether anyone upsells, whether quality comes first, who survives the busy season, and whether your best stylist ends up at the salon across the road. Your <a href="/en/salon-staff-management">staff management approach</a> lives or dies here.</p>
 <p>According to a 2025 Professional Beauty Industry survey, commission structure was the #2 reason beauty professionals cited for leaving a salon, behind only work-life balance. Get it wrong and the cost is not on your payroll line, it is in who will come and who will stay.</p>
 <p>What follows covers every major model with the maths worked through, so you can pick the one that points your team where the business needs to go.</p>
 
@@ -554,7 +554,7 @@ const hiringSalonStaffArticle: LocalBlogPost = {
 <h2>Why hiring is the highest-leverage activity in your salon</h2>
 <p>Every hire makes the place better or worse. A good stylist brings clients with them, lifts the room, and adds to your name. A bad one loses you clients, sets people against each other, and burns months of training and attention. In a business where your team is the product, this is not an HR task. It is the most important decision you make, over and over.</p>
 <p>Hiring in this industry is chronically hard. A 2025 NHBF (National Hair and Beauty Federation) report found that 67% of salon owners cited recruitment as their biggest operational challenge, ahead of marketing, pricing, and technology. Good professionals have choices. Your process has to both attract them and work out who will actually thrive with you.</p>
-<p>What follows is a structured way to find, assess, and settle in people who suit your salon and do the work. It sits alongside your <a href="/en/resources/blog/business/salon-staff-management">broader staff management strategy</a>.</p>
+<p>What follows is a structured way to find, assess, and settle in people who suit your salon and do the work. It sits alongside your <a href="/en/salon-staff-management">broader staff management strategy</a>.</p>
 
 <h2>Where to find salon candidates</h2>
 <p>You need people to interview first, and the good hires rarely all come from one place.</p>
@@ -760,7 +760,7 @@ const employeeRetentionArticle: LocalBlogPost = {
     aboutPosts: `
 <h2>The cost of losing a stylist is higher than you think</h2>
 <p>Replacing the person is the smallest part of it. You also lose the clients who follow them, typically 30&ndash;50% of their book. Then come the recruitment costs across posting, interviewing, and trial shifts, the 3&ndash;6 months before a replacement reaches full productivity, the effect on everyone still there who starts wondering about their own future, and the empty chair for 4&ndash;8 weeks minimum.</p>
-<p>Industry research puts the total cost of replacing a mid-level stylist at 1.5&ndash;2x their annual compensation. On 8,000 AED/month that is 144,000&ndash;192,000 AED once everything is counted. Most owners still spend far more on finding clients than on <a href="/en/resources/blog/business/salon-staff-management">keeping the staff</a> those clients come to see.</p>
+<p>Industry research puts the total cost of replacing a mid-level stylist at 1.5&ndash;2x their annual compensation. On 8,000 AED/month that is 144,000&ndash;192,000 AED once everything is counted. Most owners still spend far more on finding clients than on <a href="/en/salon-staff-management">keeping the staff</a> those clients come to see.</p>
 <p>What follows is what actually reduces turnover, drawn from industry data and from why people genuinely leave.</p>
 
 <h2>Why beauty professionals actually leave</h2>
@@ -1136,7 +1136,7 @@ const performanceReviewsArticle: LocalBlogPost = {
       'A ready-to-use performance review template for salon staff. Covers review frequency, evaluation criteria, goal-setting frameworks, difficult conversation scripts, and how to use reviews to drive development rather than just assess past performance.',
     aboutPosts: `
 <h2>Why performance reviews are essential for salon teams</h2>
-<p>In most salons these are dreaded, skipped, or done so casually that nothing changes afterwards. Done properly they are the best tool you have for developing people, catching problems while they are still small, and showing your team that their growth matters to you. Built into your <a href="/en/resources/blog/business/salon-staff-management">staff management system</a>, they stop being an annual chore and start being how people improve.</p>
+<p>In most salons these are dreaded, skipped, or done so casually that nothing changes afterwards. Done properly they are the best tool you have for developing people, catching problems while they are still small, and showing your team that their growth matters to you. Built into your <a href="/en/salon-staff-management">staff management system</a>, they stop being an annual chore and start being how people improve.</p>
 <p>A 2025 Gallup workplace study found that employees who receive regular, structured feedback are 3.6x more likely to feel engaged at work compared to those who receive no feedback. In beauty, where how engaged your team feels reaches the client within minutes, that shows up as higher rebooking rates, better reviews, and fewer people leaving.</p>
 <p>What follows is a complete review framework for a beauty business: the templates, the criteria, and how to hold the conversation.</p>
 
@@ -1360,7 +1360,7 @@ const staffSchedulingArticleAr: LocalBlogPost = {
       'دليل شامل لجدولة موظفي الصالون مع قوالب جاهزة للاستخدام واستراتيجيات تخطيط الورديات وإدارة الإجازات وتقنيات توازن عبء العمل. يتضمن نصائح الأتمتة وأخطاء الجدولة الشائعة التي يجب تجنبها.',
     aboutPosts: `
 <h2>لماذا جدولة الموظفين هي أساس عمليات الصالون</h2>
-<p>تحدد جدولة الموظفين تقريباً كل شيء في الصالون: سعة العملاء وإمكانات الإيرادات ورضا الموظفين وجودة الخدمة. الجدول المبني جيداً يعظّم <a href="/ar/resources/blog/business/salon-staff-management">سير عمل إدارة الموظفين</a> من خلال ضمان توفر الأشخاص المناسبين في الأوقات المناسبة، بينما الجدول المُدار بشكل سيئ يؤدي إلى زيادة الموظفين خلال الفترات البطيئة ونقصهم خلال ساعات الذروة وفريق يشعر بالإرهاق أو عدم التقدير.</p>
+<p>تحدد جدولة الموظفين تقريباً كل شيء في الصالون: سعة العملاء وإمكانات الإيرادات ورضا الموظفين وجودة الخدمة. الجدول المبني جيداً يعظّم <a href="/ar/salon-staff-management">سير عمل إدارة الموظفين</a> من خلال ضمان توفر الأشخاص المناسبين في الأوقات المناسبة، بينما الجدول المُدار بشكل سيئ يؤدي إلى زيادة الموظفين خلال الفترات البطيئة ونقصهم خلال ساعات الذروة وفريق يشعر بالإرهاق أو عدم التقدير.</p>
 <p>وفقاً لدراسة القوى العاملة من Homebase لعام 2025، فإن أعمال التجميل التي حسّنت جدولتها خفضت تكاليف العمالة بنسبة 12% مع زيادة درجات رضا الموظفين بنسبة 18% في الوقت ذاته. المفتاح ليس إرهاق فريقك أكثر - بل الجدولة بذكاء أكبر. يقدم هذا الدليل الأطر والقوالب وأفضل الممارسات لبناء نظام جدولة يعمل لصالونك وفريقك وعملائك.</p>
 
 <h2>فهم أنماط الجدولة في صالونك</h2>
@@ -1579,7 +1579,7 @@ const commissionStructuresArticleAr: LocalBlogPost = {
       'دليل شامل لهياكل عمولات الصالون. قارن بين العمولة المباشرة والمتدرجة واستئجار الكرسي والنماذج الهجينة لإيجاد هيكل التعويض الذي يجذب ويحتفظ بأفضل المواهب مع الحفاظ على ربحية الصالون.',
     aboutPosts: `
 <h2>لماذا يحدد هيكل العمولات ثقافة صالونك</h2>
-<p>هيكل العمولات ليس مجرد آلية رواتب - إنه أقوى أداة لديك لتشكيل سلوك الموظفين والاحتفاظ بهم وثقافة الصالون. طريقة دفعك لفريقك تؤثر مباشرة على ما إذا كانوا يبيعون خدمات إضافية، وما إذا كانوا يعطون الأولوية للجودة، وما إذا كانوا يبقون خلال المواسم المزدحمة، وما إذا كانت أفضل مواهبك تنتقل للمنافس عبر الشارع. نهج <a href="/ar/resources/blog/business/salon-staff-management">إدارة الموظفين</a> ينجح أو يفشل بناءً على كيفية هيكلة التعويضات.</p>
+<p>هيكل العمولات ليس مجرد آلية رواتب - إنه أقوى أداة لديك لتشكيل سلوك الموظفين والاحتفاظ بهم وثقافة الصالون. طريقة دفعك لفريقك تؤثر مباشرة على ما إذا كانوا يبيعون خدمات إضافية، وما إذا كانوا يعطون الأولوية للجودة، وما إذا كانوا يبقون خلال المواسم المزدحمة، وما إذا كانت أفضل مواهبك تنتقل للمنافس عبر الشارع. نهج <a href="/ar/salon-staff-management">إدارة الموظفين</a> ينجح أو يفشل بناءً على كيفية هيكلة التعويضات.</p>
 <p>وفقاً لاستطلاع صناعة التجميل المهنية لعام 2025، كان هيكل العمولات السبب رقم 2 الذي ذكره محترفو التجميل لمغادرة صالون (بعد التوازن بين العمل والحياة). ضبط التعويضات بشكل صحيح لا يؤثر فقط على الرواتب - بل يحدد ما إذا كنت تستطيع جذب والاحتفاظ بالمواهب التي تدفع عملك للأمام.</p>
 <p>يتناول هذا الدليل كل نموذج عمولات رئيسي مع حسابات حقيقية حتى تتمكن من اختيار الهيكل الذي يوائم حوافز فريقك مع أهداف عملك.</p>
 
@@ -1860,7 +1860,7 @@ const hiringSalonStaffArticleAr: LocalBlogPost = {
 <h2>لماذا التوظيف هو النشاط الأعلى تأثيراً في صالونك</h2>
 <p>كل توظيف إما يقوّي أو يُضعف صالونك. مصفف رائع يجلب عملاء ويرفع معنويات الفريق ويساهم في سمعتك. توظيف سيئ يطرد العملاء ويخلق احتكاكاً في الفريق ويكلفك أشهراً من التدريب وطاقة الإدارة المهدرة. في عمل خدمي حيث الفريق هو المنتج، التوظيف الجيد ليس مجرد وظيفة موارد بشرية - إنه أهم قرار عمل تتخذه بشكل متكرر.</p>
 <p>تواجه صناعة التجميل تحديات توظيف مزمنة. وجد تقرير مهني لعام 2025 أن 67% من أصحاب الصالونات ذكروا التوظيف كأكبر تحدٍ تشغيلي، متقدماً على التسويق والتسعير والتقنية. مجمع المواهب تنافسي، وأفضل المحترفين لديهم خيارات. عملية التوظيف لديك تحتاج لجذبهم وتحديد من سيزدهر في بيئتك بدقة.</p>
-<p>يمنحك هذا الدليل نهجاً منظماً لإيجاد وتقييم وتأهيل موظفي الصالون الذين يناسبون ثقافتك ويحققون النتائج. استخدمه جنباً إلى جنب مع <a href="/ar/resources/blog/business/salon-staff-management">استراتيجية إدارة الموظفين الأوسع</a> لأفضل النتائج.</p>
+<p>يمنحك هذا الدليل نهجاً منظماً لإيجاد وتقييم وتأهيل موظفي الصالون الذين يناسبون ثقافتك ويحققون النتائج. استخدمه جنباً إلى جنب مع <a href="/ar/salon-staff-management">استراتيجية إدارة الموظفين الأوسع</a> لأفضل النتائج.</p>
 
 <h2>أين تجد مرشحي الصالون</h2>
 <p>قبل أن تتمكن من إجراء المقابلات، تحتاج خط أنابيب من المرشحين المؤهلين. أفضل التوظيفات نادراً ما تأتي من مصدر واحد.</p>
@@ -2062,7 +2062,7 @@ const employeeRetentionArticleAr: LocalBlogPost = {
     aboutPosts: `
 <h2>تكلفة خسارة مصفف أعلى مما تظن</h2>
 <p>عندما يغادر مصفف موهوب صالونك، التأثير المالي يتجاوز بكثير استبدال موظف واحد. التكلفة الحقيقية للدوران الوظيفي تشمل العملاء المفقودين الذين يتبعون المصفف المغادر (عادة 30-50% من قائمتهم)، وتكاليف التوظيف (إعلان الوظيفة والمقابلات والورديات التجريبية)، واستثمار التدريب للبديل (3-6 أشهر للوصول للإنتاجية الكاملة)، وتأثير معنويات الفريق (الموظفون المتبقون يتساءلون عن بقائهم)، وفجوة الإيرادات خلال الانتقال (كرسي فارغ لمدة 4-8 أسابيع كحد أدنى).</p>
-<p>تضع أبحاث الصناعة التكلفة الإجمالية لاستبدال مصفف متوسط المستوى بـ1.5-2 ضعف تعويضه السنوي. لمصفف يكسب 8,000 درهم شهرياً، هذا 144,000-192,000 درهم في تكاليف مباشرة وغير مباشرة. مع ذلك، معظم أصحاب الصالونات يقضون وقتاً وأموالاً أكثر بكثير على اكتساب العملاء من <a href="/ar/resources/blog/business/salon-staff-management">الاحتفاظ بالموظفين</a> الذين يخدمون هؤلاء العملاء.</p>
+<p>تضع أبحاث الصناعة التكلفة الإجمالية لاستبدال مصفف متوسط المستوى بـ1.5-2 ضعف تعويضه السنوي. لمصفف يكسب 8,000 درهم شهرياً، هذا 144,000-192,000 درهم في تكاليف مباشرة وغير مباشرة. مع ذلك، معظم أصحاب الصالونات يقضون وقتاً وأموالاً أكثر بكثير على اكتساب العملاء من <a href="/ar/salon-staff-management">الاحتفاظ بالموظفين</a> الذين يخدمون هؤلاء العملاء.</p>
 <p>يركز هذا الدليل على الاستراتيجيات التي تقلل الدوران فعلاً - بناءً على بيانات الصناعة والأسباب الحقيقية لمغادرة محترفي التجميل.</p>
 
 <h2>لماذا يغادر محترفو التجميل فعلاً</h2>
@@ -2428,7 +2428,7 @@ const performanceReviewsArticleAr: LocalBlogPost = {
       'قالب واضح وقابل للتنفيذ لمراجعات أداء موظفي الصالون. يغطي أطر التقييم وأمثلة المحادثات وتحديد الأهداف والجدولة ومعالجة الأداء الضعيف وربط المراجعات بنمو الفريق.',
     aboutPosts: `
 <h2>لماذا مراجعات الأداء ضرورية لفرق الصالون</h2>
-<p>مراجعات الأداء في الصالونات إما مخيفة أو تُتجاوز أو تُجرى بشكل غير رسمي لدرجة أنها بلا تأثير. مع ذلك، المراجعات المنظمة هي أكثر أداة فعّالة لديك لتطوير فريقك وتحديد المشاكل قبل أن تصبح أزمات وإثبات أنك تستثمر في نمو أفرادك. عند دمجها في <a href="/ar/resources/blog/business/salon-staff-management">نظام إدارة الموظفين</a>، تتحول المراجعات من عبء سنوي إلى محرك تطوير مستمر.</p>
+<p>مراجعات الأداء في الصالونات إما مخيفة أو تُتجاوز أو تُجرى بشكل غير رسمي لدرجة أنها بلا تأثير. مع ذلك، المراجعات المنظمة هي أكثر أداة فعّالة لديك لتطوير فريقك وتحديد المشاكل قبل أن تصبح أزمات وإثبات أنك تستثمر في نمو أفرادك. عند دمجها في <a href="/ar/salon-staff-management">نظام إدارة الموظفين</a>، تتحول المراجعات من عبء سنوي إلى محرك تطوير مستمر.</p>
 <p>وجدت دراسة غالوب لبيئة العمل في 2025 أن الموظفين الذين يتلقون ملاحظات منتظمة ومنظمة أكثر احتمالاً بـ3.6 مرات للشعور بالانخراط في العمل مقارنة بمن لا يتلقون ملاحظات. في صناعة التجميل حيث انخراط الموظفين يؤثر مباشرة على تجربة العميل والاحتفاظ، هذا الفرق يترجم لنتائج عمل قابلة للقياس: معدلات إعادة حجز أعلى وتقييمات أفضل ودوران وظيفي أقل.</p>
 <p>يقدم هذا الدليل إطار مراجعة أداء كاملاً مصمماً لأعمال التجميل، يشمل القوالب ومعايير التقييم وأدلة المحادثة.</p>
 
